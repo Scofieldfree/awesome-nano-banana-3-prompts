@@ -1,0 +1,41 @@
+name: Submit a prompt / 投稿
+description: Share a sourced Nano Banana 3 case with its actual prompt and output.
+title: "[Case] "
+body:
+  - type: input
+    id: creator
+    attributes:
+      label: Creator / 原作者
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source / 公开来源
+      description: Link the prompt and result together.
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Complete original prompt / 完整原始提示词
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output and reference images / 效果图与参考图
+      description: Include masks and each multi-turn step; identify missing inputs.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Known settings and evidence / 已知参数及依据
+  - type: textarea
+    id: notes
+    attributes:
+      label: Usage and limitations / 使用说明与局限
+    validations:
+      required: true

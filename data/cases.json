@@ -1,0 +1,1275 @@
+{
+  "updatedAt": "2026-12-11",
+  "categories": [
+    {
+      "id": "products",
+      "en": "E-commerce & products",
+      "zh": "电商产品图"
+    },
+    {
+      "id": "posters",
+      "en": "Posters & typography",
+      "zh": "海报排版"
+    },
+    {
+      "id": "portraits",
+      "en": "People & photography",
+      "zh": "人物摄影"
+    },
+    {
+      "id": "transparent",
+      "en": "Transparent assets",
+      "zh": "透明素材"
+    },
+    {
+      "id": "layers",
+      "en": "Layers & local editing",
+      "zh": "图层拆分与局部编辑"
+    },
+    {
+      "id": "svg",
+      "en": "Editable SVG",
+      "zh": "可编辑 SVG"
+    },
+    {
+      "id": "infographics",
+      "en": "Infographics & maps",
+      "zh": "信息图与地图"
+    },
+    {
+      "id": "games",
+      "en": "Games, characters & illustration",
+      "zh": "游戏素材、角色与插画"
+    }
+  ],
+  "cases": [
+    {
+      "id": "multilingual-exhibition-poster",
+      "category": "posters",
+      "title": {
+        "en": "Dense Multilingual Typography & Small-Print Exhibition Poster",
+        "zh": "中英双语展览海报"
+      },
+      "origin": "community",
+      "prompt": "A Swiss modernist design exhibition poster in 3:4 aspect ratio printed on subtle textured off-white cotton paper. Bold black grotesque headline at top: 'DESIGNING INTELLIGENCE'. Subtitle right below: '2026 MULTIMODAL VISUAL BENCHMARK / 多模态视觉基准展'. Center geometric graphic: a vibrant neon yellow abstract banana silhouette overlapping a crisp matte black circle. Bottom 3-column fine-print footer in clean small sans-serif font: Column 1: 'DATE: DEC 8-20, 2026 / 东京・上海・旧金山'; Column 2: 'SPECS: 8K RESOLUTION / TRANSPARENT PNG / ZERO SPELLING ERRORS'; Column 3: 'CURATED BY: NANOBANANA3.PICTURES'. Sharp kerning, museum-grade print typography, zero garbled glyphs.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/multilingual-exhibition-poster-preview-4431a5072875.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image requested.",
+          "zh": "文生图；原提示词不要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "3:4",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Read every footer character at full resolution; compare line breaks and alignment.",
+        "zh": "放大逐字检查底部中英文字、换行与对齐。"
+      },
+      "limitations": {
+        "en": "The word “8K” is part of the artwork text. The recorded output tier is 2K.",
+        "zh": "“8K”是画面文案，记录的输出档位为 2K。"
+      },
+      "adaptation": {
+        "en": "Adapted from the credited source: the footer website is changed to NANOBANANA3.PICTURES. The preview shows the source version; this adapted prompt has not been regenerated.",
+        "zh": "基于已署名来源改编：页脚网站改为 NANOBANANA3.PICTURES。预览展示来源作品，尚未用此适配版提示词重新生成。"
+      }
+    },
+    {
+      "id": "watchmaker-macro",
+      "category": "products",
+      "title": {
+        "en": "8K Human Skin Pores + Luxury Mechanical Watch Macro",
+        "zh": "制表师手腕与机械表微距"
+      },
+      "origin": "community",
+      "prompt": "Ultra-detailed 8K editorial macro close-up photograph of a watchmaker's weathered wrist wearing a brushed titanium mechanical chronograph watch. Visible natural skin pores, fine arm hairs, subtle fabric weave on a charcoal wool cuff, and microscopic brushing lines and anti-reflective sapphire glare on the watch bezel. Soft diffused north-facing window light from camera left, shot on Hasselblad X2D 100C with 90mm macro lens at f/4, raw unretouched Kodak Portra 400 film realism, zero plastic AI sheen.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/watchmaker-macro-preview-749cb064327d.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image requested.",
+          "zh": "文生图；原提示词不要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "16:9",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Check skin texture, wrist anatomy, watch indices and material reflections.",
+        "zh": "检查皮肤纹理、手腕结构、表盘刻度和材质反光。"
+      },
+      "limitations": {
+        "en": "The prompt asks for 8K detail; the recorded output tier is 2K.",
+        "zh": "提示词要求 8K 细节，记录的输出档位为 2K。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "banana-mascot-stickers",
+      "category": "transparent",
+      "title": {
+        "en": "Native Transparent PNG Die-Cut Stickers & Fine Hair Edge",
+        "zh": "透明香蕉吉祥物贴纸"
+      },
+      "origin": "community",
+      "prompt": "A set of 6 kawaii die-cut vinyl stickers of a futuristic neon banana mascot: wearing studio headphones, sipping iced matcha, coding on a laptop, riding a skateboard, holding a retro camera, and giving a peace sign. Crisp uniform white die-cut border around each sticker, clean cel-shaded vector finish, arranged neatly on a 100% pure transparent PNG alpha background with zero checkerboard pattern, zero gray halo, and zero drop shadows.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/banana-mascot-stickers-preview-7d861e970379.png",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image requested.",
+          "zh": "文生图；原提示词不要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "1:1",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Open the original PNG in an editor and inspect alpha and sticker edges.",
+        "zh": "在编辑器中打开原始 PNG，检查 Alpha 通道和贴纸边缘。"
+      },
+      "limitations": {
+        "en": "A checkerboard-looking preview does not establish transparency. Inspect the original PNG; six consistent poses are requested, not guaranteed.",
+        "zh": "预览中看到棋盘格不能证明透明；需检查原始 PNG 的 Alpha 通道，六个姿势的一致性也需逐一核对。"
+      }
+    },
+    {
+      "id": "skincare-product-scene",
+      "category": "products",
+      "title": {
+        "en": "E-Commerce Product Background Swap with Strict Logo Lock",
+        "zh": "护肤罐换商业场景"
+      },
+      "origin": "community",
+      "prompt": "Keep the uploaded skincare jar's exact shape, proportions, matte terracotta texture, wooden cap, and every single letter on the label ('TERRA' and 'Botanical Cream') 100% identical with zero alteration. Place the jar on a wet dark basalt stone slab beside a fresh eucalyptus sprig. Soft spa morning sunlight from the left casting a realistic wet reflection and gentle contact shadow. Commercial skincare campaign photography, 85mm lens, shallow depth of field.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/skincare-product-scene-preview-fc4364d5c821.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": true,
+        "availability": "available",
+        "assets": [
+          {
+            "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/references/skincare-product-scene-reference-0-a9110a63fa82.jpg",
+            "label": "ref-skincare-jar.jpg"
+          }
+        ],
+        "description": {
+          "en": "Use the linked reference image.",
+          "zh": "使用下方参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "1:1",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Upload the linked skincare reference first, then use the unchanged prompt. Compare label letters and jar proportions.",
+        "zh": "先上传已链接的护肤罐参考图，再使用原提示词；逐字核对标签和瓶身比例。"
+      },
+      "limitations": {
+        "en": "The reference image and output are available, but the complete request payload is not. Check the product shape and label carefully.",
+        "zh": "已提供参考图与效果图，但没有完整请求载荷；需仔细检查商品形状与标签。"
+      },
+      "studio": {
+        "model": "nano-banana-3-edit",
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "character-three-views",
+      "category": "portraits",
+      "title": {
+        "en": "Single Portrait to 3-View Turnaround & Dynamic Pose Unlock",
+        "zh": "同一角色三视图"
+      },
+      "origin": "community",
+      "prompt": "Using the reference portrait, generate a clean professional 3-view character turnaround sheet (front view, left side profile, back view) of the exact same person preserving identical facial structure, hairstyle, and natural skin tone. Dress them in a tailored olive techwear jacket, dark tapered cargo pants, and white minimalist sneakers. Relaxed natural standing posture (do not rigidly copy the input photo's head tilt). Neutral studio gray backdrop, even commercial key lighting.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/character-three-views-preview-387d5a5c1650.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": true,
+        "availability": "available",
+        "assets": [
+          {
+            "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/references/character-three-views-reference-0-b486ff7814bb.jpg",
+            "label": "ref-portrait.jpg"
+          }
+        ],
+        "description": {
+          "en": "Use the linked reference image.",
+          "zh": "使用下方参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "16:9",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Upload the linked reference portrait and compare identity and clothing across the three views.",
+        "zh": "上传已链接的人像参考图，检查三视图中的身份特征和服装一致性。"
+      },
+      "limitations": {
+        "en": "The back view is inferred. A published reference and prompt do not guarantee identical output on another run.",
+        "zh": "背面由模型推断；即使使用相同参考图和提示词，另一轮结果也未必相同。"
+      },
+      "studio": {
+        "model": "nano-banana-3-edit",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "barista-hands",
+      "category": "portraits",
+      "title": {
+        "en": "Close-Up Hands Playing Guitar & Pouring Glass Water",
+        "zh": "咖啡师手部与倒水动作"
+      },
+      "origin": "community",
+      "prompt": "Candid close-up documentary photograph of a barista's two hands pouring hot amber pour-over coffee from a thin gooseneck kettle into a clear ribbed glass server resting on a digital coffee scale reading '240g'. Every finger on both hands clearly separated with natural knuckles, tendons, and realistic grip around the handle. Rising steam, warm cafe window backlight, crisp glass refraction, shot on 50mm f/2.0.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/barista-hands-preview-08023be7b393.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image requested.",
+          "zh": "文生图；原提示词不要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "3:2",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Inspect each hand, kettle contact, glass refraction and the scale display.",
+        "zh": "检查左右手、壶柄接触点、玻璃折射和电子秤文字。"
+      },
+      "limitations": {
+        "en": "This is a visual stress case. The prompt’s exact finger and text requirements are targets, not measured success claims.",
+        "zh": "这是视觉压力案例；提示词中的手指和文字要求是目标，并非已经量化验证的成功结论。"
+      }
+    },
+    {
+      "id": "desk-mirror-spatial-logic",
+      "category": "products",
+      "title": {
+        "en": "Strict Spatial Logic (Left/Center/Right) & Mirror Reflection",
+        "zh": "桌面物体与镜面空间关系"
+      },
+      "origin": "community",
+      "prompt": "A bright minimalist wooden desk photographed straight-on against a clean rectangular wall mirror. Strict left-to-right placement on the desk: on the far LEFT is a red ceramic mug; in the exact CENTER is a yellow banana standing upright next to a closed silver laptop; on the far RIGHT is a small green potted cactus. The wall mirror behind the desk accurately reflects the back sides of the red mug on the left, the banana and laptop in the center, and the cactus on the right. Soft natural daylight, crisp architectural photography.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/desk-mirror-spatial-logic-preview-0ade728ea925.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image requested.",
+          "zh": "文生图；原提示词不要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "16:9",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Check the left-to-right arrangement and whether reflected objects have plausible positions.",
+        "zh": "检查从左到右的摆放顺序，以及镜面中物体的位置是否合理。"
+      },
+      "limitations": {
+        "en": "Treat the wording as the author’s test instruction; inspect physical consistency rather than assuming the result is correct.",
+        "zh": "保留作者的测试指令；需检查物理一致性，不能默认结果正确。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "tokyo-panorama-banner",
+      "category": "games",
+      "title": {
+        "en": "Ultra-Wide 4:1 Panoramic Cyberpunk Street Banner",
+        "zh": "东京雨巷超宽横幅"
+      },
+      "origin": "community",
+      "prompt": "An ultra-wide 4:1 panoramic website hero banner of a rain-slicked Tokyo cyberpunk alleyway at dusk. Seamless continuous perspective from left to right: a glowing neon ramen shop with crisp Japanese kanji signage on the left, a wet cobblestone street with colorful reflections leading into misty skyscrapers in the center, and a futuristic electric monorail crossing an elevated bridge on the right. Zero vertical seams, zero tiling artifacts, cinematic anamorphic lens.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/tokyo-panorama-banner-preview-8e20c4b4b26f.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image requested.",
+          "zh": "文生图；原提示词不要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "4:1",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Inspect the original image for seams, repeated objects and continuous perspective.",
+        "zh": "检查原图是否有拼接缝、重复物体以及透视是否连续。"
+      },
+      "limitations": {
+        "en": "The source requests 4:1. A prompt request is distinct from a measured image ratio; the compared GPT run reports 21:9.",
+        "zh": "源提示词要求 4:1；提示词比例与实际图片比例要分开判断，GPT 对比日志记录为 21:9。"
+      }
+    },
+    {
+      "id": "coffee-lifecycle-infographic",
+      "category": "infographics",
+      "title": {
+        "en": "Structured 4-Step Process Infographic with Clean Icons",
+        "zh": "咖啡生命周期信息图"
+      },
+      "origin": "community",
+      "prompt": "Create a clean vertical 4:5 minimalist flat-vector infographic titled 'From Seed to Cup: Specialty Coffee Lifecycle' on a warm cream background with deep forest green accents. Divided into 4 clearly numbered horizontal cards with crisp vector icons and directional arrows: '1. Cultivation — High-altitude cherries grown in volcanic soil', '2. Harvesting — Hand-picked at peak ripeness', '3. Roasting — Precision heat unlocks aroma', '4. Brewing — 93°C water extraction for balanced flavor'. Balanced whitespace, bold geometric sans-serif headings, 100% legible body text, zero gibberish.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/coffee-lifecycle-infographic-preview-d6491fb2c74f.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image requested.",
+          "zh": "文生图；原提示词不要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "4:5",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Check four numbered steps, arrows and every caption, including 93°C.",
+        "zh": "核对四个步骤、箭头方向和每段文字，包括 93°C。"
+      },
+      "limitations": {
+        "en": "Search settings were not recorded. Check factual content and caption spelling separately.",
+        "zh": "未记录搜索设置；需分别核对内容事实与文字拼写。"
+      }
+    },
+    {
+      "id": "robot-lemon-comic",
+      "category": "games",
+      "title": {
+        "en": "4-Panel Consistent Comic Strip (Robot Tasting a Lemon)",
+        "zh": "机器人尝柠檬四格漫画"
+      },
+      "origin": "community",
+      "prompt": "A clean 2x2 four-panel comic strip telling a funny short story about a cute retro silver robot tasting a lemon for the first time. Vibrant modern graphic novel line art with crisp white gutters between panels. Panel 1: The silver robot curiously inspects a bright yellow lemon with speech bubble 'SCANNING: CITRUS FRUIT'. Panel 2: The robot takes a big bite. Panel 3: The robot's face scrunches up intensely with sparks popping out of its ears. Panel 4: The robot's digital screen eyes turn into dizzy spirals with bold comic caption 'SYSTEM ERROR: TOO SOUR!'. Identical robot design across all 4 panels.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/robot-lemon-comic-preview-dd2f6ded1870.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@hx23840",
+        "url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+        "profileUrl": "https://github.com/hx23840"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image requested.",
+          "zh": "文生图；原提示词不要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "reported output tier",
+          "value": "2K",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/outputs/nb3/results.json"
+        },
+        {
+          "name": "requested aspect ratio",
+          "value": "1:1",
+          "evidence": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"
+        }
+      ],
+      "usage": {
+        "en": "Check panel order, speech bubbles and robot design consistency.",
+        "zh": "检查四格顺序、气泡文字和机器人造型一致性。"
+      },
+      "limitations": {
+        "en": "Inspect robot identity, panel order and exact caption spelling across all four panels.",
+        "zh": "逐格检查机器人身份、叙事顺序和文字拼写。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "frequency-festival-svg",
+      "category": "svg",
+      "title": {
+        "en": "Frequency 2026 layered festival poster",
+        "zh": "Frequency 2026 分层音乐节海报"
+      },
+      "origin": "community",
+      "prompt": "A bold experimental graphic poster for an underground electronic music festival, featuring concentric waveform patterns, fragmented geometric shapes, abstract speaker silhouettes, orbital rings, modular grid systems, and intricate optical patterns. Acid green, electric purple, black, and metallic gray palette. Oversized futuristic typography \"FREQUENCY 2026\", vertically arranged artist names, date information, and a barcode-inspired graphic footer. High-contrast vector composition with complex overlapping graphic elements.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/frequency-festival-svg-preview-2ea9afc77e0f.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "fal",
+        "url": "https://fal.ai/models/google/nano-banana-3/svg-layering",
+        "profileUrl": "https://fal.ai"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Generate through an SVG-capable endpoint and open the original SVG to inspect groups and text.",
+        "zh": "使用支持 SVG 的入口生成，打开原始 SVG 检查分组和文字节点。"
+      },
+      "limitations": {
+        "en": "This is a raster preview of an SVG example. The WebP is not an editable vector file.",
+        "zh": "这是 SVG 示例的栅格预览；WebP 本身不是可编辑矢量文件。"
+      }
+    },
+    {
+      "id": "paris-jazz-2026-editable-layered-svg-poster",
+      "category": "svg",
+      "title": {
+        "en": "PARIS JAZZ 2026 editable layered SVG poster",
+        "zh": "PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报"
+      },
+      "origin": "community",
+      "prompt": "A minimalist mid-century modern poster for a jazz festival in Paris, bold geometric saxophone silhouette, warm terracotta, navy, and cream palette, clean title 'PARIS JAZZ 2026'.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/paris-jazz-2026-editable-layered-svg-poster-preview-89289c667438.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "Google AI (Guillaume Vernade)",
+        "url": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l",
+        "profileUrl": "https://dev.to/googleai"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Use the original prompt with the source’s SVG generation workflow. Inspect editable text in a vector editor.",
+        "zh": "按来源中的 SVG 工作流使用原提示词，在矢量编辑器里检查文字是否可编辑。"
+      },
+      "limitations": {
+        "en": "Requesting a poster alone does not select SVG output. Follow the source’s task/output settings.",
+        "zh": "仅在提示词里要求海报不会自动选择 SVG 输出；需按来源配置任务或输出格式。"
+      }
+    },
+    {
+      "id": "brass-steampunk-compass-native-rgba-icon",
+      "category": "transparent",
+      "title": {
+        "en": "Brass steampunk compass native RGBA transparent icon",
+        "zh": "蒸汽朋克黄铜指南针原生 RGBA 透明底游戏图标"
+      },
+      "origin": "community",
+      "prompt": "A brass steampunk compass game icon with crisp silhouette edges, zero white outline, zero outer glow, and zero drop shadow.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brass-steampunk-compass-native-rgba-icon-preview-968b46481fed.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "Google AI (Guillaume Vernade)",
+        "url": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l#11-the-1-most-requested-feature-native-transparency-rgba-png",
+        "profileUrl": "https://dev.to/googleai"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Use a transparent PNG output setting, then inspect alpha and the compass edge at full resolution.",
+        "zh": "配置透明 PNG 输出，再检查 Alpha 和指南针轮廓。"
+      },
+      "limitations": {
+        "en": "The preview is a flattened display. True transparency depends on the output setting and the original file.",
+        "zh": "预览是展示图；真实透明度需要输出配置和原始文件共同验证。"
+      }
+    },
+    {
+      "id": "devs-guide-living-room-layers",
+      "category": "layers",
+      "title": {
+        "en": "Six-layer apartment living room decomposition with RGBA cutouts",
+        "zh": "室内客厅 6 层原生拆解与自动补全背景"
+      },
+      "origin": "community",
+      "prompt": "Decompose the layers in this image.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-living-room-layers-preview-7d56bbc77252.webp",
+        "kind": "annotated-figure"
+      },
+      "source": {
+        "creator": "Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#layer-decomposition",
+        "profileUrl": "https://cloud.google.com"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "This prompt requires input material from the original post; a separate original input file is not provided here.",
+          "zh": "此提示词需要原帖中的输入素材；此处未提供独立原始输入文件。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Follow the official guide with its living-room input image; stack returned layers in order.",
+        "zh": "按照官方指南准备客厅输入图，将返回的图层按顺序叠放检查。"
+      },
+      "limitations": {
+        "en": "The linked figure contains an input/output illustration, not a separate original input file.",
+        "zh": "所链接的图是输入与输出示意，并非独立原始输入文件。"
+      }
+    },
+    {
+      "id": "devs-guide-bag-binary-mask",
+      "category": "layers",
+      "title": {
+        "en": "Bounded leather tote stripe edit with a binary PNG mask",
+        "zh": "二值 PNG Mask 局部精准皮包条纹编辑"
+      },
+      "origin": "community",
+      "prompt": "Add vertical royal blue leather stripes with a narrower emerald green stripe centered inside each.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-bag-binary-mask-preview-26494cbf7db5.webp",
+        "kind": "annotated-figure"
+      },
+      "source": {
+        "creator": "Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-based-editing",
+        "profileUrl": "https://cloud.google.com"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "This prompt requires input material from the original post; a separate original input file is not provided here.",
+          "zh": "此提示词需要原帖中的输入素材；此处未提供独立原始输入文件。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Prepare the bag photo and matching binary mask shown by the official guide before sending the prompt.",
+        "zh": "先按官方指南准备皮包照片和对应二值蒙版，再提交原提示词。"
+      },
+      "limitations": {
+        "en": "Both the original bag photo and a pixel-aligned mask are required; the displayed figure combines them for illustration.",
+        "zh": "需要原始皮包照片和像素对齐蒙版；当前示意图将它们组合展示。"
+      }
+    },
+    {
+      "id": "devs-guide-vibe-layered-svg",
+      "category": "svg",
+      "title": {
+        "en": "Editable layered SVG winter cover for VIBE magazine",
+        "zh": "VIBE 杂志冬季封面分层可编辑活文字 SVG"
+      },
+      "origin": "community",
+      "prompt": "Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-vibe-layered-svg-preview-7b54647dbbe4.webp",
+        "kind": "annotated-figure"
+      },
+      "source": {
+        "creator": "Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-layered-svg",
+        "profileUrl": "https://cloud.google.com"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "This prompt requires input material from the original post; a separate original input file is not provided here.",
+          "zh": "此提示词需要原帖中的输入素材；此处未提供独立原始输入文件。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Follow the official SVG-layering workflow and provide the style-guide reference used by the source.",
+        "zh": "按官方分层 SVG 工作流操作，并提供来源所用的风格指南参考图。"
+      },
+      "limitations": {
+        "en": "The original style-guide input is not separately provided. A preview alone does not show whether text nodes are editable.",
+        "zh": "未单独提供原始风格指南输入；仅凭预览无法判断文字节点是否可编辑。"
+      }
+    },
+    {
+      "id": "liberty-city-subway-map",
+      "category": "infographics",
+      "title": {
+        "en": "Liberty City subway map (GTA)",
+        "zh": "GTA 自由城超写实地铁线路图"
+      },
+      "origin": "community",
+      "prompt": "Create a hyper realistic subway map of Liberty City from GTA. Use online for references",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/liberty-city-subway-map-preview-d5f11ad6031d.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@thelensofpeet",
+        "url": "https://x.com/thelensofpeet/status/2130389700317721013",
+        "profileUrl": "https://x.com/thelensofpeet"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Use the prompt as published; if your endpoint supports search, configure it explicitly and check map labels.",
+        "zh": "保留原提示词；如使用支持搜索的入口，显式配置搜索并检查地图标注。"
+      },
+      "limitations": {
+        "en": "“Use online” is a prompt instruction, not evidence that a search tool ran. This fictional map is not travel guidance.",
+        "zh": "“Use online”是提示词指令，不是搜索工具已执行的证据；虚构地图不能用于出行导航。"
+      }
+    },
+    {
+      "id": "character-final-form-mech-evolution",
+      "category": "games",
+      "title": {
+        "en": "Character final-form mech evolution poster",
+        "zh": "角色终极机甲进化双人海报"
+      },
+      "origin": "community",
+      "prompt": "Epic transition to an evolved version of itself, keeping the visible facial features unchanged in the evolved version, but you can upgrade the head overall; the original character in front in a full-body view, the evolved version behind, poster quality, both in full frontal view, AR 3:4.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/character-final-form-mech-evolution-preview-168268a3bb73.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@edizkan_",
+        "url": "https://x.com/edizkan_/status/2130387154526445984",
+        "profileUrl": "https://x.com/edizkan_"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "This prompt requires input material from the original post; a separate original input file is not provided here.",
+          "zh": "此提示词需要原帖中的输入素材；此处未提供独立原始输入文件。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "requested aspect ratio",
+          "value": "3:4",
+          "evidence": "https://x.com/edizkan_/status/2130387154526445984"
+        }
+      ],
+      "usage": {
+        "en": "Provide your character reference and compare visible facial features between both forms.",
+        "zh": "提供角色参考图，比较前后两种形态的可见面部特征。"
+      },
+      "limitations": {
+        "en": "This prompt requires an existing character; the original input is not separately provided.",
+        "zh": "此提示词依赖已有角色；未单独提供原始角色输入图。"
+      }
+    },
+    {
+      "id": "paris-candlelit-dinner-portrait",
+      "category": "portraits",
+      "title": {
+        "en": "Candid candlelit Paris bistro portrait",
+        "zh": "巴黎烛光小酒馆 iPhone 抓拍人像"
+      },
+      "origin": "community",
+      "prompt": "candid iPhone photo of a gorgeous woman in her 20s in a black satin slip dress at a candlelit table in an upscale Paris restaurant, holding a glass of red wine, gold jewelry, warm moody lighting, elegant and classy, looking just past the camera.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/paris-candlelit-dinner-portrait-preview-bbed7546c8d4.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@zvx_exe",
+        "url": "https://x.com/zvx_exe/status/2130447580077469972",
+        "profileUrl": "https://x.com/zvx_exe"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Use the original text and inspect skin texture, hands and reflections in the wine glass.",
+        "zh": "使用原提示词，检查皮肤、手部和酒杯反光。"
+      },
+      "limitations": {
+        "en": "The creator identifies the first comparison image as Nano Banana 3.",
+        "zh": "作者将对比中的第一张图标为 Nano Banana 3。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "4:3"
+      }
+    },
+    {
+      "id": "risograph-city-scene-on-an-open-book-spread",
+      "category": "posters",
+      "title": {
+        "en": "Risograph city scene on an open book spread",
+        "zh": "摊开的城市孔版印刷画册"
+      },
+      "origin": "community",
+      "prompt": "Consider the most unusual modern risograph illustration books, show me an illustrated page from one, it's a well produced matte uncoated book. No animals. Contemporary urban illustration. Include a caption.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/risograph-city-scene-on-an-open-book-spread-preview-6b9ddd31e364.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@offxaii",
+        "url": "https://x.com/offxaii/status/2130545211311030473",
+        "profileUrl": "https://x.com/offxaii"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Inspect the open-book perspective, paper texture and generated caption.",
+        "zh": "检查翻开书页的透视、纸张肌理和画面标题。"
+      },
+      "limitations": {
+        "en": "The prompt specifies a general aesthetic, not a particular book. Do not infer a real publication from the generated page.",
+        "zh": "提示词指定的是一般风格，而非某一本书；不能把生成页当成真实出版物。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "4:3"
+      }
+    },
+    {
+      "id": "ink-filled-teacup-and-its-mirror-reflection",
+      "category": "products",
+      "title": {
+        "en": "Ink-filled teacup and its mirror reflection",
+        "zh": "墨水茶杯与镜中倒影"
+      },
+      "origin": "community",
+      "prompt": "A clear glass teacup filled with opaque black ink, resting on a flat mirror. The reflection in the mirror shows the exact same teacup completely empty, with the word 'VOID' written in white chalk on the bottom of the cup, legible only in the reflection.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/ink-filled-teacup-and-its-mirror-reflection-preview-988ae2747154.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@vectro",
+        "url": "https://x.com/vectro/status/2130523745999565283",
+        "profileUrl": "https://x.com/vectro"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Compare the cup and reflection and locate every appearance of “VOID”.",
+        "zh": "对照茶杯和镜像，找到每一处“VOID”文字。"
+      },
+      "limitations": {
+        "en": "Failure-study example: the source reports trouble restricting the word to the reflection. Keep this as a limitation case, not a success claim.",
+        "zh": "失败观察案例：来源指出模型难以只在镜像中显示文字；此例用于观察局限，不作为成功展示。"
+      }
+    },
+    {
+      "id": "beige-suit-in-a-concrete-interior",
+      "category": "portraits",
+      "title": {
+        "en": "Beige suit in a concrete interior",
+        "zh": "混凝土建筑中的米色西装"
+      },
+      "origin": "community",
+      "prompt": "[VARIABLES]\nSUBJECT_A = \"30多岁女性，黑色短发，穿米色廓形西装，丝绸质感\"\nLOCATION_B = \" brutalist 建筑室内，混凝土墙，几何硬阴影\"\nLIGHTING_C = \"高对比轮廓光，左侧冷蓝补光，右侧暖色主光\"\nCAM_SETTINGS = \"85mm 镜头，f/1.2，极浅景深，奶油状圆形焦外\"\n[EXECUTION]\n把 SUBJECT_A 放在 LOCATION_B 中，用 LIGHTING_C 强调西装质感，按 CAM_SETTINGS 出商业时尚片效果。",
+      "promptLanguage": "zh",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/beige-suit-in-a-concrete-interior-preview-98b2d2012753.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@Dav338876",
+        "url": "https://x.com/Dav338876/status/2130535701351686175",
+        "profileUrl": "https://x.com/Dav338876"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Replace the named variables for a new subject, location or lighting while keeping the original execution structure.",
+        "zh": "保持原执行结构，按需要替换人物、场景或灯光变量。"
+      },
+      "limitations": {
+        "en": "Variables here are literal prompt text, not an executable template engine. Camera notation is a visual instruction.",
+        "zh": "这里的变量是提示词文本，不是可执行模板引擎；镜头参数属于视觉指令。"
+      }
+    },
+    {
+      "id": "walk-and-jump-cycles-for-a-side-scrolling-game",
+      "category": "games",
+      "title": {
+        "en": "Walk and jump cycles for a side-scrolling game",
+        "zh": "横版游戏角色的走跳动作表"
+      },
+      "origin": "community",
+      "prompt": "I am building 2D scroller games for my son; for the aesthetic, I want it to be Super Mario 3 . So generate the sprints to walk, jump, and bend",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/walk-and-jump-cycles-for-a-side-scrolling-game-preview-638aa7882cd4.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@fmontes",
+        "url": "https://x.com/fmontes/status/2130476669245022403",
+        "profileUrl": "https://x.com/fmontes"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [],
+      "usage": {
+        "en": "Inspect frame order, body proportions and registration before importing into a sprite animator.",
+        "zh": "导入精灵动画工具前，检查帧顺序、身体比例和对齐。"
+      },
+      "limitations": {
+        "en": "The original prompt says “sprints”; it is preserved verbatim. Frame count, alpha and animation timing are not specified.",
+        "zh": "原文写的是“sprints”，此处原样保留；帧数、透明度和动画时间并未指定。"
+      }
+    },
+    {
+      "id": "underwater-reef-panorama-for-a-360-degree-viewer",
+      "category": "games",
+      "title": {
+        "en": "Underwater reef panorama for a 360-degree viewer",
+        "zh": "供全景浏览的海底珊瑚礁"
+      },
+      "origin": "community",
+      "prompt": "Create a true 360-degree equirectangular panorama, 2:1 aspect ratio, seamless left and right edges, level horizon across the middle, [YOUR SCENE], no text, no borders",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/underwater-reef-panorama-for-a-360-degree-viewer-preview-7eabcb1c8685.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@MAsizhi",
+        "url": "https://x.com/MAsizhi/status/2130511990326190182",
+        "profileUrl": "https://x.com/MAsizhi"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image required by the published prompt.",
+          "zh": "文生图；已公开提示词未要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "requested projection / ratio",
+          "value": "equirectangular / 2:1",
+          "evidence": "https://x.com/MAsizhi/status/2130511990326190182"
+        }
+      ],
+      "usage": {
+        "en": "Replace [YOUR SCENE] with your scene, then check the image in an equirectangular panorama viewer.",
+        "zh": "把 [YOUR SCENE] 替换为具体场景，再放入等距柱状全景查看器检查。"
+      },
+      "limitations": {
+        "en": "The shared prompt is a template; the exact scene substitution for this displayed reef is not published. Check seams and pole distortion.",
+        "zh": "共享提示词是模板，展示珊瑚礁时使用的精确场景替换未公开；需检查左右接缝和极点畸变。"
+      }
+    },
+    {
+      "id": "original-product-label",
+      "category": "products",
+      "title": {
+        "en": "Daily cream product label",
+        "zh": "日用面霜产品标签"
+      },
+      "prompt": "Create a square commercial product photograph of one matte ivory cylindrical skincare jar with a flat sage-green lid, centered on a pale limestone block. Soft morning window light from the left, gentle contact shadow, realistic ceramic and paper textures, no other products. The front label must contain exactly three centered lines in clear dark-green sans-serif type: 'OAT', 'DAILY CREAM', '50 ml'. Keep all three lines fully visible and spelled exactly. Neutral warm-gray background, no extra text, no watermark.",
+      "usage": {
+        "en": "Compare the three exact label lines, jar geometry and contact shadow.",
+        "zh": "对照三行标签文字、罐体几何和接触阴影。"
+      },
+      "limitations": {
+        "en": "This tests text generation in one new product image, not preservation of an existing product or logo.",
+        "zh": "此例测试新产品图中的文字生成，不验证现有商品或 Logo 的保真编辑。"
+      },
+      "origin": "local",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/benchmarks/original-product-label/nano-banana-3.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image used.",
+          "zh": "文生图；未使用参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "provider model",
+          "value": "vertex/nano-banana-3",
+          "evidence": "https://www.lovart.ai/canvas?projectId=2yibwbxst24g"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "1:1 / 1K",
+          "evidence": "https://www.lovart.ai/canvas?projectId=2yibwbxst24g"
+        },
+        {
+          "name": "thinking_level",
+          "value": "medium",
+          "evidence": "https://www.lovart.ai/canvas?projectId=2yibwbxst24g"
+        },
+        {
+          "name": "measured output",
+          "value": "1024 × 1024, JPEG",
+          "evidence": "https://a.lovart.ai/artifacts/generator/fKICiHT3bEDtzmui.jpg"
+        }
+      ],
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "1:1"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "caseId": "original-product-label",
+      "runs": [
+        {
+          "model": "vertex/nano-banana-3",
+          "taskId": "4d63fec4-a8cf-45e9-8bc8-34edd92813af",
+          "status": "completed",
+          "requestedAt": "2026-12-10 (Asia/Shanghai; exact submission time not recorded)",
+          "parameters": {
+            "aspect_ratio": "1:1",
+            "n": 1,
+            "resolution": "1K",
+            "thinking_level": "medium"
+          },
+          "prompt": "Create a square commercial product photograph of one matte ivory cylindrical skincare jar with a flat sage-green lid, centered on a pale limestone block. Soft morning window light from the left, gentle contact shadow, realistic ceramic and paper textures, no other products. The front label must contain exactly three centered lines in clear dark-green sans-serif type: 'OAT', 'DAILY CREAM', '50 ml'. Keep all three lines fully visible and spelled exactly. Neutral warm-gray background, no extra text, no watermark.",
+          "file": "assets/benchmarks/original-product-label/nano-banana-3.jpg",
+          "width": 1024,
+          "height": 1024,
+          "sha256": "bdb48a1fb0affc29a6aad80a2aa71e87af9059cb9e8dde6dc73180ee069e5365",
+          "artifactUrl": "https://a.lovart.ai/artifacts/generator/fKICiHT3bEDtzmui.jpg"
+        }
+      ],
+      "blockedBy": {
+        "model": "openai/gpt-image-2-6-sunburst",
+        "taskId": "rej_7328fd89d63b6b4ca13855b5",
+        "status": "failed",
+        "error": {
+          "code": "SUBSCRIPTION_REQUIRED",
+          "message": "This account's daily allowance of 5 generations on this model is used up, and comes back at 2026-12-11 08:00 (CST)."
+        },
+        "resetAt": "2026-12-11 08:00 Asia/Shanghai"
+      },
+      "observations": {
+        "en": "Only the Nano Banana 3 output is available. GPT Image 2.6 Sunburst refused the request because the daily allowance was exhausted; nothing ran on that model. This is an incomplete comparison and no cross-model conclusion is reported.",
+        "zh": "目前只有 Nano Banana 3 输出。GPT Image 2.6 Sunburst 因日额度耗尽拒绝请求，该模型没有执行生成。这组对比未完成，不能据此形成跨模型结论。"
+      }
+    }
+  ]
+}
