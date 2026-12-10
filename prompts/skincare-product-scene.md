@@ -20,7 +20,7 @@ Keep the uploaded skincare jar's exact shape, proportions, matte terracotta text
 
 **[Try this prompt on Infera Lab →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-en-skincare-product-scene&model=nano-banana-3-edit&aspectRatio=1%3A1&prompt=Keep+the+uploaded+skincare+jar%27s+exact+shape%2C+proportions%2C+matte+terracotta+texture%2C+wooden+cap%2C+and+every+single+letter+on+the+label+%28%27TERRA%27+and+%27Botanical+Cream%27%29+100%25+identical+with+zero+alteration.+Place+the+jar+on+a+wet+dark+basalt+stone+slab+beside+a+fresh+eucalyptus+sprig.+Soft+spa+morning+sunlight+from+the+left+casting+a+realistic+wet+reflection+and+gentle+contact+shadow.+Commercial+skincare+campaign+photography%2C+85mm+lens%2C+shallow+depth+of+field.#studio)**
 
-Prefills the original prompt, 1:1 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
+Prefills this prompt, 1:1 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
 
 Download the reference image linked below and upload it in the studio; the link does not upload it automatically.
 

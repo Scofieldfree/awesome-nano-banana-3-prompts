@@ -2,7 +2,7 @@
 
 # [中英双语展览海报](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json)
 
-by [@hx23840](https://github.com/hx23840)
+来源作品: [@hx23840](https://github.com/hx23840) · 提示词适配: Infera Lab
 
 [English](./multilingual-exhibition-poster.md) · [简体中文](./multilingual-exhibition-poster.zh-CN.md)
 

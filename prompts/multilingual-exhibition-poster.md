@@ -2,7 +2,7 @@
 
 # [Dense Multilingual Typography & Small-Print Exhibition Poster](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json)
 
-by [@hx23840](https://github.com/hx23840)
+Source work: [@hx23840](https://github.com/hx23840) · Prompt adaptation: Infera Lab
 
 [English](./multilingual-exhibition-poster.md) · [简体中文](./multilingual-exhibition-poster.zh-CN.md)
 

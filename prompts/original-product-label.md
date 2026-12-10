@@ -20,7 +20,7 @@ Create a square commercial product photograph of one matte ivory cylindrical ski
 
 **[Try this prompt on Infera Lab →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-en-original-product-label&model=nano-banana-3-text&aspectRatio=1%3A1&prompt=Create+a+square+commercial+product+photograph+of+one+matte+ivory+cylindrical+skincare+jar+with+a+flat+sage-green+lid%2C+centered+on+a+pale+limestone+block.+Soft+morning+window+light+from+the+left%2C+gentle+contact+shadow%2C+realistic+ceramic+and+paper+textures%2C+no+other+products.+The+front+label+must+contain+exactly+three+centered+lines+in+clear+dark-green+sans-serif+type%3A+%27OAT%27%2C+%27DAILY+CREAM%27%2C+%2750+ml%27.+Keep+all+three+lines+fully+visible+and+spelled+exactly.+Neutral+warm-gray+background%2C+no+extra+text%2C+no+watermark.#studio)**
 
-Prefills the original prompt, 1:1 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
+Prefills this prompt, 1:1 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
 
 ## Reference images
 

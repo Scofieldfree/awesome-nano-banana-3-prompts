@@ -20,7 +20,7 @@ A clean 2x2 four-panel comic strip telling a funny short story about a cute retr
 
 **[Try this prompt on Infera Lab →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-en-robot-lemon-comic&model=nano-banana-3-text&aspectRatio=1%3A1&prompt=A+clean+2x2+four-panel+comic+strip+telling+a+funny+short+story+about+a+cute+retro+silver+robot+tasting+a+lemon+for+the+first+time.+Vibrant+modern+graphic+novel+line+art+with+crisp+white+gutters+between+panels.+Panel+1%3A+The+silver+robot+curiously+inspects+a+bright+yellow+lemon+with+speech+bubble+%27SCANNING%3A+CITRUS+FRUIT%27.+Panel+2%3A+The+robot+takes+a+big+bite.+Panel+3%3A+The+robot%27s+face+scrunches+up+intensely+with+sparks+popping+out+of+its+ears.+Panel+4%3A+The+robot%27s+digital+screen+eyes+turn+into+dizzy+spirals+with+bold+comic+caption+%27SYSTEM+ERROR%3A+TOO+SOUR%21%27.+Identical+robot+design+across+all+4+panels.#studio)**
 
-Prefills the original prompt, 1:1 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
+Prefills this prompt, 1:1 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
 
 ## Reference images
 

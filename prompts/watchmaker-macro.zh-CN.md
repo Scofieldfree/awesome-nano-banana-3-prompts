@@ -20,7 +20,7 @@ Ultra-detailed 8K editorial macro close-up photograph of a watchmaker's weathere
 
 **[在 Infera Lab 中使用此提示词 →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-zh-watchmaker-macro&model=nano-banana-3-text&aspectRatio=16%3A9&prompt=Ultra-detailed+8K+editorial+macro+close-up+photograph+of+a+watchmaker%27s+weathered+wrist+wearing+a+brushed+titanium+mechanical+chronograph+watch.+Visible+natural+skin+pores%2C+fine+arm+hairs%2C+subtle+fabric+weave+on+a+charcoal+wool+cuff%2C+and+microscopic+brushing+lines+and+anti-reflective+sapphire+glare+on+the+watch+bezel.+Soft+diffused+north-facing+window+light+from+camera+left%2C+shot+on+Hasselblad+X2D+100C+with+90mm+macro+lens+at+f%2F4%2C+raw+unretouched+Kodak+Portra+400+film+realism%2C+zero+plastic+AI+sheen.#studio)**
 
-已预填原始提示词、16:9 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
+已预填此提示词、16:9 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
 
 ## 参考图要求
 

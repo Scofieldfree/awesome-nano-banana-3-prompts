@@ -20,7 +20,7 @@ Keep the uploaded skincare jar's exact shape, proportions, matte terracotta text
 
 **[在 Infera Lab 中使用此提示词 →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-zh-skincare-product-scene&model=nano-banana-3-edit&aspectRatio=1%3A1&prompt=Keep+the+uploaded+skincare+jar%27s+exact+shape%2C+proportions%2C+matte+terracotta+texture%2C+wooden+cap%2C+and+every+single+letter+on+the+label+%28%27TERRA%27+and+%27Botanical+Cream%27%29+100%25+identical+with+zero+alteration.+Place+the+jar+on+a+wet+dark+basalt+stone+slab+beside+a+fresh+eucalyptus+sprig.+Soft+spa+morning+sunlight+from+the+left+casting+a+realistic+wet+reflection+and+gentle+contact+shadow.+Commercial+skincare+campaign+photography%2C+85mm+lens%2C+shallow+depth+of+field.#studio)**
 
-已预填原始提示词、1:1 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
+已预填此提示词、1:1 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
 
 请先下载下方参考图，再在工作室上传；运行链接不会自动上传素材。
 

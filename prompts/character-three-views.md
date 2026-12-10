@@ -20,7 +20,7 @@ Using the reference portrait, generate a clean professional 3-view character tur
 
 **[Try this prompt on Infera Lab →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-en-character-three-views&model=nano-banana-3-edit&aspectRatio=16%3A9&prompt=Using+the+reference+portrait%2C+generate+a+clean+professional+3-view+character+turnaround+sheet+%28front+view%2C+left+side+profile%2C+back+view%29+of+the+exact+same+person+preserving+identical+facial+structure%2C+hairstyle%2C+and+natural+skin+tone.+Dress+them+in+a+tailored+olive+techwear+jacket%2C+dark+tapered+cargo+pants%2C+and+white+minimalist+sneakers.+Relaxed+natural+standing+posture+%28do+not+rigidly+copy+the+input+photo%27s+head+tilt%29.+Neutral+studio+gray+backdrop%2C+even+commercial+key+lighting.#studio)**
 
-Prefills the original prompt, 16:9 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
+Prefills this prompt, 16:9 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
 
 Download the reference image linked below and upload it in the studio; the link does not upload it automatically.
 

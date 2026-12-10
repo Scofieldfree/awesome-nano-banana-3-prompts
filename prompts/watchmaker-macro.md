@@ -20,7 +20,7 @@ Ultra-detailed 8K editorial macro close-up photograph of a watchmaker's weathere
 
 **[Try this prompt on Infera Lab →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-en-watchmaker-macro&model=nano-banana-3-text&aspectRatio=16%3A9&prompt=Ultra-detailed+8K+editorial+macro+close-up+photograph+of+a+watchmaker%27s+weathered+wrist+wearing+a+brushed+titanium+mechanical+chronograph+watch.+Visible+natural+skin+pores%2C+fine+arm+hairs%2C+subtle+fabric+weave+on+a+charcoal+wool+cuff%2C+and+microscopic+brushing+lines+and+anti-reflective+sapphire+glare+on+the+watch+bezel.+Soft+diffused+north-facing+window+light+from+camera+left%2C+shot+on+Hasselblad+X2D+100C+with+90mm+macro+lens+at+f%2F4%2C+raw+unretouched+Kodak+Portra+400+film+realism%2C+zero+plastic+AI+sheen.#studio)**
 
-Prefills the original prompt, 16:9 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
+Prefills this prompt, 16:9 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
 
 ## Reference images
 

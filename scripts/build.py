@@ -65,6 +65,14 @@ def validate(data):
             require(all(c[field].get(l, "").strip() for l in ("en", "zh")), "Missing translation: " + name)
         if "adaptation" in c:
             require(all(c["adaptation"].get(l, "").strip() for l in ("en", "zh")), "Missing adaptation note: " + name)
+        for variation in c.get("variations", []):
+            require("adaptation" in c, "Variations need a shared adaptation note: " + name)
+            for field in ("title", "input"):
+                require(all(variation[field].get(l, "").strip() for l in ("en", "zh")), "Missing variation translation: " + name)
+            variant_prompt = " ".join(variation["prompt"].split()).casefold()
+            require(variant_prompt and variant_prompt not in prompts, "Empty/duplicate variation: " + name)
+            prompts.add(variant_prompt)
+            require(url(variation["sourceUrl"]) and url(variation["preview"]), "Invalid variation source or preview: " + name)
         ref = c["references"]
         require(ref["availability"] in ("available", "source-only", "not-required"), "Invalid references")
         require(ref["required"] == (ref["availability"] != "not-required"), "Conflicting reference state")
@@ -109,7 +117,9 @@ def case_page(c, lang):
     image = c["preview"]["url"]
     if not url(image):
         image = "../" + image
-    out = [GENERATED + "# " + heading, f'by [{source["creator"]}]({source["profileUrl"]})',
+    credit = (f'{tr("Source work", "来源作品")}: [{source["creator"]}]({source["profileUrl"]}) · {tr("Prompt adaptation", "提示词适配")}: Infera Lab'
+              if "adaptation" in c else f'by [{source["creator"]}]({source["profileUrl"]})')
+    out = [GENERATED + "# " + heading, credit,
            f'[English](./{page(c, "en")}) · [简体中文](./{page(c, "zh")})',
            "## " + (tr("Source output preview", "来源作品预览") if "adaptation" in c else tr("Output preview", "效果预览")), f"![{title}]({image})"]
     if c["preview"]["kind"] == "annotated-figure":
@@ -119,8 +129,8 @@ def case_page(c, lang):
             "~~~~text\n" + c["prompt"] + "\n~~~~"]
     if "studio" in c:
         out += [f'**[{tr("Try this prompt on Infera Lab", "在 Infera Lab 中使用此提示词")} →]({product_link("/", "case", lang, c)})**',
-                tr(f'Prefills the original prompt, {c["studio"]["aspectRatio"]} frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.',
-                   f'已预填原始提示词、{c["studio"]["aspectRatio"]} 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。')]
+                tr(f'Prefills this prompt, {c["studio"]["aspectRatio"]} frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.',
+                   f'已预填此提示词、{c["studio"]["aspectRatio"]} 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。')]
         if c["references"]["required"]:
             out += [tr("Download the reference image linked below and upload it in the studio; the link does not upload it automatically.",
                        "请先下载下方参考图，再在工作室上传；运行链接不会自动上传素材。")]
@@ -128,6 +138,15 @@ def case_page(c, lang):
     if c["references"]["availability"] == "source-only":
         out += ["> " + tr("Exact replay is incomplete: original input material is not separately available here.", "精确复现资料尚不完整：此处未单独提供原始输入素材。")]
     out += [f'- [{r["label"]}]({r["url"]})' for r in c["references"]["assets"]]
+    if c.get("variations"):
+        out += ["## " + tr("More views & variations", "更多视角与变体")]
+        for variation in c["variations"]:
+            out += ["### " + variation["title"][lang],
+                    f'[{tr("Source post", "来源原帖")}]({variation["sourceUrl"]})',
+                    f'![{variation["title"][lang]}]({variation["preview"]})',
+                    variation["input"][lang],
+                    "**" + tr("Adapted prompt; source preview shown above.", "适配版提示词；上图为来源作品预览。") + "**",
+                    "~~~~text\n" + variation["prompt"] + "\n~~~~"]
     out += ["## " + tr("Known parameters", "已知参数")]
     if c["parameters"]:
         rows = [tr("| Parameter | Reported/requested value |", "| 参数 | 记录值或提示词要求 |"), "| --- | --- |"]
@@ -157,7 +176,7 @@ def readme(data, lang):
            f'**[{tr("Try online", "在线体验")} →]({product_link("/", "readme-studio", lang)})** · [{tr("Browse the web gallery", "浏览网站图库")}]({product_link("/nano-banana-3-prompts", "readme-gallery", lang)})',
            "## " + tr("How to use", "如何使用")]
     steps = [
-        tr("Choose a task and open a case for the complete original prompt.", "按任务选择案例，打开详情页复制完整原始提示词。"),
+        tr("Choose a task and open a case for the prompt and source notes.", "按任务选择案例，打开详情页查看提示词和来源说明。"),
         tr("Check reference requirements and known parameters; prepare input material first.", "先检查参考图要求和已知参数，需要输入图的案例先准备素材。"),
         tr("Run through a Nano Banana 3 endpoint that supports the required capability. Words such as 8K, transparent or SVG do not configure an API.", "在支持对应能力的 Nano Banana 3 入口运行。提示词中的 8K、透明或 SVG 字样不等于实际 API 配置。"),
         tr("Inspect the output against case notes and source. Preserve failures as observations.", "按案例说明与来源检查输出，失败表现也保留为观察记录。")]

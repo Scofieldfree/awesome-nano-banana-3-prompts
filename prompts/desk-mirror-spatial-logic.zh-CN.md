@@ -20,7 +20,7 @@ A bright minimalist wooden desk photographed straight-on against a clean rectang
 
 **[在 Infera Lab 中使用此提示词 →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-zh-desk-mirror-spatial-logic&model=nano-banana-3-text&aspectRatio=16%3A9&prompt=A+bright+minimalist+wooden+desk+photographed+straight-on+against+a+clean+rectangular+wall+mirror.+Strict+left-to-right+placement+on+the+desk%3A+on+the+far+LEFT+is+a+red+ceramic+mug%3B+in+the+exact+CENTER+is+a+yellow+banana+standing+upright+next+to+a+closed+silver+laptop%3B+on+the+far+RIGHT+is+a+small+green+potted+cactus.+The+wall+mirror+behind+the+desk+accurately+reflects+the+back+sides+of+the+red+mug+on+the+left%2C+the+banana+and+laptop+in+the+center%2C+and+the+cactus+on+the+right.+Soft+natural+daylight%2C+crisp+architectural+photography.#studio)**
 
-已预填原始提示词、16:9 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
+已预填此提示词、16:9 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
 
 ## 参考图要求
 

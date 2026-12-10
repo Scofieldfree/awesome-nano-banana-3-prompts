@@ -35,6 +35,10 @@ If a prompt is adapted, include a bilingual `adaptation` note explaining the cha
 
 改编提示词时，用双语 `adaptation` 说明修改内容及是否已实测；来源作品预览不能作为适配版本的生成结果，保留原作者和来源链接。
 
+Keep related adapted views in the same case with `variations`. Each entry includes a bilingual `title` and `input` requirement, the adapted `prompt`, its `sourceUrl`, and the source `preview` URL. Variations are shown within the case page and do not increase gallery case counts.
+
+同一案例的相关适配视角使用 `variations`，逐项填写双语 `title`、输入要求 `input`、适配版 `prompt`、原帖 `sourceUrl` 和来源预览 `preview`。变体展示在案例页内，不重复计算画廊案例数。
+
 ## Original comparisons / 原创对比
 
 Use the identical prompt and record every attempt, provider model ID, requested settings, output dimensions, date and file checksum. Keep each image in assets/benchmarks/. Include both outputs, even when one performs poorly; a single pair does not establish a model ranking.

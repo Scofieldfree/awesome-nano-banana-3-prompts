@@ -20,7 +20,7 @@ Using the reference portrait, generate a clean professional 3-view character tur
 
 **[在 Infera Lab 中使用此提示词 →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-zh-character-three-views&model=nano-banana-3-edit&aspectRatio=16%3A9&prompt=Using+the+reference+portrait%2C+generate+a+clean+professional+3-view+character+turnaround+sheet+%28front+view%2C+left+side+profile%2C+back+view%29+of+the+exact+same+person+preserving+identical+facial+structure%2C+hairstyle%2C+and+natural+skin+tone.+Dress+them+in+a+tailored+olive+techwear+jacket%2C+dark+tapered+cargo+pants%2C+and+white+minimalist+sneakers.+Relaxed+natural+standing+posture+%28do+not+rigidly+copy+the+input+photo%27s+head+tilt%29.+Neutral+studio+gray+backdrop%2C+even+commercial+key+lighting.#studio)**
 
-已预填原始提示词、16:9 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
+已预填此提示词、16:9 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
 
 请先下载下方参考图，再在工作室上传；运行链接不会自动上传素材。
 

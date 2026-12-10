@@ -20,7 +20,7 @@ Consider the most unusual modern risograph illustration books, show me an illust
 
 **[Try this prompt on Infera Lab →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-en-risograph-city-scene-on-an-open-book-spread&model=nano-banana-3-text&aspectRatio=4%3A3&prompt=Consider+the+most+unusual+modern+risograph+illustration+books%2C+show+me+an+illustrated+page+from+one%2C+it%27s+a+well+produced+matte+uncoated+book.+No+animals.+Contemporary+urban+illustration.+Include+a+caption.#studio)**
 
-Prefills the original prompt, 4:3 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
+Prefills this prompt, 4:3 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
 
 ## Reference images
 

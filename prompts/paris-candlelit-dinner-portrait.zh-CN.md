@@ -20,7 +20,7 @@ candid iPhone photo of a gorgeous woman in her 20s in a black satin slip dress a
 
 **[在 Infera Lab 中使用此提示词 →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-zh-paris-candlelit-dinner-portrait&model=nano-banana-3-text&aspectRatio=4%3A3&prompt=candid+iPhone+photo+of+a+gorgeous+woman+in+her+20s+in+a+black+satin+slip+dress+at+a+candlelit+table+in+an+upscale+Paris+restaurant%2C+holding+a+glass+of+red+wine%2C+gold+jewelry%2C+warm+moody+lighting%2C+elegant+and+classy%2C+looking+just+past+the+camera.#studio)**
 
-已预填原始提示词、4:3 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
+已预填此提示词、4:3 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
 
 ## 参考图要求
 

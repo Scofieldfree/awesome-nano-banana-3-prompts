@@ -1231,6 +1231,522 @@
         "model": "nano-banana-3-text",
         "aspectRatio": "1:1"
       }
+    },
+    {
+      "id": "brand-authenticity-card",
+      "category": "products",
+      "title": {
+        "en": "Luxury Brand Collector Card & Foil Detail",
+        "zh": "品牌收藏卡与压印烫金样机"
+      },
+      "origin": "community",
+      "prompt": "Design a collector card for [BRAND] as a portrait-format studio photograph. Use thick dark paper, a small metallic emblem, understated brand lettering and a fine engraved line pattern. Place the card against a nearly black background with generous empty space. Side lighting should reveal the difference between raised foil, recessed marks and paper fibers. Keep the composition restrained and the entire card visible. Set one small footer line to \"COLLECTOR EDITION\". Use a believable physical print finish rather than glowing digital effects.",
+      "promptLanguage": "en",
+      "adaptation": {
+        "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
+        "zh": "Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。"
+      },
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brand-authenticity-card-c679278e3729.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@AmirMushich",
+        "url": "https://x.com/AmirMushich/status/2130392126273867793",
+        "profileUrl": "https://x.com/AmirMushich"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image. Replace the bracketed subject or brand before use.",
+          "zh": "文生图；使用前替换方括号内的主题或品牌。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "source-reported model",
+          "value": "Nano Banana 3 (creator-reported; API request not published)",
+          "evidence": "https://x.com/AmirMushich/status/2130392121224081425"
+        }
+      ],
+      "usage": {
+        "en": "Choose a brand and inspect the emblem, letterforms, paper grain and embossed relief. Generate the front first; use your resulting card for the two views below.",
+        "zh": "替换品牌后，检查标志、字形、纸张纹理及压印层次。先生成正面，再用自己的结果尝试下方两个视角。"
+      },
+      "limitations": {
+        "en": "The creator shows a branded source card; the adapted wording will produce a different result. Brand lettering and fine foil text still need inspection. Angle prompts require the first generated card.",
+        "zh": "来源作品展示原作者的品牌卡，适配版文案会产生不同结果。品牌文字及细小烫金字仍需检查；后续视角需要首张生成结果。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      },
+      "variations": [
+        {
+          "title": {
+            "en": "View the same card from an angle",
+            "zh": "同一卡片的斜角视图"
+          },
+          "sourceUrl": "https://x.com/AmirMushich/status/2130392130115850413",
+          "preview": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brand-authenticity-card-angle-068db51a253b.jpg",
+          "input": {
+            "en": "Upload the front card you generated. The source preview is the creator’s own card.",
+            "zh": "上传自己生成的卡片正面；此处预览为原作者的卡片。"
+          },
+          "prompt": "Photograph the uploaded card from a low three-quarter angle on a dark tabletop. Preserve its exact print layout, colors, emblem and lettering. Show the thickness of the paper at the near edge and let a narrow soft light pass over the metallic finish. Change the camera position only; do not invent new decoration or text."
+        },
+        {
+          "title": {
+            "en": "Macro study of the paper and foil",
+            "zh": "纸张与金属箔微距"
+          },
+          "sourceUrl": "https://x.com/AmirMushich/status/2130392134268203493",
+          "preview": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brand-authenticity-card-macro-4ab6b5ca500e.jpg",
+          "input": {
+            "en": "Upload the same front card. Inspect which details survive the close crop.",
+            "zh": "上传同一张卡片正面，检查近距离裁切后细节是否保持。"
+          },
+          "prompt": "Make a close-up photograph of the emblem and surrounding paper in the uploaded card. Keep the existing artwork and material colors. Use a shallow plane of focus across the embossed edge, revealing paper fibers and tiny changes in the foil surface. Let the remaining card fall out of focus. Add no new words or symbols."
+        }
+      ]
+    },
+    {
+      "id": "brand-product-macro-detail",
+      "category": "products",
+      "title": {
+        "en": "Art-Directed Product Detail Photography",
+        "zh": "品牌产品局部微距摄影"
+      },
+      "origin": "community",
+      "prompt": "Create an editorial detail photograph of [PRODUCT OR BRAND]. Select one characteristic mechanical joint, control, seam or material transition and build the composition around that detail. Crop away most of the object so the small feature reads as a sculptural landscape. Contrast two appropriate materials through oblique light and deep recess shadows. Put the focal plane on the most tactile edge and allow the surrounding geometry to soften naturally. Use a quiet background with no styling props, captions or decorative water splashes.",
+      "promptLanguage": "en",
+      "adaptation": {
+        "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
+        "zh": "Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。"
+      },
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brand-product-macro-detail-f5ed3b60ec50.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@AmirMushich",
+        "url": "https://x.com/AmirMushich/status/2130427869902033290",
+        "profileUrl": "https://x.com/AmirMushich"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image. Replace the bracketed subject or brand before use.",
+          "zh": "文生图；使用前替换方括号内的主题或品牌。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "source-reported model",
+          "value": "Nano Banana 3 (creator-reported; API request not published)",
+          "evidence": "https://x.com/AmirMushich/status/2130427864667615647"
+        }
+      ],
+      "usage": {
+        "en": "Replace the subject with a specific product. Compare the visible geometry and markings with real product references; inspect the material transition and focus falloff.",
+        "zh": "将主题替换为具体商品，对照真实产品资料检查结构和标记，并观察材质交界与焦点过渡。"
+      },
+      "limitations": {
+        "en": "This is a text-driven interpretation, not evidence of exact product reconstruction. The source photograph and the concise adapted prompt are different works; realistic detail does not establish manufacturing accuracy.",
+        "zh": "这是文字驱动的产品演绎，不代表精确重建商品。来源作品与精简适配版并非同一生成任务；细节逼真不等于制造结构准确。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "modular-audio-plugin-ui",
+      "category": "products",
+      "title": {
+        "en": "Modular Audio Instrument Interface Concepts",
+        "zh": "模块化音频插件界面概念"
+      },
+      "origin": "community",
+      "prompt": "Render an overhead design study for an audio instrument called [PLUGIN NAME]. Organize a landscape rectangular panel into a dark display area, a pale instruction field and a lower row of tactile controls. The display contains a restrained amber frequency trace. Set the lower labels to \"PLAY\", \"A/B\", \"LENGTH\", \"GAIN\", \"SPACE\" and \"GENERATE\". Use satin aluminum, ceramic control surfaces and one brass-colored accent knob. Maintain a clear hierarchy, aligned seams and readable small type. Show the panel as a photographed physical prototype on a neutral studio surface.",
+      "promptLanguage": "en",
+      "adaptation": {
+        "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
+        "zh": "Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。"
+      },
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/modular-audio-plugin-ui-757f37545fc5.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@AmirMushich",
+        "url": "https://x.com/AmirMushich/status/2131041596648935622",
+        "profileUrl": "https://x.com/AmirMushich"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image. Replace the bracketed subject or brand before use.",
+          "zh": "文生图；使用前替换方括号内的主题或品牌。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "source-reported model",
+          "value": "Nano Banana 3 (creator-reported; API request not published)",
+          "evidence": "https://x.com/AmirMushich/status/2131041592395911545"
+        }
+      ],
+      "usage": {
+        "en": "Replace the instrument name and review the display hierarchy, control spacing and label spelling. The alternatives below explore material and layout changes within the same case.",
+        "zh": "替换乐器名称，检查屏幕层级、控件间距和标签拼写。下方变体在同一案例内探索材质与布局变化。"
+      },
+      "limitations": {
+        "en": "These are raster interface and industrial-design concepts, not working plugins or editable UI components. The source thread contains three different original prompts; all prompts here are newly written adaptations.",
+        "zh": "这些是栅格界面及工业设计概念，不是可运行插件或可编辑 UI 组件。来源串文有三套不同原提示词；此处均为重新编写的适配版。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "4:3"
+      },
+      "variations": [
+        {
+          "title": {
+            "en": "Machined aluminum hardware",
+            "zh": "机加工铝制硬件"
+          },
+          "sourceUrl": "https://x.com/AmirMushich/status/2131041600805433465",
+          "preview": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/modular-audio-plugin-ui-aluminum-044a50017475.jpg",
+          "input": {
+            "en": "Text-to-image; this is a separate material study, not an edit of the first panel.",
+            "zh": "文生图；这是独立材质方案，不是对第一张面板的编辑。"
+          },
+          "prompt": "Photograph a compact tabletop sound instrument from directly above. Build its body from brushed aluminum with recessed screen bays, small fasteners and three raised rotary controls. Use a slim waveform display, an e-ink instruction window and tiny restrained labels for playback, gain and export. Leave generous unprinted metal around the controls. Soft light should make the bevels, screw recesses and machining marks readable without an exaggerated metallic shine."
+        },
+        {
+          "title": {
+            "en": "Dark modular control surface",
+            "zh": "深色模块化控制面板"
+          },
+          "sourceUrl": "https://x.com/AmirMushich/status/2131041604844585457",
+          "preview": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/modular-audio-plugin-ui-dark-31baed363873.jpg",
+          "input": {
+            "en": "Text-to-image; compare the dark panel with the other source concepts.",
+            "zh": "文生图；与另外两套来源概念比较深色面板的层级。"
+          },
+          "prompt": "Design an overhead product image of a modular audio controller in a dark graphite enclosure. Divide the surface into aligned tiles with fine visible joints. Place a warm low-contrast waveform at the top, a short instruction field in the center, and three circular controls for length, gain and space below. Reserve a single warm-metal button for generation. Use matte surfaces, readable legends and subtle recess shadows. Keep the surrounding tabletop empty."
+        }
+      ]
+    },
+    {
+      "id": "liquid-chrome-logo-material",
+      "category": "products",
+      "title": {
+        "en": "Recast a Logo in Iridescent Chrome",
+        "zh": "参考 Logo 转虹彩液态铬材质"
+      },
+      "origin": "community",
+      "prompt": "Use the uploaded flat logo as a shape guide. Preserve the outline, holes and relative spacing while presenting the mark as a solid polished metal object. Give the edges a gentle rounded thickness and let broad blue, violet and warm reflections move across the chrome surface. Keep the mark centered on a plain white studio background. Preserve the negative spaces rather than filling them with reflections. Add no lettering, support stand or surrounding objects.",
+      "promptLanguage": "en",
+      "adaptation": {
+        "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
+        "zh": "Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。"
+      },
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/liquid-chrome-logo-material-bf9b26e9557e.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@egeberkina",
+        "url": "https://x.com/egeberkina/status/2131049777466843541",
+        "profileUrl": "https://x.com/egeberkina"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "Upload your own high-contrast logo. The creator’s original flat input is not separately available here.",
+          "zh": "需上传自己的高对比度 Logo；此处未单独提供原作者使用的平面输入图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "source-reported model",
+          "value": "Nano Banana 3 (creator-reported; API request not published)",
+          "evidence": "https://x.com/egeberkina/status/2131049777466843541"
+        }
+      ],
+      "usage": {
+        "en": "Supply your own clean logo. Compare its outline and holes with the result before judging the metal reflections.",
+        "zh": "提供自己的清晰 Logo，先对照检查轮廓和镂空区域，再评价金属反射。"
+      },
+      "limitations": {
+        "en": "The original flat input is not separately supplied. A white background does not establish transparency, and the preview does not prove that this adaptation preserves exact vector geometry.",
+        "zh": "此处未单独提供原始平面输入图。白色背景不等于透明通道；预览也不能证明本适配版能保持精确矢量几何。"
+      }
+    },
+    {
+      "id": "clear-glass-product-series",
+      "category": "products",
+      "title": {
+        "en": "A Consistent Clear-Glass Product Series",
+        "zh": "统一摄影系统下的透明玻璃产品系列"
+      },
+      "origin": "community",
+      "prompt": "Make a studio image of [OBJECT] imagined as a clear glass sculpture. Keep enough of its silhouette and structural parts for the object to remain recognizable, while replacing every visible material with colorless glass. Center the complete object against a uniform light-gray background with ample space around it. Use a level camera, soft edge lighting and one restrained contact shadow. For a series, keep the framing, gray background and lighting consistent as the object changes. Avoid labels, dramatic colored glow and environmental props.",
+      "promptLanguage": "en",
+      "adaptation": {
+        "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
+        "zh": "Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。"
+      },
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/clear-glass-product-series-d807dc7bc49a.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@egeberkina",
+        "url": "https://x.com/egeberkina/status/2130610035050901701",
+        "profileUrl": "https://x.com/egeberkina"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image. Replace the bracketed subject or brand before use.",
+          "zh": "文生图；使用前替换方括号内的主题或品牌。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "source-reported model",
+          "value": "Nano Banana 3 (creator-reported; API request not published)",
+          "evidence": "https://x.com/egeberkina/status/2130610035050901701"
+        }
+      ],
+      "usage": {
+        "en": "Replace the object and compare several outputs for framing, background tone and recognizability. Inspect refraction through overlapping parts.",
+        "zh": "替换物件，并比较多张结果的构图、背景色及可识别性，检查部件叠加处的折射。"
+      },
+      "limitations": {
+        "en": "The source prompt includes an 8K request, but API settings and full output dimensions were not verified. Photographic glass appearance does not establish a physically correct or manufacturable object.",
+        "zh": "原提示词包含 8K 要求，但未核验 API 设置和完整输出尺寸。玻璃摄影外观不代表物体物理正确或可制造。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "garlic-mushroom-pasta-recipe",
+      "category": "infographics",
+      "title": {
+        "en": "Ingredient-to-Plate Pasta Recipe Infographic",
+        "zh": "从食材到成品的意面食谱信息图"
+      },
+      "origin": "community",
+      "prompt": "Lay out a portrait recipe card for creamy mushroom pasta on a white background. Put the recipe title at the top, then a row of ingredient photographs with quantities: 200 g spaghetti, 150 g mushrooms, 3 garlic cloves, 200 ml cream and 1 tbsp olive oil, plus parmesan and parsley. Below, use three numbered stages for boiling pasta, cooking mushrooms and combining the sauce. Connect them with thin arrows and finish with a larger image of the plated dish. Keep labels short and readable; leave clear separation between ingredients and steps.",
+      "promptLanguage": "en",
+      "adaptation": {
+        "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
+        "zh": "Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。"
+      },
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/garlic-mushroom-pasta-recipe-42636d7a1ea5.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@egeberkina",
+        "url": "https://x.com/egeberkina/status/2130686860368150661",
+        "profileUrl": "https://x.com/egeberkina"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image is required by this recipe.",
+          "zh": "文生图；此食谱不要求参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "source-reported model",
+          "value": "Nano Banana 3 (creator-reported; API request not published)",
+          "evidence": "https://x.com/egeberkina/status/2130686860368150661"
+        }
+      ],
+      "usage": {
+        "en": "Check every ingredient quantity, step order and connecting arrow. The creator placed the original prompt in image ALT text and reused an earlier recipe prompt on Nano Banana 3.",
+        "zh": "逐项检查食材用量、步骤顺序和连接箭头。原作者把提示词放在图片 ALT 中，并将早期食谱提示词用于 Nano Banana 3 复测。"
+      },
+      "limitations": {
+        "en": "The displayed recipe is the creator’s source output. Added cooking times, serving counts or instructions should be reviewed separately; they are not guaranteed by the adapted image prompt.",
+        "zh": "展示的是原作者的来源结果。额外出现的烹饪时间、份数或操作说明需另行核对，不能由适配版图像提示词保证。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "miniature-person-phone-cleaning",
+      "category": "portraits",
+      "title": {
+        "en": "A Miniature Person Cleaning a Giant Phone",
+        "zh": "参考人物变微缩手机清洁场景"
+      },
+      "origin": "community",
+      "prompt": "Place the person from the uploaded portrait into a miniature scene while keeping their recognizable facial features. They are now only a few centimeters tall and are cleaning the surface of a full-size smartphone with a tiny mop. Rest the phone on a fallen tree trunk in a quiet woodland. Show the person, tool and forest reflected in the dark screen. Use an elevated portrait composition, soft daylight and a narrow depth of field to make the scale contrast convincing. Keep the hands, tool contact and reflections physically coherent.",
+      "promptLanguage": "en",
+      "adaptation": {
+        "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
+        "zh": "Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。"
+      },
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/miniature-person-phone-cleaning-6a8dcadcb131.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@MrDasCreates",
+        "url": "https://x.com/MrDasCreates/status/2130369673485263190",
+        "profileUrl": "https://x.com/MrDasCreates"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "A portrait is required. Use your own photo; the original input portrait is not separately supplied.",
+          "zh": "需要人像参考图。请使用自己的照片；此处未单独提供原始输入人像。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "source-reported model",
+          "value": "Nano Banana 3 (creator-reported; API request not published)",
+          "evidence": "https://x.com/MrDasCreates/status/2130369406140391540"
+        }
+      ],
+      "usage": {
+        "en": "Upload your own portrait. Inspect the face, hands, contact between the mop and screen, the reflection and the relative scale of the person and phone.",
+        "zh": "上传自己的人像，检查脸部、手部、拖把与屏幕的接触、倒影，以及人物和手机的相对尺度。"
+      },
+      "limitations": {
+        "en": "The exact original portrait is not separately provided. The preview belongs to the creator’s source prompt; identity preservation and reflection consistency have not been tested with this adaptation.",
+        "zh": "此处未单独提供原始人像。预览属于原作者的原提示词结果，尚未实测本适配版的人物身份保持和反射一致性。"
+      }
+    },
+    {
+      "id": "clay-clockmaker-workshop",
+      "category": "games",
+      "title": {
+        "en": "Handmade Clay Character in a Clock Workshop",
+        "zh": "定格黏土角色与钟表作坊"
+      },
+      "origin": "community",
+      "prompt": "Build a photographed stop-motion set around [CHARACTER], a handmade clay figure working at a clock repair bench during a snowy evening. Let fingerprints remain in the sculpted face and hands. Use cloth for the scarf, wood for the bench and small metal gears among the tools. Warm light from a desk lamp should contrast with the cool window. Compose the scene around the character’s careful hand movement and a partly repaired clock. Keep the miniature materials tactile and avoid lettering or a glossy toy finish.",
+      "promptLanguage": "en",
+      "adaptation": {
+        "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
+        "zh": "Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。"
+      },
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/clay-clockmaker-workshop-aa63aa70c746.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@darthjav",
+        "url": "https://x.com/darthjav/status/2130659983302013137",
+        "profileUrl": "https://x.com/darthjav"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image. Replace the bracketed subject or brand before use.",
+          "zh": "文生图；使用前替换方括号内的主题或品牌。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "source-reported model",
+          "value": "Nano Banana 3 (creator-reported; API request not published)",
+          "evidence": "https://x.com/darthjav/status/2130659982421238255"
+        }
+      ],
+      "usage": {
+        "en": "Replace the character description. Check the hands, miniature materials and scene continuity. To explore editing, reuse your own first output and request a scarf-color change.",
+        "zh": "替换角色描述，检查手部、微缩材质和场景连续性。如需探索编辑，可使用自己的首张结果尝试只修改围巾颜色。"
+      },
+      "limitations": {
+        "en": "The source suggests a scarf-color follow-up, but no complete multi-turn evaluation is supplied. The adaptation has not been run and does not establish consistent character identity between outputs.",
+        "zh": "来源建议后续修改围巾颜色，但未提供完整多轮评测。本适配版尚未运行，也不能证明跨图角色身份一致。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "retro-adventure-game-background",
+      "category": "games",
+      "title": {
+        "en": "A Retro Point-and-Click Adventure Background",
+        "zh": "复古点选冒险游戏背景"
+      },
+      "origin": "community",
+      "prompt": "Paint a background for a classic point-and-click adventure set in [LOCATION]. Establish a clear foreground route, a strong central landmark and a few readable interactive-looking objects along the edges. Use layered depth, restrained colors and carefully placed pools of light to guide the eye. Leave the scene unoccupied so a game character can be composited later. Deliver a widescreen environment illustration with no interface, captions or embedded lettering. Keep the visual language consistent across architecture, rocks and props.",
+      "promptLanguage": "en",
+      "adaptation": {
+        "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
+        "zh": "Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。"
+      },
+      "preview": {
+        "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/retro-adventure-game-background-d393d9115263.jpg",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@javilopen",
+        "url": "https://x.com/javilopen/status/2130805762167644368",
+        "profileUrl": "https://x.com/javilopen"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image. Replace the bracketed subject or brand before use.",
+          "zh": "文生图；使用前替换方括号内的主题或品牌。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "source-reported model",
+          "value": "Nano Banana 3 (creator-reported; API request not published)",
+          "evidence": "https://x.com/javilopen/status/2130805762167644368"
+        }
+      ],
+      "usage": {
+        "en": "Replace the location. Check the walkable space, landmark hierarchy and foreground separation. Plan interaction hotspots separately from the image.",
+        "zh": "替换地点，检查可行走空间、地标层级和前景分离；交互热点需要独立规划。"
+      },
+      "limitations": {
+        "en": "The source calls its result pixel art, but a strict pixel grid was not verified. This adaptation requests background illustration; it does not provide a tile set, collision map or playable game.",
+        "zh": "来源把结果称为像素画，但未核验严格像素网格。本适配版请求背景插画，不包含图块集、碰撞地图或可运行游戏。"
+      },
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "16:9"
+      }
     }
   ],
   "comparisons": [

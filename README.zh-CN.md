@@ -6,7 +6,7 @@
 
 收录可复制提示词、效果预览、作者来源、参考图要求和实际使用局限。
 
-**25 个案例 · 8 类任务 · 更新于 2026-12-11**
+**34 个案例 · 8 类任务 · 更新于 2026-12-11**
 
 使用说明提供中英双语；适配版提示词与来源作品预览会明确标注。
 
@@ -16,7 +16,7 @@
 
 ## 如何使用
 
-1. 按任务选择案例，打开详情页复制完整原始提示词。
+1. 按任务选择案例，打开详情页查看提示词和来源说明。
 2. 先检查参考图要求和已知参数，需要输入图的案例先准备素材。
 3. 在支持对应能力的 Nano Banana 3 入口运行。提示词中的 8K、透明或 SVG 字样不等于实际 API 配置。
 4. 按案例说明与来源检查输出，失败表现也保留为观察记录。
@@ -31,14 +31,14 @@
 
 | 任务 | 案例数 |
 | --- | ---: |
-| [电商产品图](#category-products) | 5 |
+| [电商产品图](#category-products) | 10 |
 | [海报排版](#category-posters) | 2 |
-| [人物摄影](#category-portraits) | 4 |
+| [人物摄影](#category-portraits) | 5 |
 | [透明素材](#category-transparent) | 2 |
 | [图层拆分与局部编辑](#category-layers) | 2 |
 | [可编辑 SVG](#category-svg) | 3 |
-| [信息图与地图](#category-infographics) | 2 |
-| [游戏素材、角色与插画](#category-games) | 5 |
+| [信息图与地图](#category-infographics) | 3 |
+| [游戏素材、角色与插画](#category-games) | 7 |
 
 ## 案例画廊
 
@@ -57,6 +57,16 @@
 <tr>
 <td width="33%" valign="top"><a href="prompts/ink-filled-teacup-and-its-mirror-reflection.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/ink-filled-teacup-and-its-mirror-reflection-preview-988ae2747154.webp" alt="墨水茶杯与镜中倒影" width="260" /></a><br /><a href="https://x.com/vectro/status/2130523745999565283"><strong>墨水茶杯与镜中倒影</strong></a><br /><sub><a href="https://x.com/vectro">@vectro</a> · <a href="prompts/ink-filled-teacup-and-its-mirror-reflection.zh-CN.md">完整提示词</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/original-product-label.zh-CN.md"><img src="assets/benchmarks/original-product-label/nano-banana-3.jpg" alt="日用面霜产品标签" width="260" /></a><br /><a href="prompts/original-product-label.zh-CN.md"><strong>日用面霜产品标签</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/original-product-label.zh-CN.md">完整提示词</a> · <a href="https://nanobanana3.pictures/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-nano-banana-3-prompts&amp;utm_content=card-zh-original-product-label&amp;model=nano-banana-3-text&amp;aspectRatio=1%3A1&amp;prompt=Create+a+square+commercial+product+photograph+of+one+matte+ivory+cylindrical+skincare+jar+with+a+flat+sage-green+lid%2C+centered+on+a+pale+limestone+block.+Soft+morning+window+light+from+the+left%2C+gentle+contact+shadow%2C+realistic+ceramic+and+paper+textures%2C+no+other+products.+The+front+label+must+contain+exactly+three+centered+lines+in+clear+dark-green+sans-serif+type%3A+%27OAT%27%2C+%27DAILY+CREAM%27%2C+%2750+ml%27.+Keep+all+three+lines+fully+visible+and+spelled+exactly.+Neutral+warm-gray+background%2C+no+extra+text%2C+no+watermark.#studio">在线尝试</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/brand-authenticity-card.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brand-authenticity-card-c679278e3729.jpg" alt="品牌收藏卡与压印烫金样机" width="260" /></a><br /><a href="https://x.com/AmirMushich/status/2130392126273867793"><strong>品牌收藏卡与压印烫金样机</strong></a><br /><sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · <a href="prompts/brand-authenticity-card.zh-CN.md">适配版提示词</a> · <a href="https://nanobanana3.pictures/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-nano-banana-3-prompts&amp;utm_content=card-zh-brand-authenticity-card&amp;model=nano-banana-3-text&amp;aspectRatio=9%3A16&amp;prompt=Design+a+collector+card+for+%5BBRAND%5D+as+a+portrait-format+studio+photograph.+Use+thick+dark+paper%2C+a+small+metallic+emblem%2C+understated+brand+lettering+and+a+fine+engraved+line+pattern.+Place+the+card+against+a+nearly+black+background+with+generous+empty+space.+Side+lighting+should+reveal+the+difference+between+raised+foil%2C+recessed+marks+and+paper+fibers.+Keep+the+composition+restrained+and+the+entire+card+visible.+Set+one+small+footer+line+to+%22COLLECTOR+EDITION%22.+Use+a+believable+physical+print+finish+rather+than+glowing+digital+effects.#studio">在线尝试</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/brand-product-macro-detail.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brand-product-macro-detail-f5ed3b60ec50.jpg" alt="品牌产品局部微距摄影" width="260" /></a><br /><a href="https://x.com/AmirMushich/status/2130427869902033290"><strong>品牌产品局部微距摄影</strong></a><br /><sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · <a href="prompts/brand-product-macro-detail.zh-CN.md">适配版提示词</a> · <a href="https://nanobanana3.pictures/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-nano-banana-3-prompts&amp;utm_content=card-zh-brand-product-macro-detail&amp;model=nano-banana-3-text&amp;aspectRatio=9%3A16&amp;prompt=Create+an+editorial+detail+photograph+of+%5BPRODUCT+OR+BRAND%5D.+Select+one+characteristic+mechanical+joint%2C+control%2C+seam+or+material+transition+and+build+the+composition+around+that+detail.+Crop+away+most+of+the+object+so+the+small+feature+reads+as+a+sculptural+landscape.+Contrast+two+appropriate+materials+through+oblique+light+and+deep+recess+shadows.+Put+the+focal+plane+on+the+most+tactile+edge+and+allow+the+surrounding+geometry+to+soften+naturally.+Use+a+quiet+background+with+no+styling+props%2C+captions+or+decorative+water+splashes.#studio">在线尝试</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/modular-audio-plugin-ui.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/modular-audio-plugin-ui-757f37545fc5.jpg" alt="模块化音频插件界面概念" width="260" /></a><br /><a href="https://x.com/AmirMushich/status/2131041596648935622"><strong>模块化音频插件界面概念</strong></a><br /><sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · <a href="prompts/modular-audio-plugin-ui.zh-CN.md">适配版提示词</a> · <a href="https://nanobanana3.pictures/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-nano-banana-3-prompts&amp;utm_content=card-zh-modular-audio-plugin-ui&amp;model=nano-banana-3-text&amp;aspectRatio=4%3A3&amp;prompt=Render+an+overhead+design+study+for+an+audio+instrument+called+%5BPLUGIN+NAME%5D.+Organize+a+landscape+rectangular+panel+into+a+dark+display+area%2C+a+pale+instruction+field+and+a+lower+row+of+tactile+controls.+The+display+contains+a+restrained+amber+frequency+trace.+Set+the+lower+labels+to+%22PLAY%22%2C+%22A%2FB%22%2C+%22LENGTH%22%2C+%22GAIN%22%2C+%22SPACE%22+and+%22GENERATE%22.+Use+satin+aluminum%2C+ceramic+control+surfaces+and+one+brass-colored+accent+knob.+Maintain+a+clear+hierarchy%2C+aligned+seams+and+readable+small+type.+Show+the+panel+as+a+photographed+physical+prototype+on+a+neutral+studio+surface.#studio">在线尝试</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/liquid-chrome-logo-material.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/liquid-chrome-logo-material-bf9b26e9557e.jpg" alt="参考 Logo 转虹彩液态铬材质" width="260" /></a><br /><a href="https://x.com/egeberkina/status/2131049777466843541"><strong>参考 Logo 转虹彩液态铬材质</strong></a><br /><sub><a href="https://x.com/egeberkina">@egeberkina</a> · <a href="prompts/liquid-chrome-logo-material.zh-CN.md">适配版提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/clear-glass-product-series.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/clear-glass-product-series-d807dc7bc49a.jpg" alt="统一摄影系统下的透明玻璃产品系列" width="260" /></a><br /><a href="https://x.com/egeberkina/status/2130610035050901701"><strong>统一摄影系统下的透明玻璃产品系列</strong></a><br /><sub><a href="https://x.com/egeberkina">@egeberkina</a> · <a href="prompts/clear-glass-product-series.zh-CN.md">适配版提示词</a> · <a href="https://nanobanana3.pictures/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-nano-banana-3-prompts&amp;utm_content=card-zh-clear-glass-product-series&amp;model=nano-banana-3-text&amp;aspectRatio=1%3A1&amp;prompt=Make+a+studio+image+of+%5BOBJECT%5D+imagined+as+a+clear+glass+sculpture.+Keep+enough+of+its+silhouette+and+structural+parts+for+the+object+to+remain+recognizable%2C+while+replacing+every+visible+material+with+colorless+glass.+Center+the+complete+object+against+a+uniform+light-gray+background+with+ample+space+around+it.+Use+a+level+camera%2C+soft+edge+lighting+and+one+restrained+contact+shadow.+For+a+series%2C+keep+the+framing%2C+gray+background+and+lighting+consistent+as+the+object+changes.+Avoid+labels%2C+dramatic+colored+glow+and+environmental+props.#studio">在线尝试</a></sub></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -85,7 +95,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="prompts/beige-suit-in-a-concrete-interior.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/beige-suit-in-a-concrete-interior-preview-98b2d2012753.webp" alt="混凝土建筑中的米色西装" width="260" /></a><br /><a href="https://x.com/Dav338876/status/2130535701351686175"><strong>混凝土建筑中的米色西装</strong></a><br /><sub><a href="https://x.com/Dav338876">@Dav338876</a> · <a href="prompts/beige-suit-in-a-concrete-interior.zh-CN.md">完整提示词</a></sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top"><a href="prompts/miniature-person-phone-cleaning.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/miniature-person-phone-cleaning-6a8dcadcb131.jpg" alt="参考人物变微缩手机清洁场景" width="260" /></a><br /><a href="https://x.com/MrDasCreates/status/2130369673485263190"><strong>参考人物变微缩手机清洁场景</strong></a><br /><sub><a href="https://x.com/MrDasCreates">@MrDasCreates</a> · <a href="prompts/miniature-person-phone-cleaning.zh-CN.md">适配版提示词</a></sub></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -134,7 +144,7 @@
 <tr>
 <td width="33%" valign="top"><a href="prompts/coffee-lifecycle-infographic.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/coffee-lifecycle-infographic-preview-d6491fb2c74f.jpg" alt="咖啡生命周期信息图" width="260" /></a><br /><a href="https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"><strong>咖啡生命周期信息图</strong></a><br /><sub><a href="https://github.com/hx23840">@hx23840</a> · <a href="prompts/coffee-lifecycle-infographic.zh-CN.md">完整提示词</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/liberty-city-subway-map.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/liberty-city-subway-map-preview-d5f11ad6031d.webp" alt="GTA 自由城超写实地铁线路图" width="260" /></a><br /><a href="https://x.com/thelensofpeet/status/2130389700317721013"><strong>GTA 自由城超写实地铁线路图</strong></a><br /><sub><a href="https://x.com/thelensofpeet">@thelensofpeet</a> · <a href="prompts/liberty-city-subway-map.zh-CN.md">完整提示词</a></sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top"><a href="prompts/garlic-mushroom-pasta-recipe.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/garlic-mushroom-pasta-recipe-42636d7a1ea5.jpg" alt="从食材到成品的意面食谱信息图" width="260" /></a><br /><a href="https://x.com/egeberkina/status/2130686860368150661"><strong>从食材到成品的意面食谱信息图</strong></a><br /><sub><a href="https://x.com/egeberkina">@egeberkina</a> · <a href="prompts/garlic-mushroom-pasta-recipe.zh-CN.md">适配版提示词</a> · <a href="https://nanobanana3.pictures/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-nano-banana-3-prompts&amp;utm_content=card-zh-garlic-mushroom-pasta-recipe&amp;model=nano-banana-3-text&amp;aspectRatio=9%3A16&amp;prompt=Lay+out+a+portrait+recipe+card+for+creamy+mushroom+pasta+on+a+white+background.+Put+the+recipe+title+at+the+top%2C+then+a+row+of+ingredient+photographs+with+quantities%3A+200+g+spaghetti%2C+150+g+mushrooms%2C+3+garlic+cloves%2C+200+ml+cream+and+1+tbsp+olive+oil%2C+plus+parmesan+and+parsley.+Below%2C+use+three+numbered+stages+for+boiling+pasta%2C+cooking+mushrooms+and+combining+the+sauce.+Connect+them+with+thin+arrows+and+finish+with+a+larger+image+of+the+plated+dish.+Keep+labels+short+and+readable%3B+leave+clear+separation+between+ingredients+and+steps.#studio">在线尝试</a></sub></td>
 </tr>
 </table>
 
@@ -151,6 +161,11 @@
 <tr>
 <td width="33%" valign="top"><a href="prompts/walk-and-jump-cycles-for-a-side-scrolling-game.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/walk-and-jump-cycles-for-a-side-scrolling-game-preview-638aa7882cd4.webp" alt="横版游戏角色的走跳动作表" width="260" /></a><br /><a href="https://x.com/fmontes/status/2130476669245022403"><strong>横版游戏角色的走跳动作表</strong></a><br /><sub><a href="https://x.com/fmontes">@fmontes</a> · <a href="prompts/walk-and-jump-cycles-for-a-side-scrolling-game.zh-CN.md">完整提示词</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/underwater-reef-panorama-for-a-360-degree-viewer.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/underwater-reef-panorama-for-a-360-degree-viewer-preview-7eabcb1c8685.webp" alt="供全景浏览的海底珊瑚礁" width="260" /></a><br /><a href="https://x.com/MAsizhi/status/2130511990326190182"><strong>供全景浏览的海底珊瑚礁</strong></a><br /><sub><a href="https://x.com/MAsizhi">@MAsizhi</a> · <a href="prompts/underwater-reef-panorama-for-a-360-degree-viewer.zh-CN.md">完整提示词</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/clay-clockmaker-workshop.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/clay-clockmaker-workshop-aa63aa70c746.jpg" alt="定格黏土角色与钟表作坊" width="260" /></a><br /><a href="https://x.com/darthjav/status/2130659983302013137"><strong>定格黏土角色与钟表作坊</strong></a><br /><sub><a href="https://x.com/darthjav">@darthjav</a> · <a href="prompts/clay-clockmaker-workshop.zh-CN.md">适配版提示词</a> · <a href="https://nanobanana3.pictures/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-nano-banana-3-prompts&amp;utm_content=card-zh-clay-clockmaker-workshop&amp;model=nano-banana-3-text&amp;aspectRatio=9%3A16&amp;prompt=Build+a+photographed+stop-motion+set+around+%5BCHARACTER%5D%2C+a+handmade+clay+figure+working+at+a+clock+repair+bench+during+a+snowy+evening.+Let+fingerprints+remain+in+the+sculpted+face+and+hands.+Use+cloth+for+the+scarf%2C+wood+for+the+bench+and+small+metal+gears+among+the+tools.+Warm+light+from+a+desk+lamp+should+contrast+with+the+cool+window.+Compose+the+scene+around+the+character%E2%80%99s+careful+hand+movement+and+a+partly+repaired+clock.+Keep+the+miniature+materials+tactile+and+avoid+lettering+or+a+glossy+toy+finish.#studio">在线尝试</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/retro-adventure-game-background.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/retro-adventure-game-background-d393d9115263.jpg" alt="复古点选冒险游戏背景" width="260" /></a><br /><a href="https://x.com/javilopen/status/2130805762167644368"><strong>复古点选冒险游戏背景</strong></a><br /><sub><a href="https://x.com/javilopen">@javilopen</a> · <a href="prompts/retro-adventure-game-background.zh-CN.md">适配版提示词</a> · <a href="https://nanobanana3.pictures/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-nano-banana-3-prompts&amp;utm_content=card-zh-retro-adventure-game-background&amp;model=nano-banana-3-text&amp;aspectRatio=16%3A9&amp;prompt=Paint+a+background+for+a+classic+point-and-click+adventure+set+in+%5BLOCATION%5D.+Establish+a+clear+foreground+route%2C+a+strong+central+landmark+and+a+few+readable+interactive-looking+objects+along+the+edges.+Use+layered+depth%2C+restrained+colors+and+carefully+placed+pools+of+light+to+guide+the+eye.+Leave+the+scene+unoccupied+so+a+game+character+can+be+composited+later.+Deliver+a+widescreen+environment+illustration+with+no+interface%2C+captions+or+embedded+lettering.+Keep+the+visual+language+consistent+across+architecture%2C+rocks+and+props.#studio">在线尝试</a></sub></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
