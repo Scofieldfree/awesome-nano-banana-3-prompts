@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "categories": [
     {
       "id": "products",
@@ -513,7 +513,7 @@
         "zh": "咖啡生命周期信息图"
       },
       "origin": "community",
-      "prompt": "Create a clean vertical 4:5 minimalist flat-vector infographic titled 'From Seed to Cup: Specialty Coffee Lifecycle' on a warm cream background with deep forest green accents. Divided into 4 clearly numbered horizontal cards with crisp vector icons and directional arrows: '1. Cultivation — High-altitude cherries grown in volcanic soil', '2. Harvesting — Hand-picked at peak ripeness', '3. Roasting — Precision heat unlocks aroma', '4. Brewing — 93°C water extraction for balanced flavor'. Balanced whitespace, bold geometric sans-serif headings, 100% legible body text, zero gibberish.",
+      "prompt": "Create a clean vertical 4:5 minimalist flat-vector infographic titled 'From Seed to Cup: Specialty Coffee Lifecycle' on a warm cream background with deep forest green accents. Divided into 4 clearly numbered horizontal cards with crisp vector icons and directional arrows: '1. Cultivation — High-altitude cherries grown in volcanic soil', '2. Harvesting — Hand-picked at peak ripeness', '3. Roasting — Precision heat unlocks aroma', '4. Brewing — 93°C water extraction for balanced flavor'. Balanced whitespace, bold geometric sans-serif headings, 100% legible body text, zero gibberish. Below the four numbered cards, place a small, readable footer reading exactly \"INFERA LAB · NANOBANANA3.PICTURES\", aligned with the infographic grid and separated from the process captions by clear whitespace.",
       "promptLanguage": "en",
       "preview": {
         "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/coffee-lifecycle-infographic-preview-d6491fb2c74f.jpg",
@@ -557,6 +557,10 @@
       "limitations": {
         "en": "Search settings were not recorded. Check factual content and caption spelling separately.",
         "zh": "未记录搜索设置；需分别核对内容事实与文字拼写。"
+      },
+      "adaptation": {
+        "en": "",
+        "zh": ""
       }
     },
     {
@@ -625,7 +629,7 @@
         "zh": "Frequency 2026 分层音乐节海报"
       },
       "origin": "community",
-      "prompt": "A bold experimental graphic poster for an underground electronic music festival, featuring concentric waveform patterns, fragmented geometric shapes, abstract speaker silhouettes, orbital rings, modular grid systems, and intricate optical patterns. Acid green, electric purple, black, and metallic gray palette. Oversized futuristic typography \"FREQUENCY 2026\", vertically arranged artist names, date information, and a barcode-inspired graphic footer. High-contrast vector composition with complex overlapping graphic elements.",
+      "prompt": "A bold experimental graphic poster for an underground electronic music festival, featuring concentric waveform patterns, fragmented geometric shapes, abstract speaker silhouettes, orbital rings, modular grid systems, and intricate optical patterns. Acid green, electric purple, black, and metallic gray palette. Oversized futuristic typography \"FREQUENCY 2026\", vertically arranged artist names, date information, and a barcode-inspired graphic footer. High-contrast vector composition with complex overlapping graphic elements. Add a separate small, readable line within the barcode-inspired footer reading exactly \"INFERA LAB · NANOBANANA3.PICTURES\", aligned with the modular grid and visually secondary to the festival title.",
       "promptLanguage": "en",
       "preview": {
         "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/frequency-festival-svg-preview-2ea9afc77e0f.webp",
@@ -653,6 +657,10 @@
       "limitations": {
         "en": "This is a raster preview of an SVG example. The WebP is not an editable vector file.",
         "zh": "这是 SVG 示例的栅格预览；WebP 本身不是可编辑矢量文件。"
+      },
+      "adaptation": {
+        "en": "",
+        "zh": ""
       }
     },
     {
@@ -663,7 +671,7 @@
         "zh": "PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报"
       },
       "origin": "community",
-      "prompt": "A minimalist mid-century modern poster for a jazz festival in Paris, bold geometric saxophone silhouette, warm terracotta, navy, and cream palette, clean title 'PARIS JAZZ 2026'.",
+      "prompt": "A minimalist mid-century modern poster for a jazz festival in Paris, bold geometric saxophone silhouette, warm terracotta, navy, and cream palette, clean title 'PARIS JAZZ 2026'. Add one small, readable footer line reading exactly \"NANOBANANA3.PICTURES\", aligned with the poster grid and visually secondary to the title.",
       "promptLanguage": "en",
       "preview": {
         "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/paris-jazz-2026-editable-layered-svg-poster-preview-89289c667438.webp",
@@ -685,12 +693,16 @@
       },
       "parameters": [],
       "usage": {
-        "en": "Use the original prompt with the source’s SVG generation workflow. Inspect editable text in a vector editor.",
-        "zh": "按来源中的 SVG 工作流使用原提示词，在矢量编辑器里检查文字是否可编辑。"
+        "en": "Use this prompt with the source’s SVG generation workflow. Inspect editable text in a vector editor.",
+        "zh": "按来源中的 SVG 工作流使用此提示词，在矢量编辑器里检查文字是否可编辑。"
       },
       "limitations": {
         "en": "Requesting a poster alone does not select SVG output. Follow the source’s task/output settings.",
         "zh": "仅在提示词里要求海报不会自动选择 SVG 输出；需按来源配置任务或输出格式。"
+      },
+      "adaptation": {
+        "en": "",
+        "zh": ""
       }
     },
     {
@@ -977,7 +989,7 @@
         "zh": "摊开的城市孔版印刷画册"
       },
       "origin": "community",
-      "prompt": "Consider the most unusual modern risograph illustration books, show me an illustrated page from one, it's a well produced matte uncoated book. No animals. Contemporary urban illustration. Include a caption.",
+      "prompt": "Consider the most unusual modern risograph illustration books, show me an illustrated page from one, it's a well produced matte uncoated book. No animals. Contemporary urban illustration. Include a caption. Print a small, readable line reading exactly \"INFERA LAB / NANOBANANA3.PICTURES\" along the lower page margin, following the page perspective and printed ink texture without covering the illustration or caption.",
       "promptLanguage": "en",
       "preview": {
         "url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/risograph-city-scene-on-an-open-book-spread-preview-6b9ddd31e364.webp",
@@ -1009,6 +1021,10 @@
       "studio": {
         "model": "nano-banana-3-text",
         "aspectRatio": "4:3"
+      },
+      "adaptation": {
+        "en": "",
+        "zh": ""
       }
     },
     {
@@ -1240,7 +1256,7 @@
         "zh": "品牌收藏卡与压印烫金样机"
       },
       "origin": "community",
-      "prompt": "Design a collector card for [BRAND] as a portrait-format studio photograph. Use thick dark paper, a small metallic emblem, understated brand lettering and a fine engraved line pattern. Place the card against a nearly black background with generous empty space. Side lighting should reveal the difference between raised foil, recessed marks and paper fibers. Keep the composition restrained and the entire card visible. Set one small footer line to \"COLLECTOR EDITION\". Use a believable physical print finish rather than glowing digital effects.",
+      "prompt": "Design a collector card for INFERA LAB as a portrait-format studio photograph. Use thick dark paper, a small metallic emblem, understated brand lettering and a fine engraved line pattern. Place the card against a nearly black background with generous empty space. Side lighting should reveal the difference between raised foil, recessed marks and paper fibers. Keep the composition restrained and the entire card visible. Set the brand lettering to exactly \"INFERA LAB\". Keep one small footer line reading \"COLLECTOR EDITION\" and place \"NANOBANANA3.PICTURES\" on a separate readable line beneath it, aligned with the card layout. Use a believable physical print finish rather than glowing digital effects.",
       "promptLanguage": "en",
       "adaptation": {
         "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",
@@ -1260,8 +1276,8 @@
         "availability": "not-required",
         "assets": [],
         "description": {
-          "en": "Text-to-image. Replace the bracketed subject or brand before use.",
-          "zh": "文生图；使用前替换方括号内的主题或品牌。"
+          "en": "Text-to-image; no reference image is required for the front card.",
+          "zh": "文生图；卡片正面不要求参考图。"
         }
       },
       "parameters": [
@@ -1272,8 +1288,8 @@
         }
       ],
       "usage": {
-        "en": "Choose a brand and inspect the emblem, letterforms, paper grain and embossed relief. Generate the front first; use your resulting card for the two views below.",
-        "zh": "替换品牌后，检查标志、字形、纸张纹理及压印层次。先生成正面，再用自己的结果尝试下方两个视角。"
+        "en": "Inspect the emblem, brand and website lettering, paper grain and embossed relief. Generate the front first; use your resulting card for the two views below.",
+        "zh": "检查标志、品牌与网址字形、纸张纹理及压印层次。先生成正面，再用自己的结果尝试下方两个视角。"
       },
       "limitations": {
         "en": "The creator shows a branded source card; the adapted wording will produce a different result. Brand lettering and fine foil text still need inspection. Angle prompts require the first generated card.",
@@ -1552,7 +1568,7 @@
         "zh": "从食材到成品的意面食谱信息图"
       },
       "origin": "community",
-      "prompt": "Lay out a portrait recipe card for creamy mushroom pasta on a white background. Put the recipe title at the top, then a row of ingredient photographs with quantities: 200 g spaghetti, 150 g mushrooms, 3 garlic cloves, 200 ml cream and 1 tbsp olive oil, plus parmesan and parsley. Below, use three numbered stages for boiling pasta, cooking mushrooms and combining the sauce. Connect them with thin arrows and finish with a larger image of the plated dish. Keep labels short and readable; leave clear separation between ingredients and steps.",
+      "prompt": "Lay out a portrait recipe card for creamy mushroom pasta on a white background. Put the recipe title at the top, then a row of ingredient photographs with quantities: 200 g spaghetti, 150 g mushrooms, 3 garlic cloves, 200 ml cream and 1 tbsp olive oil, plus parmesan and parsley. Below, use three numbered stages for boiling pasta, cooking mushrooms and combining the sauce. Connect them with thin arrows and finish with a larger image of the plated dish. Keep labels short and readable; leave clear separation between ingredients and steps. Beneath the plated-dish image, place a small, readable footer reading exactly \"INFERA LAB · NANOBANANA3.PICTURES\", with clear whitespace separating it from the recipe instructions.",
       "promptLanguage": "en",
       "adaptation": {
         "en": "A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.",

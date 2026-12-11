@@ -15,16 +15,16 @@ Source work: [@AmirMushich](https://x.com/AmirMushich) · Prompt adaptation: Inf
 A new concise prompt by Infera Lab, inspired by the credited creator. The preview is the creator’s source work; this adapted prompt has not been run.
 
 ~~~~text
-Design a collector card for [BRAND] as a portrait-format studio photograph. Use thick dark paper, a small metallic emblem, understated brand lettering and a fine engraved line pattern. Place the card against a nearly black background with generous empty space. Side lighting should reveal the difference between raised foil, recessed marks and paper fibers. Keep the composition restrained and the entire card visible. Set one small footer line to "COLLECTOR EDITION". Use a believable physical print finish rather than glowing digital effects.
+Design a collector card for INFERA LAB as a portrait-format studio photograph. Use thick dark paper, a small metallic emblem, understated brand lettering and a fine engraved line pattern. Place the card against a nearly black background with generous empty space. Side lighting should reveal the difference between raised foil, recessed marks and paper fibers. Keep the composition restrained and the entire card visible. Set the brand lettering to exactly "INFERA LAB". Keep one small footer line reading "COLLECTOR EDITION" and place "NANOBANANA3.PICTURES" on a separate readable line beneath it, aligned with the card layout. Use a believable physical print finish rather than glowing digital effects.
 ~~~~
 
-**[Try this prompt on Infera Lab →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-en-brand-authenticity-card&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Design+a+collector+card+for+%5BBRAND%5D+as+a+portrait-format+studio+photograph.+Use+thick+dark+paper%2C+a+small+metallic+emblem%2C+understated+brand+lettering+and+a+fine+engraved+line+pattern.+Place+the+card+against+a+nearly+black+background+with+generous+empty+space.+Side+lighting+should+reveal+the+difference+between+raised+foil%2C+recessed+marks+and+paper+fibers.+Keep+the+composition+restrained+and+the+entire+card+visible.+Set+one+small+footer+line+to+%22COLLECTOR+EDITION%22.+Use+a+believable+physical+print+finish+rather+than+glowing+digital+effects.#studio)**
+**[Try this prompt on Infera Lab →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-en-brand-authenticity-card&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Design+a+collector+card+for+INFERA+LAB+as+a+portrait-format+studio+photograph.+Use+thick+dark+paper%2C+a+small+metallic+emblem%2C+understated+brand+lettering+and+a+fine+engraved+line+pattern.+Place+the+card+against+a+nearly+black+background+with+generous+empty+space.+Side+lighting+should+reveal+the+difference+between+raised+foil%2C+recessed+marks+and+paper+fibers.+Keep+the+composition+restrained+and+the+entire+card+visible.+Set+the+brand+lettering+to+exactly+%22INFERA+LAB%22.+Keep+one+small+footer+line+reading+%22COLLECTOR+EDITION%22+and+place+%22NANOBANANA3.PICTURES%22+on+a+separate+readable+line+beneath+it%2C+aligned+with+the+card+layout.+Use+a+believable+physical+print+finish+rather+than+glowing+digital+effects.#studio)**
 
 Prefills this prompt, 9:16 frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.
 
 ## Reference images
 
-Text-to-image. Replace the bracketed subject or brand before use.
+Text-to-image; no reference image is required for the front card.
 
 ## More views & variations
 
@@ -64,7 +64,7 @@ Make a close-up photograph of the emblem and surrounding paper in the uploaded c
 
 ## How to use & what to inspect
 
-Choose a brand and inspect the emblem, letterforms, paper grain and embossed relief. Generate the front first; use your resulting card for the two views below.
+Inspect the emblem, brand and website lettering, paper grain and embossed relief. Generate the front first; use your resulting card for the two views below.
 
 ## Limitations
 

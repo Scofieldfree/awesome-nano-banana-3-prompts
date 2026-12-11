@@ -2,20 +2,18 @@
 
 # [Frequency 2026 分层音乐节海报](https://fal.ai/models/google/nano-banana-3/svg-layering)
 
-by [fal](https://fal.ai)
+来源作品: [fal](https://fal.ai) · 提示词适配: Infera Lab
 
 [English](./frequency-festival-svg.md) · [简体中文](./frequency-festival-svg.zh-CN.md)
 
-## 效果预览
+## 来源作品预览
 
 ![Frequency 2026 分层音乐节海报](https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/frequency-festival-svg-preview-2ea9afc77e0f.webp)
 
-## 原始提示词
-
-按来源保留原文；不补写缺失步骤。
+## 适配版提示词
 
 ~~~~text
-A bold experimental graphic poster for an underground electronic music festival, featuring concentric waveform patterns, fragmented geometric shapes, abstract speaker silhouettes, orbital rings, modular grid systems, and intricate optical patterns. Acid green, electric purple, black, and metallic gray palette. Oversized futuristic typography "FREQUENCY 2026", vertically arranged artist names, date information, and a barcode-inspired graphic footer. High-contrast vector composition with complex overlapping graphic elements.
+A bold experimental graphic poster for an underground electronic music festival, featuring concentric waveform patterns, fragmented geometric shapes, abstract speaker silhouettes, orbital rings, modular grid systems, and intricate optical patterns. Acid green, electric purple, black, and metallic gray palette. Oversized futuristic typography "FREQUENCY 2026", vertically arranged artist names, date information, and a barcode-inspired graphic footer. High-contrast vector composition with complex overlapping graphic elements. Add a separate small, readable line within the barcode-inspired footer reading exactly "INFERA LAB · NANOBANANA3.PICTURES", aligned with the modular grid and visually secondary to the festival title.
 ~~~~
 
 ## 参考图要求

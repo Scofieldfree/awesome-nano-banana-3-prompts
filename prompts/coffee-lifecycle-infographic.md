@@ -2,20 +2,18 @@
 
 # [Structured 4-Step Process Infographic with Clean Icons](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json)
 
-by [@hx23840](https://github.com/hx23840)
+Source work: [@hx23840](https://github.com/hx23840) · Prompt adaptation: Infera Lab
 
 [English](./coffee-lifecycle-infographic.md) · [简体中文](./coffee-lifecycle-infographic.zh-CN.md)
 
-## Output preview
+## Source output preview
 
 ![Structured 4-Step Process Infographic with Clean Icons](https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/coffee-lifecycle-infographic-preview-d6491fb2c74f.jpg)
 
-## Original prompt
-
-Preserved as published; missing steps are not invented.
+## Adapted prompt
 
 ~~~~text
-Create a clean vertical 4:5 minimalist flat-vector infographic titled 'From Seed to Cup: Specialty Coffee Lifecycle' on a warm cream background with deep forest green accents. Divided into 4 clearly numbered horizontal cards with crisp vector icons and directional arrows: '1. Cultivation — High-altitude cherries grown in volcanic soil', '2. Harvesting — Hand-picked at peak ripeness', '3. Roasting — Precision heat unlocks aroma', '4. Brewing — 93°C water extraction for balanced flavor'. Balanced whitespace, bold geometric sans-serif headings, 100% legible body text, zero gibberish.
+Create a clean vertical 4:5 minimalist flat-vector infographic titled 'From Seed to Cup: Specialty Coffee Lifecycle' on a warm cream background with deep forest green accents. Divided into 4 clearly numbered horizontal cards with crisp vector icons and directional arrows: '1. Cultivation — High-altitude cherries grown in volcanic soil', '2. Harvesting — Hand-picked at peak ripeness', '3. Roasting — Precision heat unlocks aroma', '4. Brewing — 93°C water extraction for balanced flavor'. Balanced whitespace, bold geometric sans-serif headings, 100% legible body text, zero gibberish. Below the four numbered cards, place a small, readable footer reading exactly "INFERA LAB · NANOBANANA3.PICTURES", aligned with the infographic grid and separated from the process captions by clear whitespace.
 ~~~~
 
 ## Reference images

@@ -15,16 +15,16 @@
 Infera Lab 参考已署名创作者重新编写的精简适配版。预览为创作者的来源作品，尚未用本适配版重新生成。
 
 ~~~~text
-Design a collector card for [BRAND] as a portrait-format studio photograph. Use thick dark paper, a small metallic emblem, understated brand lettering and a fine engraved line pattern. Place the card against a nearly black background with generous empty space. Side lighting should reveal the difference between raised foil, recessed marks and paper fibers. Keep the composition restrained and the entire card visible. Set one small footer line to "COLLECTOR EDITION". Use a believable physical print finish rather than glowing digital effects.
+Design a collector card for INFERA LAB as a portrait-format studio photograph. Use thick dark paper, a small metallic emblem, understated brand lettering and a fine engraved line pattern. Place the card against a nearly black background with generous empty space. Side lighting should reveal the difference between raised foil, recessed marks and paper fibers. Keep the composition restrained and the entire card visible. Set the brand lettering to exactly "INFERA LAB". Keep one small footer line reading "COLLECTOR EDITION" and place "NANOBANANA3.PICTURES" on a separate readable line beneath it, aligned with the card layout. Use a believable physical print finish rather than glowing digital effects.
 ~~~~
 
-**[在 Infera Lab 中使用此提示词 →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-zh-brand-authenticity-card&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Design+a+collector+card+for+%5BBRAND%5D+as+a+portrait-format+studio+photograph.+Use+thick+dark+paper%2C+a+small+metallic+emblem%2C+understated+brand+lettering+and+a+fine+engraved+line+pattern.+Place+the+card+against+a+nearly+black+background+with+generous+empty+space.+Side+lighting+should+reveal+the+difference+between+raised+foil%2C+recessed+marks+and+paper+fibers.+Keep+the+composition+restrained+and+the+entire+card+visible.+Set+one+small+footer+line+to+%22COLLECTOR+EDITION%22.+Use+a+believable+physical+print+finish+rather+than+glowing+digital+effects.#studio)**
+**[在 Infera Lab 中使用此提示词 →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-zh-brand-authenticity-card&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Design+a+collector+card+for+INFERA+LAB+as+a+portrait-format+studio+photograph.+Use+thick+dark+paper%2C+a+small+metallic+emblem%2C+understated+brand+lettering+and+a+fine+engraved+line+pattern.+Place+the+card+against+a+nearly+black+background+with+generous+empty+space.+Side+lighting+should+reveal+the+difference+between+raised+foil%2C+recessed+marks+and+paper+fibers.+Keep+the+composition+restrained+and+the+entire+card+visible.+Set+the+brand+lettering+to+exactly+%22INFERA+LAB%22.+Keep+one+small+footer+line+reading+%22COLLECTOR+EDITION%22+and+place+%22NANOBANANA3.PICTURES%22+on+a+separate+readable+line+beneath+it%2C+aligned+with+the+card+layout.+Use+a+believable+physical+print+finish+rather+than+glowing+digital+effects.#studio)**
 
 已预填此提示词、9:16 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
 
 ## 参考图要求
 
-文生图；使用前替换方括号内的主题或品牌。
+文生图；卡片正面不要求参考图。
 
 ## 更多视角与变体
 
@@ -64,7 +64,7 @@ Make a close-up photograph of the emblem and surrounding paper in the uploaded c
 
 ## 使用方法与检查重点
 
-替换品牌后，检查标志、字形、纸张纹理及压印层次。先生成正面，再用自己的结果尝试下方两个视角。
+检查标志、品牌与网址字形、纸张纹理及压印层次。先生成正面，再用自己的结果尝试下方两个视角。
 
 ## 局限与注意事项
 

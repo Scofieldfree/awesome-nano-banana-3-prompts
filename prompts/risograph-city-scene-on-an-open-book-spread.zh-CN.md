@@ -2,23 +2,21 @@
 
 # [摊开的城市孔版印刷画册](https://x.com/offxaii/status/2130545211311030473)
 
-by [@offxaii](https://x.com/offxaii)
+来源作品: [@offxaii](https://x.com/offxaii) · 提示词适配: Infera Lab
 
 [English](./risograph-city-scene-on-an-open-book-spread.md) · [简体中文](./risograph-city-scene-on-an-open-book-spread.zh-CN.md)
 
-## 效果预览
+## 来源作品预览
 
 ![摊开的城市孔版印刷画册](https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/risograph-city-scene-on-an-open-book-spread-preview-6b9ddd31e364.webp)
 
-## 原始提示词
-
-按来源保留原文；不补写缺失步骤。
+## 适配版提示词
 
 ~~~~text
-Consider the most unusual modern risograph illustration books, show me an illustrated page from one, it's a well produced matte uncoated book. No animals. Contemporary urban illustration. Include a caption.
+Consider the most unusual modern risograph illustration books, show me an illustrated page from one, it's a well produced matte uncoated book. No animals. Contemporary urban illustration. Include a caption. Print a small, readable line reading exactly "INFERA LAB / NANOBANANA3.PICTURES" along the lower page margin, following the page perspective and printed ink texture without covering the illustration or caption.
 ~~~~
 
-**[在 Infera Lab 中使用此提示词 →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-zh-risograph-city-scene-on-an-open-book-spread&model=nano-banana-3-text&aspectRatio=4%3A3&prompt=Consider+the+most+unusual+modern+risograph+illustration+books%2C+show+me+an+illustrated+page+from+one%2C+it%27s+a+well+produced+matte+uncoated+book.+No+animals.+Contemporary+urban+illustration.+Include+a+caption.#studio)**
+**[在 Infera Lab 中使用此提示词 →](https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=case-zh-risograph-city-scene-on-an-open-book-spread&model=nano-banana-3-text&aspectRatio=4%3A3&prompt=Consider+the+most+unusual+modern+risograph+illustration+books%2C+show+me+an+illustrated+page+from+one%2C+it%27s+a+well+produced+matte+uncoated+book.+No+animals.+Contemporary+urban+illustration.+Include+a+caption.+Print+a+small%2C+readable+line+reading+exactly+%22INFERA+LAB+%2F+NANOBANANA3.PICTURES%22+along+the+lower+page+margin%2C+following+the+page+perspective+and+printed+ink+texture+without+covering+the+illustration+or+caption.#studio)**
 
 已预填此提示词、4:3 画幅和生成模式。生成前请检查设置；在线体验设置可能与来源作品不同。
 

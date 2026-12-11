@@ -64,7 +64,8 @@ def validate(data):
         for field in ("title", "usage", "limitations"):
             require(all(c[field].get(l, "").strip() for l in ("en", "zh")), "Missing translation: " + name)
         if "adaptation" in c:
-            require(all(c["adaptation"].get(l, "").strip() for l in ("en", "zh")), "Missing adaptation note: " + name)
+            require(all(isinstance(c["adaptation"].get(l), str) for l in ("en", "zh")), "Missing adaptation translation: " + name)
+            require(bool(c["adaptation"]["en"].strip()) == bool(c["adaptation"]["zh"].strip()), "Incomplete adaptation note: " + name)
         for variation in c.get("variations", []):
             require("adaptation" in c, "Variations need a shared adaptation note: " + name)
             for field in ("title", "input"):
@@ -124,9 +125,11 @@ def case_page(c, lang):
            "## " + (tr("Source output preview", "来源作品预览") if "adaptation" in c else tr("Output preview", "效果预览")), f"![{title}]({image})"]
     if c["preview"]["kind"] == "annotated-figure":
         out += [tr("Annotated source figure; not a separately reusable input image.", "来源中的带注释示意图；并非可直接复用的独立输入图。")]
-    out += ["## " + (tr("Adapted prompt", "适配版提示词") if "adaptation" in c else tr("Original prompt", "原始提示词")),
-            c["adaptation"][lang] if "adaptation" in c else tr("Preserved as published; missing steps are not invented.", "按来源保留原文；不补写缺失步骤。"),
-            "~~~~text\n" + c["prompt"] + "\n~~~~"]
+    out += ["## " + (tr("Adapted prompt", "适配版提示词") if "adaptation" in c else tr("Original prompt", "原始提示词"))]
+    note = c["adaptation"][lang] if "adaptation" in c else tr("Preserved as published; missing steps are not invented.", "按来源保留原文；不补写缺失步骤。")
+    if note:
+        out += [note]
+    out += ["~~~~text\n" + c["prompt"] + "\n~~~~"]
     if "studio" in c:
         out += [f'**[{tr("Try this prompt on Infera Lab", "在 Infera Lab 中使用此提示词")} →]({product_link("/", "case", lang, c)})**',
                 tr(f'Prefills this prompt, {c["studio"]["aspectRatio"]} frame and generation mode. Review settings before generating; the online trial settings may differ from the source output.',

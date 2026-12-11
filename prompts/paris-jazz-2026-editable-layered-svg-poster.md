@@ -2,20 +2,18 @@
 
 # [PARIS JAZZ 2026 editable layered SVG poster](https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l)
 
-by [Google AI (Guillaume Vernade)](https://dev.to/googleai)
+Source work: [Google AI (Guillaume Vernade)](https://dev.to/googleai) · Prompt adaptation: Infera Lab
 
 [English](./paris-jazz-2026-editable-layered-svg-poster.md) · [简体中文](./paris-jazz-2026-editable-layered-svg-poster.zh-CN.md)
 
-## Output preview
+## Source output preview
 
 ![PARIS JAZZ 2026 editable layered SVG poster](https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/paris-jazz-2026-editable-layered-svg-poster-preview-89289c667438.webp)
 
-## Original prompt
-
-Preserved as published; missing steps are not invented.
+## Adapted prompt
 
 ~~~~text
-A minimalist mid-century modern poster for a jazz festival in Paris, bold geometric saxophone silhouette, warm terracotta, navy, and cream palette, clean title 'PARIS JAZZ 2026'.
+A minimalist mid-century modern poster for a jazz festival in Paris, bold geometric saxophone silhouette, warm terracotta, navy, and cream palette, clean title 'PARIS JAZZ 2026'. Add one small, readable footer line reading exactly "NANOBANANA3.PICTURES", aligned with the poster grid and visually secondary to the title.
 ~~~~
 
 ## Reference images
@@ -28,7 +26,7 @@ Not published. Do not infer API settings from a preview.
 
 ## How to use & what to inspect
 
-Use the original prompt with the source’s SVG generation workflow. Inspect editable text in a vector editor.
+Use this prompt with the source’s SVG generation workflow. Inspect editable text in a vector editor.
 
 ## Limitations
 

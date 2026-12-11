@@ -2,20 +2,18 @@
 
 # [PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报](https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l)
 
-by [Google AI (Guillaume Vernade)](https://dev.to/googleai)
+来源作品: [Google AI (Guillaume Vernade)](https://dev.to/googleai) · 提示词适配: Infera Lab
 
 [English](./paris-jazz-2026-editable-layered-svg-poster.md) · [简体中文](./paris-jazz-2026-editable-layered-svg-poster.zh-CN.md)
 
-## 效果预览
+## 来源作品预览
 
 ![PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报](https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/paris-jazz-2026-editable-layered-svg-poster-preview-89289c667438.webp)
 
-## 原始提示词
-
-按来源保留原文；不补写缺失步骤。
+## 适配版提示词
 
 ~~~~text
-A minimalist mid-century modern poster for a jazz festival in Paris, bold geometric saxophone silhouette, warm terracotta, navy, and cream palette, clean title 'PARIS JAZZ 2026'.
+A minimalist mid-century modern poster for a jazz festival in Paris, bold geometric saxophone silhouette, warm terracotta, navy, and cream palette, clean title 'PARIS JAZZ 2026'. Add one small, readable footer line reading exactly "NANOBANANA3.PICTURES", aligned with the poster grid and visually secondary to the title.
 ~~~~
 
 ## 参考图要求
@@ -28,7 +26,7 @@ A minimalist mid-century modern poster for a jazz festival in Paris, bold geomet
 
 ## 使用方法与检查重点
 
-按来源中的 SVG 工作流使用原提示词，在矢量编辑器里检查文字是否可编辑。
+按来源中的 SVG 工作流使用此提示词，在矢量编辑器里检查文字是否可编辑。
 
 ## 局限与注意事项
 
