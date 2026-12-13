@@ -8,7 +8,7 @@ by [@Scofieldfree](https://github.com/Scofieldfree)
 
 ## 效果预览
 
-![极简奢侈品香水五组精准文案广告海报](../assets/originals/luxury-perfume-typography-poster.png)
+![极简奢侈品香水五组精准文案广告海报](../assets/originals/luxury-perfume-typography-poster.webp)
 
 ## 原始提示词
 
@@ -42,7 +42,7 @@ Keep every letter razor-sharp, properly aligned, and legible. Do not add any ext
 | model | gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20) |
 | requested aspect ratio / resolution | 3:4 / 1K |
 | thinking_level | minimal |
-| measured output | 864 × 1152, PNG (single run, no cherry-picking) |
+| measured output | 864 × 1152, PNG (single run, no cherry-picking) (preview saved as WEBP) |
 
 ## 使用方法与检查重点
 

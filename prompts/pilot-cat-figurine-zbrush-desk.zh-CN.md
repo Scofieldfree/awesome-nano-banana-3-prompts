@@ -8,7 +8,7 @@ by [@Scofieldfree](https://github.com/Scofieldfree)
 
 ## 效果预览
 
-![1/7 飞行员橘猫商业手办与 ZBrush 建模桌搭](../assets/originals/pilot-cat-figurine-zbrush-desk.png)
+![1/7 飞行员橘猫商业手办与 ZBrush 建模桌搭](../assets/originals/pilot-cat-figurine-zbrush-desk.webp)
 
 ## 原始提示词
 
@@ -35,7 +35,7 @@ Behind the figurine on the desk, a wide computer monitor clearly displays a 3D Z
 | model | gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20) |
 | requested aspect ratio / resolution | 16:9 / 1K |
 | thinking_level | minimal |
-| measured output | 1344 × 756, PNG (single run, no cherry-picking) |
+| measured output | 1344 × 756, PNG (single run, no cherry-picking) (preview saved as WEBP) |
 
 ## 使用方法与检查重点
 

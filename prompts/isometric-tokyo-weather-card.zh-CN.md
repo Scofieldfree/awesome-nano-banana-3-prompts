@@ -8,7 +8,7 @@ by [@Scofieldfree](https://github.com/Scofieldfree)
 
 ## 效果预览
 
-![东京等距 3D 微缩城市天气卡片](../assets/originals/isometric-tokyo-weather-card.png)
+![东京等距 3D 微缩城市天气卡片](../assets/originals/isometric-tokyo-weather-card.webp)
 
 ## 原始提示词
 
@@ -41,7 +41,7 @@ Keep the typography flat, sharp, and perfectly aligned. Do not add extra numbers
 | model | gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20) |
 | requested aspect ratio / resolution | 3:4 / 1K |
 | thinking_level | minimal |
-| measured output | 864 × 1152, PNG (single run, no cherry-picking) |
+| measured output | 864 × 1152, PNG (single run, no cherry-picking) (preview saved as WEBP) |
 
 ## 使用方法与检查重点
 

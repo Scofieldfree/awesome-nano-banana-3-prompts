@@ -8,7 +8,7 @@ by [@Scofieldfree](https://github.com/Scofieldfree)
 
 ## Output preview
 
-![1/7 Collectible Figurine, ZBrush Monitor & Packaging Box on Desk](../assets/originals/pilot-cat-figurine-zbrush-desk.png)
+![1/7 Collectible Figurine, ZBrush Monitor & Packaging Box on Desk](../assets/originals/pilot-cat-figurine-zbrush-desk.webp)
 
 ## Original prompt
 
@@ -35,7 +35,7 @@ Text-to-image; no reference image used. To turn an existing character or photo i
 | model | gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20) |
 | requested aspect ratio / resolution | 16:9 / 1K |
 | thinking_level | minimal |
-| measured output | 1344 × 756, PNG (single run, no cherry-picking) |
+| measured output | 1344 × 756, PNG (single run, no cherry-picking) (preview saved as WEBP) |
 
 ## How to use & what to inspect
 

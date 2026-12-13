@@ -8,7 +8,7 @@ by [@Scofieldfree](https://github.com/Scofieldfree)
 
 ## 效果预览
 
-![祖母绿奢华精华瓶高速水晶水幕商业大片](../assets/originals/luxury-emerald-serum-water-splash.png)
+![祖母绿奢华精华瓶高速水晶水幕商业大片](../assets/originals/luxury-emerald-serum-water-splash.webp)
 
 ## 原始提示词
 
@@ -44,7 +44,7 @@ Set the studio background to a deep obsidian-to-dark-teal atmospheric gradient. 
 | model | gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20) |
 | requested aspect ratio / resolution | 1:1 / 1K |
 | thinking_level | minimal |
-| measured output | 1024 × 1024, PNG (single run, no cherry-picking) |
+| measured output | 1024 × 1024, PNG (single run, no cherry-picking) (preview saved as WEBP) |
 
 ## 使用方法与检查重点
 

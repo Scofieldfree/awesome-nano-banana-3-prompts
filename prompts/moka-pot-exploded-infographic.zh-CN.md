@@ -8,7 +8,7 @@ by [@Scofieldfree](https://github.com/Scofieldfree)
 
 ## 效果预览
 
-![瑞士风摩卡壶工业爆炸拆解信息图](../assets/originals/moka-pot-exploded-infographic.png)
+![瑞士风摩卡壶工业爆炸拆解信息图](../assets/originals/moka-pot-exploded-infographic.webp)
 
 ## 原始提示词
 
@@ -42,7 +42,7 @@ Ensure every leader line points accurately to its matching component and every w
 | model | gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20) |
 | requested aspect ratio / resolution | 4:3 / 1K |
 | thinking_level | minimal |
-| measured output | 1152 × 864, PNG (single run, no cherry-picking) |
+| measured output | 1152 × 864, PNG (single run, no cherry-picking) (preview saved as WEBP) |
 
 ## 使用方法与检查重点
 

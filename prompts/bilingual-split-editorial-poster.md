@@ -8,7 +8,7 @@ by [@Scofieldfree](https://github.com/Scofieldfree)
 
 ## Output preview
 
-![Split-Layout Film Photo & Matching Illustration Bilingual Poster](../assets/originals/bilingual-split-editorial-poster.png)
+![Split-Layout Film Photo & Matching Illustration Bilingual Poster](../assets/originals/bilingual-split-editorial-poster.webp)
 
 ## Original prompt
 
@@ -45,7 +45,7 @@ Text-to-image; no reference image used.
 | model | gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20) |
 | requested aspect ratio / resolution | 3:4 / 1K |
 | thinking_level | minimal |
-| measured output | 864 × 1152, PNG (single run, no cherry-picking) |
+| measured output | 864 × 1152, PNG (single run, no cherry-picking) (preview saved as WEBP) |
 
 ## How to use & what to inspect
 

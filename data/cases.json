@@ -1775,7 +1775,7 @@
       "prompt": "Create a 1:1 ultra-high-impact luxury skincare commercial hero photograph shot from a subtle monumental low angle. Center a heavy sculptural cylindrical luxury serum bottle crafted from thick translucent deep emerald-green glass with a solid beveled crystal base, topped with a precision-machined brushed champagne-gold collar and a sleek matte-gold dropper cap. Fine chilled condensation pearls cling lightly to the glass shoulders while leaving the front typography area completely dry and legible.\n\nPrint exactly three minimalist metallic champagne-gold text lines directly on the clean front face of the emerald bottle, perfectly centered and razor-sharp:\n1. Upper brand name in refined tracked uppercase serif: \"VERDANT\"\n2. Smaller crisp sans-serif directly beneath: \"CELLULAR SERUM\"\n3. Tiny crisp volume mark near the lower front edge: \"30 ML\"\n\nDo not add any other letters, words, logos, seals, or pseudo-text anywhere in the image.\n\nStand the bottle upright on a wet, mirror-dark volcanic black obsidian slab covered with a thin rippling sheet of water. Behind and sweeping explosively around both sides of the bottle—strictly framing the bottle without covering any letters on the front face—freeze a colossal, dramatic high-speed 1/8000s wave of crystal-clear water bursting upward in sculptural translucent ribbons, crowned with hundreds of razor-sharp diamond-like water droplets suspended mid-air.\n\nSet the studio background to a deep obsidian-to-dark-teal atmospheric gradient. Fire crisp high-powered directional studio strobes from behind and the upper sides so intense emerald light refracts through the thick glass base and exploding water arcs, casting luminous emerald-and-gold caustic light patterns across the wet black stone. Shot on a Hasselblad medium-format camera with a 90mm commercial macro lens, razor-sharp fluid physics, genuine glass refraction, zero cheap CGI glow or plastic AI sheen. Return one image.",
       "promptLanguage": "en",
       "preview": {
-        "url": "assets/originals/luxury-emerald-serum-water-splash.png",
+        "url": "assets/originals/luxury-emerald-serum-water-splash.webp",
         "kind": "output"
       },
       "source": {
@@ -1810,7 +1810,7 @@
         },
         {
           "name": "measured output",
-          "value": "1024 × 1024, PNG (single run, no cherry-picking)",
+          "value": "1024 × 1024, PNG (single run, no cherry-picking) (preview saved as WEBP)",
           "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
         }
       ],
@@ -1838,7 +1838,7 @@
       "prompt": "Create a vertical 3:4 luxury perfume print advertisement in a restrained Parisian editorial style. Center a heavy faceted smoked-glass perfume bottle with a matte black cylindrical cap standing on a honed black marble plinth. Use dramatic directional studio lighting from the upper left that carves bright specular highlights through the amber-tinted liquid and casts a crisp shadow across a dark charcoal plaster wall.\n\nThe poster must contain exactly these five English text elements, spelled accurately and placed cleanly with generous negative space:\n1. Top center large serif headline in warm off-white: \"NOCTURNE\"\n2. Directly beneath the headline in smaller tracked uppercase sans-serif: \"EAU DE PARFUM\"\n3. Engraved cleanly on the recessed front glass label of the bottle: \"50 ML\"\n4. Bottom left in tiny crisp uppercase sans-serif: \"PARIS · 2026\"\n5. Bottom right in tiny crisp uppercase sans-serif: \"THE ART OF SILENCE\"\n\nKeep every letter razor-sharp, properly aligned, and legible. Do not add any extra words, slogans, logos, barcodes, watermarks, or pseudo-text anywhere in the image. Return one clean editorial advertisement photograph.",
       "promptLanguage": "en",
       "preview": {
-        "url": "assets/originals/luxury-perfume-typography-poster.png",
+        "url": "assets/originals/luxury-perfume-typography-poster.webp",
         "kind": "output"
       },
       "source": {
@@ -1873,7 +1873,7 @@
         },
         {
           "name": "measured output",
-          "value": "864 × 1152, PNG (single run, no cherry-picking)",
+          "value": "864 × 1152, PNG (single run, no cherry-picking) (preview saved as WEBP)",
           "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
         }
       ],
@@ -1901,7 +1901,7 @@
       "prompt": "Design a vertical 3:4 minimalist split-layout editorial film poster divided cleanly in half by a sharp horizontal line.\n\nTop half (photographic): A moody, atmospheric 35mm cinematic photograph at blue hour overlooking a rugged coastal cliff. A solitary figure in a long dark wool coat stands in quiet silhouette near the cliff edge, looking toward a distant white lighthouse glowing softly against a deep indigo twilight sky with faint ribbons of pale amber horizon mist and calm dark ocean below. Subtle film grain, restrained cinematic lighting, zero text in the top half.\n\nBottom half (editorial illustration and bilingual typography): A warm ivory textured matte cotton paper background. Near the top of the bottom half, center refined dark charcoal bilingual editorial typography with generous whitespace:\n1. Main modern Chinese serif title: \"海风与灯塔\"\n2. Directly beneath it in small widely-tracked uppercase English sans-serif: \"COASTLINE & LIGHT\"\n\nCentered below the title, paint a minimalist matte risograph-and-gouache illustration that directly mirrors the exact silhouette and composition of the top photograph—rendering the same cliff outline, solitary coat figure, distant lighthouse, and soft sweeping ribbons of twilight mist in a restrained muted palette of dusty slate blue, pale sage, warm ochre, and charcoal ink.\n\nNear the bottom edge, centered between two delicate thin horizontal hairline rules, render the small crisp serif issue number: \"NO. 04 — 2026\".\n\nKeep every Chinese stroke and English letter razor-sharp, properly centered, and spelled accurately. Do not add any extra words, watermarks, logos, borders, or pseudo-text. Return one clean poster image.",
       "promptLanguage": "en",
       "preview": {
-        "url": "assets/originals/bilingual-split-editorial-poster.png",
+        "url": "assets/originals/bilingual-split-editorial-poster.webp",
         "kind": "output"
       },
       "source": {
@@ -1936,7 +1936,7 @@
         },
         {
           "name": "measured output",
-          "value": "864 × 1152, PNG (single run, no cherry-picking)",
+          "value": "864 × 1152, PNG (single run, no cherry-picking) (preview saved as WEBP)",
           "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
         }
       ],
@@ -1964,7 +1964,7 @@
       "prompt": "Create a vertical 3:4 minimalist 3D isometric city weather card floating cleanly against a soft pale sky-gray studio backdrop. In the lower two-thirds, center a crisp square cutaway diorama block of Tokyo featuring a miniature red-and-white Tokyo Tower, a compact cluster of modern Shibuya buildings, a traditional wooden shrine gate, blooming soft pink cherry blossom trees, tiny street lamps, and a glossy rain-damp street with miniature crosswalk lines. Above the diorama, float one small soft fluffy 3D cloud beside a warm golden miniature sun. Render the miniature world with tactile matte clay and satin plastic textures, soft global illumination, subtle ambient occlusion, and a gentle drop shadow beneath the floating square base.\n\nIn the clean empty upper third of the card, arrange crisp dark slate sans-serif weather typography with generous whitespace. Include exactly these four text elements, spelled accurately:\n1. Top left bold uppercase city name: \"TOKYO\"\n2. Directly below the city name in smaller light uppercase text: \"SAT · APR 12\"\n3. Top right large clean temperature figure: \"18°C\"\n4. Directly below the temperature in smaller medium-weight uppercase text: \"PARTLY CLOUDY\"\n\nKeep the typography flat, sharp, and perfectly aligned. Do not add extra numbers, icons, weather bars, watermarks, or illegible small print. Return one image.",
       "promptLanguage": "en",
       "preview": {
-        "url": "assets/originals/isometric-tokyo-weather-card.png",
+        "url": "assets/originals/isometric-tokyo-weather-card.webp",
         "kind": "output"
       },
       "source": {
@@ -1999,7 +1999,7 @@
         },
         {
           "name": "measured output",
-          "value": "864 × 1152, PNG (single run, no cherry-picking)",
+          "value": "864 × 1152, PNG (single run, no cherry-picking) (preview saved as WEBP)",
           "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
         }
       ],
@@ -2027,7 +2027,7 @@
       "prompt": "Create a horizontal 4:3 Swiss modernist technical product infographic showing a vertical exploded-view diagram of a classic octagonal brushed-aluminum Italian stovetop moka pot. Set the diagram against a clean warm off-white matte paper background with subtle technical grid hairlines. Float the five disassembled components along a single perfectly aligned vertical center axis with clear vertical spacing so every part is unmistakable: from top to bottom, the octagonal upper coffee chamber with black handle and knob, the flat circular white silicone gasket ring, the perforated aluminum filter plate, the cone-shaped metal funnel basket filled with fine dark ground coffee, and the octagonal lower water boiler base with a small brass safety valve on its side.\n\nRender the components as crisp, photorealistic industrial studio renderings with soft directional light and subtle contact shading. Place a bold dark charcoal title at the top left: \"MOKA POT ANATOMY\" and a smaller subtitle right beneath it: \"EXPLODED COMPONENT DIAGRAM\". Draw thin crisp horizontal dark-gray leader lines extending to the right from each of the five parts, ending in clean small uppercase sans-serif labels spelled exactly as follows, from top to bottom:\n1. \"UPPER CHAMBER\"\n2. \"SILICONE GASKET\"\n3. \"FILTER PLATE\"\n4. \"FUNNEL BASKET\"\n5. \"BOILER BASE\"\n\nEnsure every leader line points accurately to its matching component and every word is sharp and spelled correctly. Do not add any extra text, numbers, paragraphs, logos, or decorative clutter. Return one image.",
       "promptLanguage": "en",
       "preview": {
-        "url": "assets/originals/moka-pot-exploded-infographic.png",
+        "url": "assets/originals/moka-pot-exploded-infographic.webp",
         "kind": "output"
       },
       "source": {
@@ -2062,7 +2062,7 @@
         },
         {
           "name": "measured output",
-          "value": "1152 × 864, PNG (single run, no cherry-picking)",
+          "value": "1152 × 864, PNG (single run, no cherry-picking) (preview saved as WEBP)",
           "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
         }
       ],
@@ -2090,7 +2090,7 @@
       "prompt": "Create a horizontal 16:9 photorealistic photograph of a 1/7 scale commercial collectible figurine standing on a real designer's wooden computer desk in natural studio-window daylight. The figurine depicts an anthropomorphic orange tabby cat dressed as a vintage aviator, wearing a distressed dark brown leather flight jacket with a cream shearling collar, miniature brass pilot goggles pushed up on its forehead, a cream knit scarf fluttering slightly, and tiny lace-up boots. The figurine stands dynamically on a clean round transparent acrylic display base with zero text on the base, revealing crisp sculpted fur, painted matte leather texture, and subtle PVC collectible sheen.\n\nBehind the figurine on the desk, a wide computer monitor clearly displays a 3D ZBrush clay-sculpting workspace showing the untextured gray 3D mesh model of this exact aviator cat figurine with visible sculpting sidebars and viewports. To the right of the monitor stands a glossy retail collectible packaging box with a clear plastic front window and colorful 2D flat-illustration artwork of the same aviator cat character printed on the box side, featuring bold clean packaging text reading \"AVIATOR TABBY\" at the top of the box. Include subtle desk realism such as a mechanical keyboard corner, a stylus pen, and soft shallow depth of field. Natural candid DSLR photography with realistic shadows and zero artificial glow. Return one image.",
       "promptLanguage": "en",
       "preview": {
-        "url": "assets/originals/pilot-cat-figurine-zbrush-desk.png",
+        "url": "assets/originals/pilot-cat-figurine-zbrush-desk.webp",
         "kind": "output"
       },
       "source": {
@@ -2125,7 +2125,7 @@
         },
         {
           "name": "measured output",
-          "value": "1344 × 756, PNG (single run, no cherry-picking)",
+          "value": "1344 × 756, PNG (single run, no cherry-picking) (preview saved as WEBP)",
           "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
         }
       ],

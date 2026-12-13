@@ -8,7 +8,7 @@ by [@Scofieldfree](https://github.com/Scofieldfree)
 
 ## Output preview
 
-![Luxury Emerald Serum Bottle with High-Speed Water Splash](../assets/originals/luxury-emerald-serum-water-splash.png)
+![Luxury Emerald Serum Bottle with High-Speed Water Splash](../assets/originals/luxury-emerald-serum-water-splash.webp)
 
 ## Original prompt
 
@@ -44,7 +44,7 @@ Text-to-image; no reference image used.
 | model | gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20) |
 | requested aspect ratio / resolution | 1:1 / 1K |
 | thinking_level | minimal |
-| measured output | 1024 × 1024, PNG (single run, no cherry-picking) |
+| measured output | 1024 × 1024, PNG (single run, no cherry-picking) (preview saved as WEBP) |
 
 ## How to use & what to inspect
 

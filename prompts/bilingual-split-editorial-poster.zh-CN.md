@@ -8,7 +8,7 @@ by [@Scofieldfree](https://github.com/Scofieldfree)
 
 ## 效果预览
 
-![上下分屏电影摄影与同构图插画双语海报](../assets/originals/bilingual-split-editorial-poster.png)
+![上下分屏电影摄影与同构图插画双语海报](../assets/originals/bilingual-split-editorial-poster.webp)
 
 ## 原始提示词
 
@@ -45,7 +45,7 @@ Keep every Chinese stroke and English letter razor-sharp, properly centered, and
 | model | gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20) |
 | requested aspect ratio / resolution | 3:4 / 1K |
 | thinking_level | minimal |
-| measured output | 864 × 1152, PNG (single run, no cherry-picking) |
+| measured output | 864 × 1152, PNG (single run, no cherry-picking) (preview saved as WEBP) |
 
 ## 使用方法与检查重点
 
