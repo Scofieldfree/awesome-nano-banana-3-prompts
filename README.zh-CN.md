@@ -202,4 +202,8 @@
 
 ## 维护方式
 
-修改 [data/cases.json](data/cases.json) 后运行 <code>python3 scripts/build.py</code>。用 <code>python3 scripts/build.py --check</code> 检查数据、本地链接和生成结果。无需安装依赖；本地研究目录 <code>docs/</code> 已被 Git 忽略。
+修改 [data/cases.json](data/cases.json) 后运行 <code>python3 scripts/build.py</code>。用 <code>python3 scripts/build.py --check</code> 检查数据、本地链接和生成结果。无需安装依赖；机器可读数据导出在 [prompts.json](prompts.json)；本地研究目录 <code>docs/</code> 已被 Git 忽略。
+
+## 许可协议
+
+仓库原创工具脚本与编辑整理内容基于 [MIT 协议](LICENSE)开源。第三方提示词与素材保留原作者权利，详见 [NOTICE](NOTICE)。

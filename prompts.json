@@ -1,0 +1,1198 @@
+{
+  "schemaVersion": "1.0",
+  "name": "Awesome Nano Banana 3 Prompts",
+  "description": "Copy-ready Nano Banana 3 prompts with previews, source attribution and online trials on Infera Lab.",
+  "author": "Infera Lab",
+  "curator": "Infera Lab",
+  "website": "https://nanobanana3.pictures/",
+  "gallery_url": "https://nanobanana3.pictures/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-gallery-en",
+  "repository": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts",
+  "license": "MIT",
+  "updatedAt": "2026-12-14",
+  "total": 49,
+  "prompts": [
+    {
+      "id": "multilingual-exhibition-poster",
+      "category": "posters",
+      "category_name": {
+        "en": "Posters & typography",
+        "zh": "海报排版"
+      },
+      "title": "Dense Multilingual Typography & Small-Print Exhibition Poster",
+      "title_zh": "中英双语展览海报",
+      "prompt": "A Swiss modernist design exhibition poster in 3:4 aspect ratio printed on subtle textured off-white cotton paper. Bold black grotesque headline at top: 'DESIGNING INTELLIGENCE'. Subtitle right below: '2026 MULTIMODAL VISUAL BENCHMARK / 多模态视觉基准展'. Center geometric graphic: a vibrant neon yellow abstract banana silhouette overlapping a crisp matte black circle. Bottom 3-column fine-print footer in clean small sans-serif font: Column 1: 'DATE: DEC 8-20, 2026 / 东京・上海・旧金山'; Column 2: 'SPECS: 8K RESOLUTION / TRANSPARENT PNG / ZERO SPELLING ERRORS'; Column 3: 'CURATED BY: NANOBANANA3.PICTURES'. Sharp kerning, museum-grade print typography, zero garbled glyphs.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/multilingual-exhibition-poster-preview-4431a5072875.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/multilingual-exhibition-poster.md",
+      "requires_reference": false
+    },
+    {
+      "id": "watchmaker-macro",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "8K Human Skin Pores + Luxury Mechanical Watch Macro",
+      "title_zh": "制表师手腕与机械表微距",
+      "prompt": "Ultra-detailed 8K editorial macro close-up photograph of a watchmaker's weathered wrist wearing a brushed titanium mechanical chronograph watch. Visible natural skin pores, fine arm hairs, subtle fabric weave on a charcoal wool cuff, and microscopic brushing lines and anti-reflective sapphire glare on the watch bezel. Soft diffused north-facing window light from camera left, shot on Hasselblad X2D 100C with 90mm macro lens at f/4, raw unretouched Kodak Portra 400 film realism, zero plastic AI sheen.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/watchmaker-macro-preview-749cb064327d.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/watchmaker-macro.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-watchmaker-macro&model=nano-banana-3-text&aspectRatio=16%3A9&prompt=Ultra-detailed+8K+editorial+macro+close-up+photograph+of+a+watchmaker%27s+weathered+wrist+wearing+a+brushed+titanium+mechanical+chronograph+watch.+Visible+natural+skin+pores%2C+fine+arm+hairs%2C+subtle+fabric+weave+on+a+charcoal+wool+cuff%2C+and+microscopic+brushing+lines+and+anti-reflective+sapphire+glare+on+the+watch+bezel.+Soft+diffused+north-facing+window+light+from+camera+left%2C+shot+on+Hasselblad+X2D+100C+with+90mm+macro+lens+at+f%2F4%2C+raw+unretouched+Kodak+Portra+400+film+realism%2C+zero+plastic+AI+sheen.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "banana-mascot-stickers",
+      "category": "transparent",
+      "category_name": {
+        "en": "Transparent assets",
+        "zh": "透明素材"
+      },
+      "title": "Native Transparent PNG Die-Cut Stickers & Fine Hair Edge",
+      "title_zh": "透明香蕉吉祥物贴纸",
+      "prompt": "A set of 6 kawaii die-cut vinyl stickers of a futuristic neon banana mascot: wearing studio headphones, sipping iced matcha, coding on a laptop, riding a skateboard, holding a retro camera, and giving a peace sign. Crisp uniform white die-cut border around each sticker, clean cel-shaded vector finish, arranged neatly on a 100% pure transparent PNG alpha background with zero checkerboard pattern, zero gray halo, and zero drop shadows.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/banana-mascot-stickers-preview-7d861e970379.png",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/banana-mascot-stickers.md",
+      "requires_reference": false
+    },
+    {
+      "id": "skincare-product-scene",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "E-Commerce Product Background Swap with Strict Logo Lock",
+      "title_zh": "护肤罐换商业场景",
+      "prompt": "Keep the uploaded skincare jar's exact shape, proportions, matte terracotta texture, wooden cap, and every single letter on the label ('TERRA' and 'Botanical Cream') 100% identical with zero alteration. Place the jar on a wet dark basalt stone slab beside a fresh eucalyptus sprig. Soft spa morning sunlight from the left casting a realistic wet reflection and gentle contact shadow. Commercial skincare campaign photography, 85mm lens, shallow depth of field.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/skincare-product-scene-preview-fc4364d5c821.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/skincare-product-scene.md",
+      "requires_reference": true,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-skincare-product-scene&model=nano-banana-3-edit&aspectRatio=1%3A1&prompt=Keep+the+uploaded+skincare+jar%27s+exact+shape%2C+proportions%2C+matte+terracotta+texture%2C+wooden+cap%2C+and+every+single+letter+on+the+label+%28%27TERRA%27+and+%27Botanical+Cream%27%29+100%25+identical+with+zero+alteration.+Place+the+jar+on+a+wet+dark+basalt+stone+slab+beside+a+fresh+eucalyptus+sprig.+Soft+spa+morning+sunlight+from+the+left+casting+a+realistic+wet+reflection+and+gentle+contact+shadow.+Commercial+skincare+campaign+photography%2C+85mm+lens%2C+shallow+depth+of+field.#studio",
+      "studio": {
+        "model": "nano-banana-3-edit",
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "character-three-views",
+      "category": "portraits",
+      "category_name": {
+        "en": "People & photography",
+        "zh": "人物摄影"
+      },
+      "title": "Single Portrait to 3-View Turnaround & Dynamic Pose Unlock",
+      "title_zh": "同一角色三视图",
+      "prompt": "Using the reference portrait, generate a clean professional 3-view character turnaround sheet (front view, left side profile, back view) of the exact same person preserving identical facial structure, hairstyle, and natural skin tone. Dress them in a tailored olive techwear jacket, dark tapered cargo pants, and white minimalist sneakers. Relaxed natural standing posture (do not rigidly copy the input photo's head tilt). Neutral studio gray backdrop, even commercial key lighting.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/character-three-views-preview-387d5a5c1650.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/character-three-views.md",
+      "requires_reference": true,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-character-three-views&model=nano-banana-3-edit&aspectRatio=16%3A9&prompt=Using+the+reference+portrait%2C+generate+a+clean+professional+3-view+character+turnaround+sheet+%28front+view%2C+left+side+profile%2C+back+view%29+of+the+exact+same+person+preserving+identical+facial+structure%2C+hairstyle%2C+and+natural+skin+tone.+Dress+them+in+a+tailored+olive+techwear+jacket%2C+dark+tapered+cargo+pants%2C+and+white+minimalist+sneakers.+Relaxed+natural+standing+posture+%28do+not+rigidly+copy+the+input+photo%27s+head+tilt%29.+Neutral+studio+gray+backdrop%2C+even+commercial+key+lighting.#studio",
+      "studio": {
+        "model": "nano-banana-3-edit",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "barista-hands",
+      "category": "portraits",
+      "category_name": {
+        "en": "People & photography",
+        "zh": "人物摄影"
+      },
+      "title": "Close-Up Hands Playing Guitar & Pouring Glass Water",
+      "title_zh": "咖啡师手部与倒水动作",
+      "prompt": "Candid close-up documentary photograph of a barista's two hands pouring hot amber pour-over coffee from a thin gooseneck kettle into a clear ribbed glass server resting on a digital coffee scale reading '240g'. Every finger on both hands clearly separated with natural knuckles, tendons, and realistic grip around the handle. Rising steam, warm cafe window backlight, crisp glass refraction, shot on 50mm f/2.0.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/barista-hands-preview-08023be7b393.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/barista-hands.md",
+      "requires_reference": false
+    },
+    {
+      "id": "desk-mirror-spatial-logic",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "Strict Spatial Logic (Left/Center/Right) & Mirror Reflection",
+      "title_zh": "桌面物体与镜面空间关系",
+      "prompt": "A bright minimalist wooden desk photographed straight-on against a clean rectangular wall mirror. Strict left-to-right placement on the desk: on the far LEFT is a red ceramic mug; in the exact CENTER is a yellow banana standing upright next to a closed silver laptop; on the far RIGHT is a small green potted cactus. The wall mirror behind the desk accurately reflects the back sides of the red mug on the left, the banana and laptop in the center, and the cactus on the right. Soft natural daylight, crisp architectural photography.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/desk-mirror-spatial-logic-preview-0ade728ea925.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/desk-mirror-spatial-logic.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-desk-mirror-spatial-logic&model=nano-banana-3-text&aspectRatio=16%3A9&prompt=A+bright+minimalist+wooden+desk+photographed+straight-on+against+a+clean+rectangular+wall+mirror.+Strict+left-to-right+placement+on+the+desk%3A+on+the+far+LEFT+is+a+red+ceramic+mug%3B+in+the+exact+CENTER+is+a+yellow+banana+standing+upright+next+to+a+closed+silver+laptop%3B+on+the+far+RIGHT+is+a+small+green+potted+cactus.+The+wall+mirror+behind+the+desk+accurately+reflects+the+back+sides+of+the+red+mug+on+the+left%2C+the+banana+and+laptop+in+the+center%2C+and+the+cactus+on+the+right.+Soft+natural+daylight%2C+crisp+architectural+photography.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "tokyo-panorama-banner",
+      "category": "games",
+      "category_name": {
+        "en": "Games, characters & illustration",
+        "zh": "游戏素材、角色与插画"
+      },
+      "title": "Ultra-Wide 4:1 Panoramic Cyberpunk Street Banner",
+      "title_zh": "东京雨巷超宽横幅",
+      "prompt": "An ultra-wide 4:1 panoramic website hero banner of a rain-slicked Tokyo cyberpunk alleyway at dusk. Seamless continuous perspective from left to right: a glowing neon ramen shop with crisp Japanese kanji signage on the left, a wet cobblestone street with colorful reflections leading into misty skyscrapers in the center, and a futuristic electric monorail crossing an elevated bridge on the right. Zero vertical seams, zero tiling artifacts, cinematic anamorphic lens.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/tokyo-panorama-banner-preview-8e20c4b4b26f.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/tokyo-panorama-banner.md",
+      "requires_reference": false
+    },
+    {
+      "id": "coffee-lifecycle-infographic",
+      "category": "infographics",
+      "category_name": {
+        "en": "Infographics & maps",
+        "zh": "信息图与地图"
+      },
+      "title": "Structured 4-Step Process Infographic with Clean Icons",
+      "title_zh": "咖啡生命周期信息图",
+      "prompt": "Create a clean vertical 4:5 minimalist flat-vector infographic titled 'From Seed to Cup: Specialty Coffee Lifecycle' on a warm cream background with deep forest green accents. Divided into 4 clearly numbered horizontal cards with crisp vector icons and directional arrows: '1. Cultivation — High-altitude cherries grown in volcanic soil', '2. Harvesting — Hand-picked at peak ripeness', '3. Roasting — Precision heat unlocks aroma', '4. Brewing — 93°C water extraction for balanced flavor'. Balanced whitespace, bold geometric sans-serif headings, 100% legible body text, zero gibberish. Below the four numbered cards, place a small, readable footer reading exactly \"INFERA LAB · NANOBANANA3.PICTURES\", aligned with the infographic grid and separated from the process captions by clear whitespace.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/coffee-lifecycle-infographic-preview-d6491fb2c74f.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/coffee-lifecycle-infographic.md",
+      "requires_reference": false
+    },
+    {
+      "id": "robot-lemon-comic",
+      "category": "games",
+      "category_name": {
+        "en": "Games, characters & illustration",
+        "zh": "游戏素材、角色与插画"
+      },
+      "title": "4-Panel Consistent Comic Strip (Robot Tasting a Lemon)",
+      "title_zh": "机器人尝柠檬四格漫画",
+      "prompt": "A clean 2x2 four-panel comic strip telling a funny short story about a cute retro silver robot tasting a lemon for the first time. Vibrant modern graphic novel line art with crisp white gutters between panels. Panel 1: The silver robot curiously inspects a bright yellow lemon with speech bubble 'SCANNING: CITRUS FRUIT'. Panel 2: The robot takes a big bite. Panel 3: The robot's face scrunches up intensely with sparks popping out of its ears. Panel 4: The robot's digital screen eyes turn into dizzy spirals with bold comic caption 'SYSTEM ERROR: TOO SOUR!'. Identical robot design across all 4 panels.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@hx23840",
+      "curator": "Infera Lab",
+      "source_creator": "@hx23840",
+      "source_url": "https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json",
+      "source_profile_url": "https://github.com/hx23840",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/robot-lemon-comic-preview-dd2f6ded1870.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/robot-lemon-comic.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-robot-lemon-comic&model=nano-banana-3-text&aspectRatio=1%3A1&prompt=A+clean+2x2+four-panel+comic+strip+telling+a+funny+short+story+about+a+cute+retro+silver+robot+tasting+a+lemon+for+the+first+time.+Vibrant+modern+graphic+novel+line+art+with+crisp+white+gutters+between+panels.+Panel+1%3A+The+silver+robot+curiously+inspects+a+bright+yellow+lemon+with+speech+bubble+%27SCANNING%3A+CITRUS+FRUIT%27.+Panel+2%3A+The+robot+takes+a+big+bite.+Panel+3%3A+The+robot%27s+face+scrunches+up+intensely+with+sparks+popping+out+of+its+ears.+Panel+4%3A+The+robot%27s+digital+screen+eyes+turn+into+dizzy+spirals+with+bold+comic+caption+%27SYSTEM+ERROR%3A+TOO+SOUR%21%27.+Identical+robot+design+across+all+4+panels.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "frequency-festival-svg",
+      "category": "svg",
+      "category_name": {
+        "en": "Editable SVG",
+        "zh": "可编辑 SVG"
+      },
+      "title": "Frequency 2026 layered festival poster",
+      "title_zh": "Frequency 2026 分层音乐节海报",
+      "prompt": "A bold experimental graphic poster for an underground electronic music festival, featuring concentric waveform patterns, fragmented geometric shapes, abstract speaker silhouettes, orbital rings, modular grid systems, and intricate optical patterns. Acid green, electric purple, black, and metallic gray palette. Oversized futuristic typography \"FREQUENCY 2026\", vertically arranged artist names, date information, and a barcode-inspired graphic footer. High-contrast vector composition with complex overlapping graphic elements. Add a separate small, readable line within the barcode-inspired footer reading exactly \"INFERA LAB · NANOBANANA3.PICTURES\", aligned with the modular grid and visually secondary to the festival title.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "fal",
+      "curator": "Infera Lab",
+      "source_creator": "fal",
+      "source_url": "https://fal.ai/models/google/nano-banana-3/svg-layering",
+      "source_profile_url": "https://fal.ai",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/frequency-festival-svg-preview-2ea9afc77e0f.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/frequency-festival-svg.md",
+      "requires_reference": false
+    },
+    {
+      "id": "paris-jazz-2026-editable-layered-svg-poster",
+      "category": "svg",
+      "category_name": {
+        "en": "Editable SVG",
+        "zh": "可编辑 SVG"
+      },
+      "title": "PARIS JAZZ 2026 editable layered SVG poster",
+      "title_zh": "PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报",
+      "prompt": "A minimalist mid-century modern poster for a jazz festival in Paris, bold geometric saxophone silhouette, warm terracotta, navy, and cream palette, clean title 'PARIS JAZZ 2026'. Add one small, readable footer line reading exactly \"NANOBANANA3.PICTURES\", aligned with the poster grid and visually secondary to the title.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "Google AI (Guillaume Vernade)",
+      "curator": "Infera Lab",
+      "source_creator": "Google AI (Guillaume Vernade)",
+      "source_url": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l",
+      "source_profile_url": "https://dev.to/googleai",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/paris-jazz-2026-editable-layered-svg-poster-preview-89289c667438.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/paris-jazz-2026-editable-layered-svg-poster.md",
+      "requires_reference": false
+    },
+    {
+      "id": "brass-steampunk-compass-native-rgba-icon",
+      "category": "transparent",
+      "category_name": {
+        "en": "Transparent assets",
+        "zh": "透明素材"
+      },
+      "title": "Brass steampunk compass native RGBA transparent icon",
+      "title_zh": "蒸汽朋克黄铜指南针原生 RGBA 透明底游戏图标",
+      "prompt": "A brass steampunk compass game icon with crisp silhouette edges, zero white outline, zero outer glow, and zero drop shadow.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "Google AI (Guillaume Vernade)",
+      "curator": "Infera Lab",
+      "source_creator": "Google AI (Guillaume Vernade)",
+      "source_url": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l#11-the-1-most-requested-feature-native-transparency-rgba-png",
+      "source_profile_url": "https://dev.to/googleai",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brass-steampunk-compass-native-rgba-icon-preview-968b46481fed.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/brass-steampunk-compass-native-rgba-icon.md",
+      "requires_reference": false
+    },
+    {
+      "id": "devs-guide-living-room-layers",
+      "category": "layers",
+      "category_name": {
+        "en": "Layers & local editing",
+        "zh": "图层拆分与局部编辑"
+      },
+      "title": "Six-layer apartment living room decomposition with RGBA cutouts",
+      "title_zh": "室内客厅 6 层原生拆解与自动补全背景",
+      "prompt": "Decompose the layers in this image.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "Google Cloud",
+      "curator": "Infera Lab",
+      "source_creator": "Google Cloud",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#layer-decomposition",
+      "source_profile_url": "https://cloud.google.com",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-living-room-layers-preview-7d56bbc77252.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-living-room-layers.md",
+      "requires_reference": true
+    },
+    {
+      "id": "devs-guide-bag-binary-mask",
+      "category": "layers",
+      "category_name": {
+        "en": "Layers & local editing",
+        "zh": "图层拆分与局部编辑"
+      },
+      "title": "Bounded leather tote stripe edit with a binary PNG mask",
+      "title_zh": "二值 PNG Mask 局部精准皮包条纹编辑",
+      "prompt": "Add vertical royal blue leather stripes with a narrower emerald green stripe centered inside each.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "Google Cloud",
+      "curator": "Infera Lab",
+      "source_creator": "Google Cloud",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-based-editing",
+      "source_profile_url": "https://cloud.google.com",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-bag-binary-mask-preview-26494cbf7db5.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-bag-binary-mask.md",
+      "requires_reference": true
+    },
+    {
+      "id": "devs-guide-vibe-layered-svg",
+      "category": "svg",
+      "category_name": {
+        "en": "Editable SVG",
+        "zh": "可编辑 SVG"
+      },
+      "title": "Editable layered SVG winter cover for VIBE magazine",
+      "title_zh": "VIBE 杂志冬季封面分层可编辑活文字 SVG",
+      "prompt": "Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "Google Cloud",
+      "curator": "Infera Lab",
+      "source_creator": "Google Cloud",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-layered-svg",
+      "source_profile_url": "https://cloud.google.com",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-vibe-layered-svg-preview-7b54647dbbe4.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-vibe-layered-svg.md",
+      "requires_reference": true
+    },
+    {
+      "id": "liberty-city-subway-map",
+      "category": "infographics",
+      "category_name": {
+        "en": "Infographics & maps",
+        "zh": "信息图与地图"
+      },
+      "title": "Liberty City subway map (GTA)",
+      "title_zh": "GTA 自由城超写实地铁线路图",
+      "prompt": "Create a hyper realistic subway map of Liberty City from GTA. Use online for references",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@thelensofpeet",
+      "curator": "Infera Lab",
+      "source_creator": "@thelensofpeet",
+      "source_url": "https://x.com/thelensofpeet/status/2130389700317721013",
+      "source_profile_url": "https://x.com/thelensofpeet",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/liberty-city-subway-map-preview-d5f11ad6031d.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/liberty-city-subway-map.md",
+      "requires_reference": false
+    },
+    {
+      "id": "character-final-form-mech-evolution",
+      "category": "games",
+      "category_name": {
+        "en": "Games, characters & illustration",
+        "zh": "游戏素材、角色与插画"
+      },
+      "title": "Character final-form mech evolution poster",
+      "title_zh": "角色终极机甲进化双人海报",
+      "prompt": "Epic transition to an evolved version of itself, keeping the visible facial features unchanged in the evolved version, but you can upgrade the head overall; the original character in front in a full-body view, the evolved version behind, poster quality, both in full frontal view, AR 3:4.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@edizkan_",
+      "curator": "Infera Lab",
+      "source_creator": "@edizkan_",
+      "source_url": "https://x.com/edizkan_/status/2130387154526445984",
+      "source_profile_url": "https://x.com/edizkan_",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/character-final-form-mech-evolution-preview-168268a3bb73.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md",
+      "requires_reference": true
+    },
+    {
+      "id": "paris-candlelit-dinner-portrait",
+      "category": "portraits",
+      "category_name": {
+        "en": "People & photography",
+        "zh": "人物摄影"
+      },
+      "title": "Candid candlelit Paris bistro portrait",
+      "title_zh": "巴黎烛光小酒馆 iPhone 抓拍人像",
+      "prompt": "candid iPhone photo of a gorgeous woman in her 20s in a black satin slip dress at a candlelit table in an upscale Paris restaurant, holding a glass of red wine, gold jewelry, warm moody lighting, elegant and classy, looking just past the camera.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@zvx_exe",
+      "curator": "Infera Lab",
+      "source_creator": "@zvx_exe",
+      "source_url": "https://x.com/zvx_exe/status/2130447580077469972",
+      "source_profile_url": "https://x.com/zvx_exe",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/paris-candlelit-dinner-portrait-preview-bbed7546c8d4.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/paris-candlelit-dinner-portrait.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-paris-candlelit-dinner-portrait&model=nano-banana-3-text&aspectRatio=4%3A3&prompt=candid+iPhone+photo+of+a+gorgeous+woman+in+her+20s+in+a+black+satin+slip+dress+at+a+candlelit+table+in+an+upscale+Paris+restaurant%2C+holding+a+glass+of+red+wine%2C+gold+jewelry%2C+warm+moody+lighting%2C+elegant+and+classy%2C+looking+just+past+the+camera.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "4:3"
+      }
+    },
+    {
+      "id": "risograph-city-scene-on-an-open-book-spread",
+      "category": "posters",
+      "category_name": {
+        "en": "Posters & typography",
+        "zh": "海报排版"
+      },
+      "title": "Risograph city scene on an open book spread",
+      "title_zh": "摊开的城市孔版印刷画册",
+      "prompt": "Consider the most unusual modern risograph illustration books, show me an illustrated page from one, it's a well produced matte uncoated book. No animals. Contemporary urban illustration. Include a caption. Print a small, readable line reading exactly \"INFERA LAB / NANOBANANA3.PICTURES\" along the lower page margin, following the page perspective and printed ink texture without covering the illustration or caption.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@offxaii",
+      "curator": "Infera Lab",
+      "source_creator": "@offxaii",
+      "source_url": "https://x.com/offxaii/status/2130545211311030473",
+      "source_profile_url": "https://x.com/offxaii",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/risograph-city-scene-on-an-open-book-spread-preview-6b9ddd31e364.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/risograph-city-scene-on-an-open-book-spread.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-risograph-city-scene-on-an-open-book-spread&model=nano-banana-3-text&aspectRatio=4%3A3&prompt=Consider+the+most+unusual+modern+risograph+illustration+books%2C+show+me+an+illustrated+page+from+one%2C+it%27s+a+well+produced+matte+uncoated+book.+No+animals.+Contemporary+urban+illustration.+Include+a+caption.+Print+a+small%2C+readable+line+reading+exactly+%22INFERA+LAB+%2F+NANOBANANA3.PICTURES%22+along+the+lower+page+margin%2C+following+the+page+perspective+and+printed+ink+texture+without+covering+the+illustration+or+caption.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "4:3"
+      }
+    },
+    {
+      "id": "ink-filled-teacup-and-its-mirror-reflection",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "Ink-filled teacup and its mirror reflection",
+      "title_zh": "墨水茶杯与镜中倒影",
+      "prompt": "A clear glass teacup filled with opaque black ink, resting on a flat mirror. The reflection in the mirror shows the exact same teacup completely empty, with the word 'VOID' written in white chalk on the bottom of the cup, legible only in the reflection.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@vectro",
+      "curator": "Infera Lab",
+      "source_creator": "@vectro",
+      "source_url": "https://x.com/vectro/status/2130523745999565283",
+      "source_profile_url": "https://x.com/vectro",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/ink-filled-teacup-and-its-mirror-reflection-preview-988ae2747154.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/ink-filled-teacup-and-its-mirror-reflection.md",
+      "requires_reference": false
+    },
+    {
+      "id": "beige-suit-in-a-concrete-interior",
+      "category": "portraits",
+      "category_name": {
+        "en": "People & photography",
+        "zh": "人物摄影"
+      },
+      "title": "Beige suit in a concrete interior",
+      "title_zh": "混凝土建筑中的米色西装",
+      "prompt": "[VARIABLES]\nSUBJECT_A = \"30多岁女性，黑色短发，穿米色廓形西装，丝绸质感\"\nLOCATION_B = \" brutalist 建筑室内，混凝土墙，几何硬阴影\"\nLIGHTING_C = \"高对比轮廓光，左侧冷蓝补光，右侧暖色主光\"\nCAM_SETTINGS = \"85mm 镜头，f/1.2，极浅景深，奶油状圆形焦外\"\n[EXECUTION]\n把 SUBJECT_A 放在 LOCATION_B 中，用 LIGHTING_C 强调西装质感，按 CAM_SETTINGS 出商业时尚片效果。",
+      "prompt_language": "zh",
+      "origin": "community",
+      "adapted": false,
+      "author": "@Dav338876",
+      "curator": "Infera Lab",
+      "source_creator": "@Dav338876",
+      "source_url": "https://x.com/Dav338876/status/2130535701351686175",
+      "source_profile_url": "https://x.com/Dav338876",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/beige-suit-in-a-concrete-interior-preview-98b2d2012753.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/beige-suit-in-a-concrete-interior.md",
+      "requires_reference": false
+    },
+    {
+      "id": "walk-and-jump-cycles-for-a-side-scrolling-game",
+      "category": "games",
+      "category_name": {
+        "en": "Games, characters & illustration",
+        "zh": "游戏素材、角色与插画"
+      },
+      "title": "Walk and jump cycles for a side-scrolling game",
+      "title_zh": "横版游戏角色的走跳动作表",
+      "prompt": "I am building 2D scroller games for my son; for the aesthetic, I want it to be Super Mario 3 . So generate the sprints to walk, jump, and bend",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@fmontes",
+      "curator": "Infera Lab",
+      "source_creator": "@fmontes",
+      "source_url": "https://x.com/fmontes/status/2130476669245022403",
+      "source_profile_url": "https://x.com/fmontes",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/walk-and-jump-cycles-for-a-side-scrolling-game-preview-638aa7882cd4.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/walk-and-jump-cycles-for-a-side-scrolling-game.md",
+      "requires_reference": false
+    },
+    {
+      "id": "underwater-reef-panorama-for-a-360-degree-viewer",
+      "category": "games",
+      "category_name": {
+        "en": "Games, characters & illustration",
+        "zh": "游戏素材、角色与插画"
+      },
+      "title": "Underwater reef panorama for a 360-degree viewer",
+      "title_zh": "供全景浏览的海底珊瑚礁",
+      "prompt": "Create a true 360-degree equirectangular panorama, 2:1 aspect ratio, seamless left and right edges, level horizon across the middle, [YOUR SCENE], no text, no borders",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": false,
+      "author": "@MAsizhi",
+      "curator": "Infera Lab",
+      "source_creator": "@MAsizhi",
+      "source_url": "https://x.com/MAsizhi/status/2130511990326190182",
+      "source_profile_url": "https://x.com/MAsizhi",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/underwater-reef-panorama-for-a-360-degree-viewer-preview-7eabcb1c8685.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/underwater-reef-panorama-for-a-360-degree-viewer.md",
+      "requires_reference": false
+    },
+    {
+      "id": "original-product-label",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "Daily cream product label",
+      "title_zh": "日用面霜产品标签",
+      "prompt": "Create a square commercial product photograph of one matte ivory cylindrical skincare jar with a flat sage-green lid, centered on a pale limestone block. Soft morning window light from the left, gentle contact shadow, realistic ceramic and paper textures, no other products. The front label must contain exactly three centered lines in clear dark-green sans-serif type: 'OAT', 'DAILY CREAM', '50 ml'. Keep all three lines fully visible and spelled exactly. Neutral warm-gray background, no extra text, no watermark.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/original-product-label.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/benchmarks/original-product-label/nano-banana-3.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/original-product-label.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-original-product-label&model=nano-banana-3-text&aspectRatio=1%3A1&prompt=Create+a+square+commercial+product+photograph+of+one+matte+ivory+cylindrical+skincare+jar+with+a+flat+sage-green+lid%2C+centered+on+a+pale+limestone+block.+Soft+morning+window+light+from+the+left%2C+gentle+contact+shadow%2C+realistic+ceramic+and+paper+textures%2C+no+other+products.+The+front+label+must+contain+exactly+three+centered+lines+in+clear+dark-green+sans-serif+type%3A+%27OAT%27%2C+%27DAILY+CREAM%27%2C+%2750+ml%27.+Keep+all+three+lines+fully+visible+and+spelled+exactly.+Neutral+warm-gray+background%2C+no+extra+text%2C+no+watermark.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "brand-authenticity-card",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "Luxury Brand Collector Card & Foil Detail",
+      "title_zh": "品牌收藏卡与压印烫金样机",
+      "prompt": "Design a collector card for INFERA LAB as a portrait-format studio photograph. Use thick dark paper, a small metallic emblem, understated brand lettering and a fine engraved line pattern. Place the card against a nearly black background with generous empty space. Side lighting should reveal the difference between raised foil, recessed marks and paper fibers. Keep the composition restrained and the entire card visible. Set the brand lettering to exactly \"INFERA LAB\". Keep one small footer line reading \"COLLECTOR EDITION\" and place \"NANOBANANA3.PICTURES\" on a separate readable line beneath it, aligned with the card layout. Use a believable physical print finish rather than glowing digital effects.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@AmirMushich",
+      "curator": "Infera Lab",
+      "source_creator": "@AmirMushich",
+      "source_url": "https://x.com/AmirMushich/status/2130392126273867793",
+      "source_profile_url": "https://x.com/AmirMushich",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brand-authenticity-card-c679278e3729.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/brand-authenticity-card.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-brand-authenticity-card&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Design+a+collector+card+for+INFERA+LAB+as+a+portrait-format+studio+photograph.+Use+thick+dark+paper%2C+a+small+metallic+emblem%2C+understated+brand+lettering+and+a+fine+engraved+line+pattern.+Place+the+card+against+a+nearly+black+background+with+generous+empty+space.+Side+lighting+should+reveal+the+difference+between+raised+foil%2C+recessed+marks+and+paper+fibers.+Keep+the+composition+restrained+and+the+entire+card+visible.+Set+the+brand+lettering+to+exactly+%22INFERA+LAB%22.+Keep+one+small+footer+line+reading+%22COLLECTOR+EDITION%22+and+place+%22NANOBANANA3.PICTURES%22+on+a+separate+readable+line+beneath+it%2C+aligned+with+the+card+layout.+Use+a+believable+physical+print+finish+rather+than+glowing+digital+effects.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "brand-product-macro-detail",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "Art-Directed Product Detail Photography",
+      "title_zh": "品牌产品局部微距摄影",
+      "prompt": "Create an editorial detail photograph of [PRODUCT OR BRAND]. Select one characteristic mechanical joint, control, seam or material transition and build the composition around that detail. Crop away most of the object so the small feature reads as a sculptural landscape. Contrast two appropriate materials through oblique light and deep recess shadows. Put the focal plane on the most tactile edge and allow the surrounding geometry to soften naturally. Use a quiet background with no styling props, captions or decorative water splashes.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@AmirMushich",
+      "curator": "Infera Lab",
+      "source_creator": "@AmirMushich",
+      "source_url": "https://x.com/AmirMushich/status/2130427869902033290",
+      "source_profile_url": "https://x.com/AmirMushich",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brand-product-macro-detail-f5ed3b60ec50.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/brand-product-macro-detail.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-brand-product-macro-detail&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Create+an+editorial+detail+photograph+of+%5BPRODUCT+OR+BRAND%5D.+Select+one+characteristic+mechanical+joint%2C+control%2C+seam+or+material+transition+and+build+the+composition+around+that+detail.+Crop+away+most+of+the+object+so+the+small+feature+reads+as+a+sculptural+landscape.+Contrast+two+appropriate+materials+through+oblique+light+and+deep+recess+shadows.+Put+the+focal+plane+on+the+most+tactile+edge+and+allow+the+surrounding+geometry+to+soften+naturally.+Use+a+quiet+background+with+no+styling+props%2C+captions+or+decorative+water+splashes.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "modular-audio-plugin-ui",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "Modular Audio Instrument Interface Concepts",
+      "title_zh": "模块化音频插件界面概念",
+      "prompt": "Render an overhead design study for an audio instrument called [PLUGIN NAME]. Organize a landscape rectangular panel into a dark display area, a pale instruction field and a lower row of tactile controls. The display contains a restrained amber frequency trace. Set the lower labels to \"PLAY\", \"A/B\", \"LENGTH\", \"GAIN\", \"SPACE\" and \"GENERATE\". Use satin aluminum, ceramic control surfaces and one brass-colored accent knob. Maintain a clear hierarchy, aligned seams and readable small type. Show the panel as a photographed physical prototype on a neutral studio surface.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@AmirMushich",
+      "curator": "Infera Lab",
+      "source_creator": "@AmirMushich",
+      "source_url": "https://x.com/AmirMushich/status/2131041596648935622",
+      "source_profile_url": "https://x.com/AmirMushich",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/modular-audio-plugin-ui-757f37545fc5.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/modular-audio-plugin-ui.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-modular-audio-plugin-ui&model=nano-banana-3-text&aspectRatio=4%3A3&prompt=Render+an+overhead+design+study+for+an+audio+instrument+called+%5BPLUGIN+NAME%5D.+Organize+a+landscape+rectangular+panel+into+a+dark+display+area%2C+a+pale+instruction+field+and+a+lower+row+of+tactile+controls.+The+display+contains+a+restrained+amber+frequency+trace.+Set+the+lower+labels+to+%22PLAY%22%2C+%22A%2FB%22%2C+%22LENGTH%22%2C+%22GAIN%22%2C+%22SPACE%22+and+%22GENERATE%22.+Use+satin+aluminum%2C+ceramic+control+surfaces+and+one+brass-colored+accent+knob.+Maintain+a+clear+hierarchy%2C+aligned+seams+and+readable+small+type.+Show+the+panel+as+a+photographed+physical+prototype+on+a+neutral+studio+surface.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "4:3"
+      }
+    },
+    {
+      "id": "liquid-chrome-logo-material",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "Recast a Logo in Iridescent Chrome",
+      "title_zh": "参考 Logo 转虹彩液态铬材质",
+      "prompt": "Use the uploaded flat logo as a shape guide. Preserve the outline, holes and relative spacing while presenting the mark as a solid polished metal object. Give the edges a gentle rounded thickness and let broad blue, violet and warm reflections move across the chrome surface. Keep the mark centered on a plain white studio background. Preserve the negative spaces rather than filling them with reflections. Add no lettering, support stand or surrounding objects.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@egeberkina",
+      "curator": "Infera Lab",
+      "source_creator": "@egeberkina",
+      "source_url": "https://x.com/egeberkina/status/2131049777466843541",
+      "source_profile_url": "https://x.com/egeberkina",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/liquid-chrome-logo-material-bf9b26e9557e.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/liquid-chrome-logo-material.md",
+      "requires_reference": true
+    },
+    {
+      "id": "clear-glass-product-series",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "A Consistent Clear-Glass Product Series",
+      "title_zh": "统一摄影系统下的透明玻璃产品系列",
+      "prompt": "Make a studio image of [OBJECT] imagined as a clear glass sculpture. Keep enough of its silhouette and structural parts for the object to remain recognizable, while replacing every visible material with colorless glass. Center the complete object against a uniform light-gray background with ample space around it. Use a level camera, soft edge lighting and one restrained contact shadow. For a series, keep the framing, gray background and lighting consistent as the object changes. Avoid labels, dramatic colored glow and environmental props.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@egeberkina",
+      "curator": "Infera Lab",
+      "source_creator": "@egeberkina",
+      "source_url": "https://x.com/egeberkina/status/2130610035050901701",
+      "source_profile_url": "https://x.com/egeberkina",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/clear-glass-product-series-d807dc7bc49a.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/clear-glass-product-series.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-clear-glass-product-series&model=nano-banana-3-text&aspectRatio=1%3A1&prompt=Make+a+studio+image+of+%5BOBJECT%5D+imagined+as+a+clear+glass+sculpture.+Keep+enough+of+its+silhouette+and+structural+parts+for+the+object+to+remain+recognizable%2C+while+replacing+every+visible+material+with+colorless+glass.+Center+the+complete+object+against+a+uniform+light-gray+background+with+ample+space+around+it.+Use+a+level+camera%2C+soft+edge+lighting+and+one+restrained+contact+shadow.+For+a+series%2C+keep+the+framing%2C+gray+background+and+lighting+consistent+as+the+object+changes.+Avoid+labels%2C+dramatic+colored+glow+and+environmental+props.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "garlic-mushroom-pasta-recipe",
+      "category": "infographics",
+      "category_name": {
+        "en": "Infographics & maps",
+        "zh": "信息图与地图"
+      },
+      "title": "Ingredient-to-Plate Pasta Recipe Infographic",
+      "title_zh": "从食材到成品的意面食谱信息图",
+      "prompt": "Lay out a portrait recipe card for creamy mushroom pasta on a white background. Put the recipe title at the top, then a row of ingredient photographs with quantities: 200 g spaghetti, 150 g mushrooms, 3 garlic cloves, 200 ml cream and 1 tbsp olive oil, plus parmesan and parsley. Below, use three numbered stages for boiling pasta, cooking mushrooms and combining the sauce. Connect them with thin arrows and finish with a larger image of the plated dish. Keep labels short and readable; leave clear separation between ingredients and steps. Beneath the plated-dish image, place a small, readable footer reading exactly \"INFERA LAB · NANOBANANA3.PICTURES\", with clear whitespace separating it from the recipe instructions.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@egeberkina",
+      "curator": "Infera Lab",
+      "source_creator": "@egeberkina",
+      "source_url": "https://x.com/egeberkina/status/2130686860368150661",
+      "source_profile_url": "https://x.com/egeberkina",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/garlic-mushroom-pasta-recipe-42636d7a1ea5.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/garlic-mushroom-pasta-recipe.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-garlic-mushroom-pasta-recipe&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Lay+out+a+portrait+recipe+card+for+creamy+mushroom+pasta+on+a+white+background.+Put+the+recipe+title+at+the+top%2C+then+a+row+of+ingredient+photographs+with+quantities%3A+200+g+spaghetti%2C+150+g+mushrooms%2C+3+garlic+cloves%2C+200+ml+cream+and+1+tbsp+olive+oil%2C+plus+parmesan+and+parsley.+Below%2C+use+three+numbered+stages+for+boiling+pasta%2C+cooking+mushrooms+and+combining+the+sauce.+Connect+them+with+thin+arrows+and+finish+with+a+larger+image+of+the+plated+dish.+Keep+labels+short+and+readable%3B+leave+clear+separation+between+ingredients+and+steps.+Beneath+the+plated-dish+image%2C+place+a+small%2C+readable+footer+reading+exactly+%22INFERA+LAB+%C2%B7+NANOBANANA3.PICTURES%22%2C+with+clear+whitespace+separating+it+from+the+recipe+instructions.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "miniature-person-phone-cleaning",
+      "category": "portraits",
+      "category_name": {
+        "en": "People & photography",
+        "zh": "人物摄影"
+      },
+      "title": "A Miniature Person Cleaning a Giant Phone",
+      "title_zh": "参考人物变微缩手机清洁场景",
+      "prompt": "Place the person from the uploaded portrait into a miniature scene while keeping their recognizable facial features. They are now only a few centimeters tall and are cleaning the surface of a full-size smartphone with a tiny mop. Rest the phone on a fallen tree trunk in a quiet woodland. Show the person, tool and forest reflected in the dark screen. Use an elevated portrait composition, soft daylight and a narrow depth of field to make the scale contrast convincing. Keep the hands, tool contact and reflections physically coherent.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@MrDasCreates",
+      "curator": "Infera Lab",
+      "source_creator": "@MrDasCreates",
+      "source_url": "https://x.com/MrDasCreates/status/2130369673485263190",
+      "source_profile_url": "https://x.com/MrDasCreates",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/miniature-person-phone-cleaning-6a8dcadcb131.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/miniature-person-phone-cleaning.md",
+      "requires_reference": true
+    },
+    {
+      "id": "clay-clockmaker-workshop",
+      "category": "games",
+      "category_name": {
+        "en": "Games, characters & illustration",
+        "zh": "游戏素材、角色与插画"
+      },
+      "title": "Handmade Clay Character in a Clock Workshop",
+      "title_zh": "定格黏土角色与钟表作坊",
+      "prompt": "Build a photographed stop-motion set around [CHARACTER], a handmade clay figure working at a clock repair bench during a snowy evening. Let fingerprints remain in the sculpted face and hands. Use cloth for the scarf, wood for the bench and small metal gears among the tools. Warm light from a desk lamp should contrast with the cool window. Compose the scene around the character’s careful hand movement and a partly repaired clock. Keep the miniature materials tactile and avoid lettering or a glossy toy finish.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@darthjav",
+      "curator": "Infera Lab",
+      "source_creator": "@darthjav",
+      "source_url": "https://x.com/darthjav/status/2130659983302013137",
+      "source_profile_url": "https://x.com/darthjav",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/clay-clockmaker-workshop-aa63aa70c746.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/clay-clockmaker-workshop.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-clay-clockmaker-workshop&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Build+a+photographed+stop-motion+set+around+%5BCHARACTER%5D%2C+a+handmade+clay+figure+working+at+a+clock+repair+bench+during+a+snowy+evening.+Let+fingerprints+remain+in+the+sculpted+face+and+hands.+Use+cloth+for+the+scarf%2C+wood+for+the+bench+and+small+metal+gears+among+the+tools.+Warm+light+from+a+desk+lamp+should+contrast+with+the+cool+window.+Compose+the+scene+around+the+character%E2%80%99s+careful+hand+movement+and+a+partly+repaired+clock.+Keep+the+miniature+materials+tactile+and+avoid+lettering+or+a+glossy+toy+finish.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "retro-adventure-game-background",
+      "category": "games",
+      "category_name": {
+        "en": "Games, characters & illustration",
+        "zh": "游戏素材、角色与插画"
+      },
+      "title": "A Retro Point-and-Click Adventure Background",
+      "title_zh": "复古点选冒险游戏背景",
+      "prompt": "Paint a background for a classic point-and-click adventure set in [LOCATION]. Establish a clear foreground route, a strong central landmark and a few readable interactive-looking objects along the edges. Use layered depth, restrained colors and carefully placed pools of light to guide the eye. Leave the scene unoccupied so a game character can be composited later. Deliver a widescreen environment illustration with no interface, captions or embedded lettering. Keep the visual language consistent across architecture, rocks and props.",
+      "prompt_language": "en",
+      "origin": "community",
+      "adapted": true,
+      "author": "@javilopen",
+      "curator": "Infera Lab",
+      "source_creator": "@javilopen",
+      "source_url": "https://x.com/javilopen/status/2130805762167644368",
+      "source_profile_url": "https://x.com/javilopen",
+      "preview_url": "https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/retro-adventure-game-background-d393d9115263.jpg",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/retro-adventure-game-background.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-retro-adventure-game-background&model=nano-banana-3-text&aspectRatio=16%3A9&prompt=Paint+a+background+for+a+classic+point-and-click+adventure+set+in+%5BLOCATION%5D.+Establish+a+clear+foreground+route%2C+a+strong+central+landmark+and+a+few+readable+interactive-looking+objects+along+the+edges.+Use+layered+depth%2C+restrained+colors+and+carefully+placed+pools+of+light+to+guide+the+eye.+Leave+the+scene+unoccupied+so+a+game+character+can+be+composited+later.+Deliver+a+widescreen+environment+illustration+with+no+interface%2C+captions+or+embedded+lettering.+Keep+the+visual+language+consistent+across+architecture%2C+rocks+and+props.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "luxury-emerald-serum-water-splash",
+      "category": "products",
+      "category_name": {
+        "en": "E-commerce & products",
+        "zh": "电商产品图"
+      },
+      "title": "Luxury Emerald Serum Bottle with High-Speed Water Splash",
+      "title_zh": "祖母绿奢华精华瓶高速水晶水幕商业大片",
+      "prompt": "Create a 1:1 ultra-high-impact luxury skincare commercial hero photograph shot from a subtle monumental low angle. Center a heavy sculptural cylindrical luxury serum bottle crafted from thick translucent deep emerald-green glass with a solid beveled crystal base, topped with a precision-machined brushed champagne-gold collar and a sleek matte-gold dropper cap. Fine chilled condensation pearls cling lightly to the glass shoulders while leaving the front typography area completely dry and legible.\n\nPrint exactly three minimalist metallic champagne-gold text lines directly on the clean front face of the emerald bottle, perfectly centered and razor-sharp:\n1. Upper brand name in refined tracked uppercase serif: \"VERDANT\"\n2. Smaller crisp sans-serif directly beneath: \"CELLULAR SERUM\"\n3. Tiny crisp volume mark near the lower front edge: \"30 ML\"\n\nDo not add any other letters, words, logos, seals, or pseudo-text anywhere in the image.\n\nStand the bottle upright on a wet, mirror-dark volcanic black obsidian slab covered with a thin rippling sheet of water. Behind and sweeping explosively around both sides of the bottle—strictly framing the bottle without covering any letters on the front face—freeze a colossal, dramatic high-speed 1/8000s wave of crystal-clear water bursting upward in sculptural translucent ribbons, crowned with hundreds of razor-sharp diamond-like water droplets suspended mid-air.\n\nSet the studio background to a deep obsidian-to-dark-teal atmospheric gradient. Fire crisp high-powered directional studio strobes from behind and the upper sides so intense emerald light refracts through the thick glass base and exploding water arcs, casting luminous emerald-and-gold caustic light patterns across the wet black stone. Shot on a Hasselblad medium-format camera with a 90mm commercial macro lens, razor-sharp fluid physics, genuine glass refraction, zero cheap CGI glow or plastic AI sheen. Return one image.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/luxury-emerald-serum-water-splash.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/luxury-emerald-serum-water-splash.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/luxury-emerald-serum-water-splash.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-luxury-emerald-serum-water-splash&model=nano-banana-3-text&aspectRatio=1%3A1&prompt=Create+a+1%3A1+ultra-high-impact+luxury+skincare+commercial+hero+photograph+shot+from+a+subtle+monumental+low+angle.+Center+a+heavy+sculptural+cylindrical+luxury+serum+bottle+crafted+from+thick+translucent+deep+emerald-green+glass+with+a+solid+beveled+crystal+base%2C+topped+with+a+precision-machined+brushed+champagne-gold+collar+and+a+sleek+matte-gold+dropper+cap.+Fine+chilled+condensation+pearls+cling+lightly+to+the+glass+shoulders+while+leaving+the+front+typography+area+completely+dry+and+legible.%0A%0APrint+exactly+three+minimalist+metallic+champagne-gold+text+lines+directly+on+the+clean+front+face+of+the+emerald+bottle%2C+perfectly+centered+and+razor-sharp%3A%0A1.+Upper+brand+name+in+refined+tracked+uppercase+serif%3A+%22VERDANT%22%0A2.+Smaller+crisp+sans-serif+directly+beneath%3A+%22CELLULAR+SERUM%22%0A3.+Tiny+crisp+volume+mark+near+the+lower+front+edge%3A+%2230+ML%22%0A%0ADo+not+add+any+other+letters%2C+words%2C+logos%2C+seals%2C+or+pseudo-text+anywhere+in+the+image.%0A%0AStand+the+bottle+upright+on+a+wet%2C+mirror-dark+volcanic+black+obsidian+slab+covered+with+a+thin+rippling+sheet+of+water.+Behind+and+sweeping+explosively+around+both+sides+of+the+bottle%E2%80%94strictly+framing+the+bottle+without+covering+any+letters+on+the+front+face%E2%80%94freeze+a+colossal%2C+dramatic+high-speed+1%2F8000s+wave+of+crystal-clear+water+bursting+upward+in+sculptural+translucent+ribbons%2C+crowned+with+hundreds+of+razor-sharp+diamond-like+water+droplets+suspended+mid-air.%0A%0ASet+the+studio+background+to+a+deep+obsidian-to-dark-teal+atmospheric+gradient.+Fire+crisp+high-powered+directional+studio+strobes+from+behind+and+the+upper+sides+so+intense+emerald+light+refracts+through+the+thick+glass+base+and+exploding+water+arcs%2C+casting+luminous+emerald-and-gold+caustic+light+patterns+across+the+wet+black+stone.+Shot+on+a+Hasselblad+medium-format+camera+with+a+90mm+commercial+macro+lens%2C+razor-sharp+fluid+physics%2C+genuine+glass+refraction%2C+zero+cheap+CGI+glow+or+plastic+AI+sheen.+Return+one+image.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "1:1"
+      }
+    },
+    {
+      "id": "luxury-perfume-typography-poster",
+      "category": "posters",
+      "category_name": {
+        "en": "Posters & typography",
+        "zh": "海报排版"
+      },
+      "title": "Minimalist Luxury Perfume Editorial Poster with 5 Exact Text Blocks",
+      "title_zh": "极简奢侈品香水五组精准文案广告海报",
+      "prompt": "Create a vertical 3:4 luxury perfume print advertisement in a restrained Parisian editorial style. Center a heavy faceted smoked-glass perfume bottle with a matte black cylindrical cap standing on a honed black marble plinth. Use dramatic directional studio lighting from the upper left that carves bright specular highlights through the amber-tinted liquid and casts a crisp shadow across a dark charcoal plaster wall.\n\nThe poster must contain exactly these five English text elements, spelled accurately and placed cleanly with generous negative space:\n1. Top center large serif headline in warm off-white: \"NOCTURNE\"\n2. Directly beneath the headline in smaller tracked uppercase sans-serif: \"EAU DE PARFUM\"\n3. Engraved cleanly on the recessed front glass label of the bottle: \"50 ML\"\n4. Bottom left in tiny crisp uppercase sans-serif: \"PARIS · 2026\"\n5. Bottom right in tiny crisp uppercase sans-serif: \"THE ART OF SILENCE\"\n\nKeep every letter razor-sharp, properly aligned, and legible. Do not add any extra words, slogans, logos, barcodes, watermarks, or pseudo-text anywhere in the image. Return one clean editorial advertisement photograph.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/luxury-perfume-typography-poster.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/luxury-perfume-typography-poster.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/luxury-perfume-typography-poster.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-luxury-perfume-typography-poster&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Create+a+vertical+3%3A4+luxury+perfume+print+advertisement+in+a+restrained+Parisian+editorial+style.+Center+a+heavy+faceted+smoked-glass+perfume+bottle+with+a+matte+black+cylindrical+cap+standing+on+a+honed+black+marble+plinth.+Use+dramatic+directional+studio+lighting+from+the+upper+left+that+carves+bright+specular+highlights+through+the+amber-tinted+liquid+and+casts+a+crisp+shadow+across+a+dark+charcoal+plaster+wall.%0A%0AThe+poster+must+contain+exactly+these+five+English+text+elements%2C+spelled+accurately+and+placed+cleanly+with+generous+negative+space%3A%0A1.+Top+center+large+serif+headline+in+warm+off-white%3A+%22NOCTURNE%22%0A2.+Directly+beneath+the+headline+in+smaller+tracked+uppercase+sans-serif%3A+%22EAU+DE+PARFUM%22%0A3.+Engraved+cleanly+on+the+recessed+front+glass+label+of+the+bottle%3A+%2250+ML%22%0A4.+Bottom+left+in+tiny+crisp+uppercase+sans-serif%3A+%22PARIS+%C2%B7+2026%22%0A5.+Bottom+right+in+tiny+crisp+uppercase+sans-serif%3A+%22THE+ART+OF+SILENCE%22%0A%0AKeep+every+letter+razor-sharp%2C+properly+aligned%2C+and+legible.+Do+not+add+any+extra+words%2C+slogans%2C+logos%2C+barcodes%2C+watermarks%2C+or+pseudo-text+anywhere+in+the+image.+Return+one+clean+editorial+advertisement+photograph.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "bilingual-split-editorial-poster",
+      "category": "posters",
+      "category_name": {
+        "en": "Posters & typography",
+        "zh": "海报排版"
+      },
+      "title": "Split-Layout Film Photo & Matching Illustration Bilingual Poster",
+      "title_zh": "上下分屏电影摄影与同构图插画双语海报",
+      "prompt": "Design a vertical 3:4 minimalist split-layout editorial film poster divided cleanly in half by a sharp horizontal line.\n\nTop half (photographic): A moody, atmospheric 35mm cinematic photograph at blue hour overlooking a rugged coastal cliff. A solitary figure in a long dark wool coat stands in quiet silhouette near the cliff edge, looking toward a distant white lighthouse glowing softly against a deep indigo twilight sky with faint ribbons of pale amber horizon mist and calm dark ocean below. Subtle film grain, restrained cinematic lighting, zero text in the top half.\n\nBottom half (editorial illustration and bilingual typography): A warm ivory textured matte cotton paper background. Near the top of the bottom half, center refined dark charcoal bilingual editorial typography with generous whitespace:\n1. Main modern Chinese serif title: \"海风与灯塔\"\n2. Directly beneath it in small widely-tracked uppercase English sans-serif: \"COASTLINE & LIGHT\"\n\nCentered below the title, paint a minimalist matte risograph-and-gouache illustration that directly mirrors the exact silhouette and composition of the top photograph—rendering the same cliff outline, solitary coat figure, distant lighthouse, and soft sweeping ribbons of twilight mist in a restrained muted palette of dusty slate blue, pale sage, warm ochre, and charcoal ink.\n\nNear the bottom edge, centered between two delicate thin horizontal hairline rules, render the small crisp serif issue number: \"NO. 04 — 2026\".\n\nKeep every Chinese stroke and English letter razor-sharp, properly centered, and spelled accurately. Do not add any extra words, watermarks, logos, borders, or pseudo-text. Return one clean poster image.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/bilingual-split-editorial-poster.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/bilingual-split-editorial-poster.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/bilingual-split-editorial-poster.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-bilingual-split-editorial-poster&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Design+a+vertical+3%3A4+minimalist+split-layout+editorial+film+poster+divided+cleanly+in+half+by+a+sharp+horizontal+line.%0A%0ATop+half+%28photographic%29%3A+A+moody%2C+atmospheric+35mm+cinematic+photograph+at+blue+hour+overlooking+a+rugged+coastal+cliff.+A+solitary+figure+in+a+long+dark+wool+coat+stands+in+quiet+silhouette+near+the+cliff+edge%2C+looking+toward+a+distant+white+lighthouse+glowing+softly+against+a+deep+indigo+twilight+sky+with+faint+ribbons+of+pale+amber+horizon+mist+and+calm+dark+ocean+below.+Subtle+film+grain%2C+restrained+cinematic+lighting%2C+zero+text+in+the+top+half.%0A%0ABottom+half+%28editorial+illustration+and+bilingual+typography%29%3A+A+warm+ivory+textured+matte+cotton+paper+background.+Near+the+top+of+the+bottom+half%2C+center+refined+dark+charcoal+bilingual+editorial+typography+with+generous+whitespace%3A%0A1.+Main+modern+Chinese+serif+title%3A+%22%E6%B5%B7%E9%A3%8E%E4%B8%8E%E7%81%AF%E5%A1%94%22%0A2.+Directly+beneath+it+in+small+widely-tracked+uppercase+English+sans-serif%3A+%22COASTLINE+%26+LIGHT%22%0A%0ACentered+below+the+title%2C+paint+a+minimalist+matte+risograph-and-gouache+illustration+that+directly+mirrors+the+exact+silhouette+and+composition+of+the+top+photograph%E2%80%94rendering+the+same+cliff+outline%2C+solitary+coat+figure%2C+distant+lighthouse%2C+and+soft+sweeping+ribbons+of+twilight+mist+in+a+restrained+muted+palette+of+dusty+slate+blue%2C+pale+sage%2C+warm+ochre%2C+and+charcoal+ink.%0A%0ANear+the+bottom+edge%2C+centered+between+two+delicate+thin+horizontal+hairline+rules%2C+render+the+small+crisp+serif+issue+number%3A+%22NO.+04+%E2%80%94+2026%22.%0A%0AKeep+every+Chinese+stroke+and+English+letter+razor-sharp%2C+properly+centered%2C+and+spelled+accurately.+Do+not+add+any+extra+words%2C+watermarks%2C+logos%2C+borders%2C+or+pseudo-text.+Return+one+clean+poster+image.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "isometric-tokyo-weather-card",
+      "category": "infographics",
+      "category_name": {
+        "en": "Infographics & maps",
+        "zh": "信息图与地图"
+      },
+      "title": "Isometric 3D Miniature City Weather Card (Tokyo)",
+      "title_zh": "东京等距 3D 微缩城市天气卡片",
+      "prompt": "Create a vertical 3:4 minimalist 3D isometric city weather card floating cleanly against a soft pale sky-gray studio backdrop. In the lower two-thirds, center a crisp square cutaway diorama block of Tokyo featuring a miniature red-and-white Tokyo Tower, a compact cluster of modern Shibuya buildings, a traditional wooden shrine gate, blooming soft pink cherry blossom trees, tiny street lamps, and a glossy rain-damp street with miniature crosswalk lines. Above the diorama, float one small soft fluffy 3D cloud beside a warm golden miniature sun. Render the miniature world with tactile matte clay and satin plastic textures, soft global illumination, subtle ambient occlusion, and a gentle drop shadow beneath the floating square base.\n\nIn the clean empty upper third of the card, arrange crisp dark slate sans-serif weather typography with generous whitespace. Include exactly these four text elements, spelled accurately:\n1. Top left bold uppercase city name: \"TOKYO\"\n2. Directly below the city name in smaller light uppercase text: \"SAT · APR 12\"\n3. Top right large clean temperature figure: \"18°C\"\n4. Directly below the temperature in smaller medium-weight uppercase text: \"PARTLY CLOUDY\"\n\nKeep the typography flat, sharp, and perfectly aligned. Do not add extra numbers, icons, weather bars, watermarks, or illegible small print. Return one image.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/isometric-tokyo-weather-card.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/isometric-tokyo-weather-card.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/isometric-tokyo-weather-card.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-isometric-tokyo-weather-card&model=nano-banana-3-text&aspectRatio=9%3A16&prompt=Create+a+vertical+3%3A4+minimalist+3D+isometric+city+weather+card+floating+cleanly+against+a+soft+pale+sky-gray+studio+backdrop.+In+the+lower+two-thirds%2C+center+a+crisp+square+cutaway+diorama+block+of+Tokyo+featuring+a+miniature+red-and-white+Tokyo+Tower%2C+a+compact+cluster+of+modern+Shibuya+buildings%2C+a+traditional+wooden+shrine+gate%2C+blooming+soft+pink+cherry+blossom+trees%2C+tiny+street+lamps%2C+and+a+glossy+rain-damp+street+with+miniature+crosswalk+lines.+Above+the+diorama%2C+float+one+small+soft+fluffy+3D+cloud+beside+a+warm+golden+miniature+sun.+Render+the+miniature+world+with+tactile+matte+clay+and+satin+plastic+textures%2C+soft+global+illumination%2C+subtle+ambient+occlusion%2C+and+a+gentle+drop+shadow+beneath+the+floating+square+base.%0A%0AIn+the+clean+empty+upper+third+of+the+card%2C+arrange+crisp+dark+slate+sans-serif+weather+typography+with+generous+whitespace.+Include+exactly+these+four+text+elements%2C+spelled+accurately%3A%0A1.+Top+left+bold+uppercase+city+name%3A+%22TOKYO%22%0A2.+Directly+below+the+city+name+in+smaller+light+uppercase+text%3A+%22SAT+%C2%B7+APR+12%22%0A3.+Top+right+large+clean+temperature+figure%3A+%2218%C2%B0C%22%0A4.+Directly+below+the+temperature+in+smaller+medium-weight+uppercase+text%3A+%22PARTLY+CLOUDY%22%0A%0AKeep+the+typography+flat%2C+sharp%2C+and+perfectly+aligned.+Do+not+add+extra+numbers%2C+icons%2C+weather+bars%2C+watermarks%2C+or+illegible+small+print.+Return+one+image.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "9:16"
+      }
+    },
+    {
+      "id": "moka-pot-exploded-infographic",
+      "category": "infographics",
+      "category_name": {
+        "en": "Infographics & maps",
+        "zh": "信息图与地图"
+      },
+      "title": "Swiss Technical Exploded-View Infographic (Moka Pot Anatomy)",
+      "title_zh": "瑞士风摩卡壶工业爆炸拆解信息图",
+      "prompt": "Create a horizontal 4:3 Swiss modernist technical product infographic showing a vertical exploded-view diagram of a classic octagonal brushed-aluminum Italian stovetop moka pot. Set the diagram against a clean warm off-white matte paper background with subtle technical grid hairlines. Float the five disassembled components along a single perfectly aligned vertical center axis with clear vertical spacing so every part is unmistakable: from top to bottom, the octagonal upper coffee chamber with black handle and knob, the flat circular white silicone gasket ring, the perforated aluminum filter plate, the cone-shaped metal funnel basket filled with fine dark ground coffee, and the octagonal lower water boiler base with a small brass safety valve on its side.\n\nRender the components as crisp, photorealistic industrial studio renderings with soft directional light and subtle contact shading. Place a bold dark charcoal title at the top left: \"MOKA POT ANATOMY\" and a smaller subtitle right beneath it: \"EXPLODED COMPONENT DIAGRAM\". Draw thin crisp horizontal dark-gray leader lines extending to the right from each of the five parts, ending in clean small uppercase sans-serif labels spelled exactly as follows, from top to bottom:\n1. \"UPPER CHAMBER\"\n2. \"SILICONE GASKET\"\n3. \"FILTER PLATE\"\n4. \"FUNNEL BASKET\"\n5. \"BOILER BASE\"\n\nEnsure every leader line points accurately to its matching component and every word is sharp and spelled correctly. Do not add any extra text, numbers, paragraphs, logos, or decorative clutter. Return one image.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/moka-pot-exploded-infographic.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/moka-pot-exploded-infographic.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/moka-pot-exploded-infographic.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-moka-pot-exploded-infographic&model=nano-banana-3-text&aspectRatio=4%3A3&prompt=Create+a+horizontal+4%3A3+Swiss+modernist+technical+product+infographic+showing+a+vertical+exploded-view+diagram+of+a+classic+octagonal+brushed-aluminum+Italian+stovetop+moka+pot.+Set+the+diagram+against+a+clean+warm+off-white+matte+paper+background+with+subtle+technical+grid+hairlines.+Float+the+five+disassembled+components+along+a+single+perfectly+aligned+vertical+center+axis+with+clear+vertical+spacing+so+every+part+is+unmistakable%3A+from+top+to+bottom%2C+the+octagonal+upper+coffee+chamber+with+black+handle+and+knob%2C+the+flat+circular+white+silicone+gasket+ring%2C+the+perforated+aluminum+filter+plate%2C+the+cone-shaped+metal+funnel+basket+filled+with+fine+dark+ground+coffee%2C+and+the+octagonal+lower+water+boiler+base+with+a+small+brass+safety+valve+on+its+side.%0A%0ARender+the+components+as+crisp%2C+photorealistic+industrial+studio+renderings+with+soft+directional+light+and+subtle+contact+shading.+Place+a+bold+dark+charcoal+title+at+the+top+left%3A+%22MOKA+POT+ANATOMY%22+and+a+smaller+subtitle+right+beneath+it%3A+%22EXPLODED+COMPONENT+DIAGRAM%22.+Draw+thin+crisp+horizontal+dark-gray+leader+lines+extending+to+the+right+from+each+of+the+five+parts%2C+ending+in+clean+small+uppercase+sans-serif+labels+spelled+exactly+as+follows%2C+from+top+to+bottom%3A%0A1.+%22UPPER+CHAMBER%22%0A2.+%22SILICONE+GASKET%22%0A3.+%22FILTER+PLATE%22%0A4.+%22FUNNEL+BASKET%22%0A5.+%22BOILER+BASE%22%0A%0AEnsure+every+leader+line+points+accurately+to+its+matching+component+and+every+word+is+sharp+and+spelled+correctly.+Do+not+add+any+extra+text%2C+numbers%2C+paragraphs%2C+logos%2C+or+decorative+clutter.+Return+one+image.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "4:3"
+      }
+    },
+    {
+      "id": "pilot-cat-figurine-zbrush-desk",
+      "category": "games",
+      "category_name": {
+        "en": "Games, characters & illustration",
+        "zh": "游戏素材、角色与插画"
+      },
+      "title": "1/7 Collectible Figurine, ZBrush Monitor & Packaging Box on Desk",
+      "title_zh": "1/7 飞行员橘猫商业手办与 ZBrush 建模桌搭",
+      "prompt": "Create a horizontal 16:9 photorealistic photograph of a 1/7 scale commercial collectible figurine standing on a real designer's wooden computer desk in natural studio-window daylight. The figurine depicts an anthropomorphic orange tabby cat dressed as a vintage aviator, wearing a distressed dark brown leather flight jacket with a cream shearling collar, miniature brass pilot goggles pushed up on its forehead, a cream knit scarf fluttering slightly, and tiny lace-up boots. The figurine stands dynamically on a clean round transparent acrylic display base with zero text on the base, revealing crisp sculpted fur, painted matte leather texture, and subtle PVC collectible sheen.\n\nBehind the figurine on the desk, a wide computer monitor clearly displays a 3D ZBrush clay-sculpting workspace showing the untextured gray 3D mesh model of this exact aviator cat figurine with visible sculpting sidebars and viewports. To the right of the monitor stands a glossy retail collectible packaging box with a clear plastic front window and colorful 2D flat-illustration artwork of the same aviator cat character printed on the box side, featuring bold clean packaging text reading \"AVIATOR TABBY\" at the top of the box. Include subtle desk realism such as a mechanical keyboard corner, a stylus pen, and soft shallow depth of field. Natural candid DSLR photography with realistic shadows and zero artificial glow. Return one image.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/pilot-cat-figurine-zbrush-desk.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/pilot-cat-figurine-zbrush-desk.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/pilot-cat-figurine-zbrush-desk.md",
+      "requires_reference": false,
+      "try_live_url": "https://nanobanana3.pictures/?utm_source=github&utm_medium=referral&utm_campaign=awesome-nano-banana-3-prompts&utm_content=json-en-pilot-cat-figurine-zbrush-desk&model=nano-banana-3-text&aspectRatio=16%3A9&prompt=Create+a+horizontal+16%3A9+photorealistic+photograph+of+a+1%2F7+scale+commercial+collectible+figurine+standing+on+a+real+designer%27s+wooden+computer+desk+in+natural+studio-window+daylight.+The+figurine+depicts+an+anthropomorphic+orange+tabby+cat+dressed+as+a+vintage+aviator%2C+wearing+a+distressed+dark+brown+leather+flight+jacket+with+a+cream+shearling+collar%2C+miniature+brass+pilot+goggles+pushed+up+on+its+forehead%2C+a+cream+knit+scarf+fluttering+slightly%2C+and+tiny+lace-up+boots.+The+figurine+stands+dynamically+on+a+clean+round+transparent+acrylic+display+base+with+zero+text+on+the+base%2C+revealing+crisp+sculpted+fur%2C+painted+matte+leather+texture%2C+and+subtle+PVC+collectible+sheen.%0A%0ABehind+the+figurine+on+the+desk%2C+a+wide+computer+monitor+clearly+displays+a+3D+ZBrush+clay-sculpting+workspace+showing+the+untextured+gray+3D+mesh+model+of+this+exact+aviator+cat+figurine+with+visible+sculpting+sidebars+and+viewports.+To+the+right+of+the+monitor+stands+a+glossy+retail+collectible+packaging+box+with+a+clear+plastic+front+window+and+colorful+2D+flat-illustration+artwork+of+the+same+aviator+cat+character+printed+on+the+box+side%2C+featuring+bold+clean+packaging+text+reading+%22AVIATOR+TABBY%22+at+the+top+of+the+box.+Include+subtle+desk+realism+such+as+a+mechanical+keyboard+corner%2C+a+stylus+pen%2C+and+soft+shallow+depth+of+field.+Natural+candid+DSLR+photography+with+realistic+shadows+and+zero+artificial+glow.+Return+one+image.#studio",
+      "studio": {
+        "model": "nano-banana-3-text",
+        "aspectRatio": "16:9"
+      }
+    },
+    {
+      "id": "transparent-ceramic-matcha-whisk-product",
+      "category": "transparent",
+      "category_name": {
+        "en": "Transparent assets",
+        "zh": "透明素材"
+      },
+      "title": "Native Transparent RGBA Product Cutout (Matcha Bowl & Bamboo Whisk)",
+      "title_zh": "青釉抹茶碗与极细竹茶筅原生透明底产品图",
+      "prompt": "Create an isolated commercial ecommerce product photograph of a handcrafted Japanese ceramic matcha bowl (chawan) with matte celadon-green glaze beside a fine natural bamboo matcha whisk (chasen) resting upright at a slight angle. Show both objects completely centered with comfortable empty margin on all four sides, sharp clean outer silhouettes, and crisp separation between every delicate bamboo tine and empty space. Illuminate with soft even studio diffused light and subtle rim highlights to define the stoneware texture and fine bamboo strands cleanly. Do not include any table surface, backdrop, props, cast floor shadow, text, or watermark. Return one clean isolated asset ready for compositing on any background.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/transparent-ceramic-matcha-whisk-product.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/transparent-ceramic-matcha-whisk-product.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/transparent-ceramic-matcha-whisk-product.md",
+      "requires_reference": false
+    },
+    {
+      "id": "transparent-frosted-glass-shield-icon",
+      "category": "transparent",
+      "category_name": {
+        "en": "Transparent assets",
+        "zh": "透明素材"
+      },
+      "title": "3D Frosted-Glass SaaS Shield Icon with Native RGBA Transparency",
+      "title_zh": "3D 磨砂玻璃闪电盾牌 SaaS 透明底图标",
+      "prompt": "Create a standalone 3D frosted-glass UI feature icon for a modern SaaS security product: a sculptural beveled shield crafted from translucent pale ice-blue frosted glass housing a glowing warm amber-gold lightning bolt suspended inside its center. Center the single complete icon straight-on in a clean 1:1 composition with generous empty space around all edges. Render crisp polished glass chamfers, subtle internal refraction, soft studio specular highlights, and razor-sharp outer contour edges with zero background elements, zero floor surface, zero pedestal, zero drop shadow outside the silhouette, and zero text. Return one clean isolated icon asset.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/transparent-frosted-glass-shield-icon.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/transparent-frosted-glass-shield-icon.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/transparent-frosted-glass-shield-icon.md",
+      "requires_reference": false
+    },
+    {
+      "id": "svg-minimal-coffee-roastery-badge",
+      "category": "svg",
+      "category_name": {
+        "en": "Editable SVG",
+        "zh": "可编辑 SVG"
+      },
+      "title": "Editable Layered SVG Coffee Roastery Badge Logo (SOLAR ROASTERS)",
+      "title_zh": "可编辑分层矢量咖啡烘焙徽章 Logo（SOLAR ROASTERS）",
+      "prompt": "Design a clean minimalist mid-century modern circular vector badge logo for a specialty coffee roastery on a solid warm cream canvas. Use strictly flat solid vector color fills, crisp geometric shapes, clean stroke weights, and zero photographic textures, zero gradients, and zero drop shadows. Restrict the entire design to exactly three named flat brand colors: deep espresso brown (#2B1E1A), warm cream (#F6EFE6), and roasted terracotta orange (#C86432).\n\nCenter a bold geometric emblem of a stylized minimalist coffee cup and rising geometric steam arcs framed inside a clean circular ring. Place exactly two crisp sans-serif uppercase text lines in deep espresso brown with clean letter spacing and clear separation from the icon:\n1. Top header above the emblem: \"SOLAR ROASTERS\"\n2. Bottom footer below the emblem: \"EST. 2026 · TOKYO\"\n\nKeep all shapes cleanly grouped with flat fills and all letters sharp, legible, and accurately spelled. Do not add extra words, slogans, micro-text, or decorative clutter.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/svg-minimal-coffee-roastery-badge.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/svg-minimal-coffee-roastery-badge.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/svg-minimal-coffee-roastery-badge.md",
+      "requires_reference": false
+    },
+    {
+      "id": "svg-bauhaus-botanical-exhibition-poster",
+      "category": "svg",
+      "category_name": {
+        "en": "Editable SVG",
+        "zh": "可编辑 SVG"
+      },
+      "title": "Editable Layered SVG Swiss Bauhaus Botanical Exhibition Poster",
+      "title_zh": "瑞士包豪斯风可编辑分层 SVG 植物艺术展览海报",
+      "prompt": "Design a vertical 3:4 Swiss modernist Bauhaus-inspired botanical art exhibition poster constructed entirely from crisp flat vector geometry and clean sans-serif typography. Use strictly solid flat color fills with zero gradients, zero raster textures, and zero shadows. Restrict the entire poster to exactly four flat colors: warm off-white (#F4EFE6) for the background, deep forest green (#16382C), terracotta red (#D45B3E), and muted mustard yellow (#E2B13C).\n\nIn the middle half of the poster, compose a bold abstract geometric botanical centerpiece made of overlapping clean circular arcs, split semicircle leaves, and crisp rectangular stems. Organize the typography cleanly in two well-spaced zones with generous margins:\n1. Top left large bold uppercase geometric sans-serif title in deep forest green: \"BOTANICA\"\n2. Directly below the title in smaller tracked uppercase sans-serif: \"MODERN FLORA EXHIBITION\"\n3. Bottom left crisp small uppercase sans-serif line: \"OCT 12 — NOV 30, 2026\"\n4. Directly beneath it on a second clean line: \"DESIGN MUSEUM · HALL B\"\n\nKeep every shape simple and cleanly layered, and keep every letter sharp and accurately spelled. Do not add extra text, logos, barcodes, or decorative noise.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/svg-bauhaus-botanical-exhibition-poster.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/svg-bauhaus-botanical-exhibition-poster.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/svg-bauhaus-botanical-exhibition-poster.md",
+      "requires_reference": false
+    },
+    {
+      "id": "layers-cyber-tokyo-ramen-parallax",
+      "category": "layers",
+      "category_name": {
+        "en": "Layers & local editing",
+        "zh": "图层拆分与局部编辑"
+      },
+      "title": "4-Layer 2.5D Parallax Decomposition: Rainy Cyber Tokyo Ramen Alley",
+      "title_zh": "雨夜赛博东京拉面街 4 层 2.5D 视差拆解",
+      "prompt": "Decompose this image into 4 separate full-canvas registered PNG layers in back-to-front order. Layer 0 is the fully inpainted background with foreground elements removed. Isolate the remaining foreground groups on transparent backgrounds. Preserve every element's original pixel position and scale; do not re-center, enlarge or crop.\n\nAssign the 4 layers as follows:\n- Layer 0 (opaque background): The rainy night Tokyo backstreet, wet asphalt reflections, left alleyway wall, distant pedestrians, and tall misty blue high-rise buildings, with the ramen stall, umbrella figure, and glowing top-left sign completely removed and naturally inpainted.\n- Layer 1 (transparent RGBA): The warm-lit right-side wooden ramen stall, red paper lanterns, seated customers, chef, stools, and rising steam.\n- Layer 2 (transparent RGBA): The young traveler in a dark charcoal coat carrying a camera and holding the clear vinyl umbrella in the left-center foreground.\n- Layer 3 (transparent RGBA): The glowing orange-red \"MIDNIGHT RAMEN\" hanging neon sign mounted at the upper left along with the subtle closest raindrops.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/layers-cyber-tokyo-ramen-parallax.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/layers-cyber-tokyo-ramen-parallax.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/layers-cyber-tokyo-ramen-parallax.md",
+      "requires_reference": true
+    },
+    {
+      "id": "layers-ghibli-cliff-train-parallax",
+      "category": "layers",
+      "category_name": {
+        "en": "Layers & local editing",
+        "zh": "图层拆分与局部编辑"
+      },
+      "title": "4-Layer Anime Landscape Decomposition: Coastal Viaduct Steam Train",
+      "title_zh": "海崖石拱桥蒸汽列车动画风景 4 层视差拆解",
+      "prompt": "Decompose this image into 4 separate full-canvas registered PNG layers in back-to-front order. Layer 0 is the fully inpainted background with foreground elements removed. Isolate the remaining foreground groups on transparent backgrounds. Preserve every element's original pixel position and scale; do not re-center, enlarge or crop.\n\nAssign the 4 layers as follows:\n- Layer 0 (opaque background): The radiant blue summer sky, towering white cumulus clouds, sunlit turquoise sea, and distant coastal headlands and mountains, with the stone viaduct, train, foreground meadow, cyclist, and overhanging branch completely removed and seamlessly inpainted.\n- Layer 1 (transparent RGBA): The curved stone viaduct bridge spanning the bay together with the crimson-red vintage steam train and its trailing ribbon of white steam.\n- Layer 2 (transparent RGBA): The windswept lower foreground wildflower meadow hillside and the straw-hat cyclist standing with the mint-green vintage bicycle.\n- Layer 3 (transparent RGBA): The overhanging sunlit green tree branch in the upper-right corner and the drifting pale pink blossom petals in the sky.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/layers-ghibli-cliff-train-parallax.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/layers-ghibli-cliff-train-parallax.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/layers-ghibli-cliff-train-parallax.md",
+      "requires_reference": true
+    },
+    {
+      "id": "layers-sneaker-poster-psd-split",
+      "category": "layers",
+      "category_name": {
+        "en": "Layers & local editing",
+        "zh": "图层拆分与局部编辑"
+      },
+      "title": "4-Layer Commercial Poster Decomposition (Background, Headline, Product, Ribbons)",
+      "title_zh": "潮牌球鞋商业海报伪 PSD 4 层拆解（底板/文字/鞋体/丝带）",
+      "prompt": "Decompose this image into 4 separate full-canvas registered PNG layers in back-to-front order. Layer 0 is the fully inpainted background with foreground elements removed. Isolate the remaining foreground groups on transparent backgrounds. Preserve every element's original pixel position and scale; do not re-center, enlarge or crop.\n\nAssign the 4 layers as follows:\n- Layer 0 (opaque background): The clean cobalt-blue, deep navy, and diagonal electric-lime geometric poster backdrop with its white outer frame and subtle Swiss grid lines, with all typography, the sneaker, and the chrome ribbons completely removed and cleanly inpainted.\n- Layer 1 (transparent RGBA): Only the crisp white uppercase typography \"AIR PULSE 26\" and \"LIMITED CARBON EDITION\" in their exact original position and scale.\n- Layer 2 (transparent RGBA): Only the floating white-knit, forged-carbon, neon-lime-sole running sneaker with its orange heel tab, isolated cleanly with zero ribbons or background behind it.\n- Layer 3 (transparent RGBA): Only the sweeping translucent liquid-chrome metallic ribbons across the lower half of the poster.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/layers-sneaker-poster-psd-split.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/layers-sneaker-poster-psd-split.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/layers-sneaker-poster-psd-split.md",
+      "requires_reference": true
+    },
+    {
+      "id": "mask-french-window-winter-alps",
+      "category": "layers",
+      "category_name": {
+        "en": "Layers & local editing",
+        "zh": "图层拆分与局部编辑"
+      },
+      "title": "Binary Mask Interior Window Swap: Summer Paris to Winter Alps",
+      "title_zh": "法式拱形落地窗二值蒙版精修：夏日巴黎秒切阿尔卑斯冬夜",
+      "prompt": "Inside the white masked arched window region only, replace the bright summer Paris buildings and green trees outside the glass with a dramatic blue-hour alpine winter twilight view: snow-dusted jagged mountain peaks rising under a deep indigo twilight sky, soft falling snowflakes catching pale moonlight, and distant warm amber village lights far below in the snowy valley. Keep the existing black steel French window mullions, arched outer frame, and wrought-iron balcony railing intact in their exact positions over the new snowy mountain view. Do not alter any interior plaster walls, moldings, ceiling, sculptures, sofa, coffee table, rug, or wooden floor outside the mask.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/mask-french-window-winter-alps.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/mask-french-window-winter-alps.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/mask-french-window-winter-alps.md",
+      "requires_reference": true
+    },
+    {
+      "id": "mask-supercar-door-forged-carbon",
+      "category": "layers",
+      "category_name": {
+        "en": "Layers & local editing",
+        "zh": "图层拆分与局部编辑"
+      },
+      "title": "Binary Mask Automotive Material Swap: Forged Carbon & Gold Livery Door",
+      "title_zh": "暗调车库超跑车门二值蒙版精修：锻造碳纤维与香槟金拉花",
+      "prompt": "Inside the white masked side-door panel region only, transform the matte black door paint into a bespoke glossy dark forged carbon fiber weave panel featuring one crisp horizontal brushed champagne-gold racing stripe running along the lower body line and a clean minimalist white racing number \"09\" centered on the upper door surface. Keep the sculpted door crease, flush door handle, and realistic reflections of the overhead linear concrete garage lights matching the surrounding car lighting. Keep the matte black fenders, roofline, glass windows, wheels, red brake calipers, wet concrete floor reflections, and garage background outside the mask 100% unchanged.",
+      "prompt_language": "en",
+      "origin": "local",
+      "adapted": false,
+      "author": "Infera Lab",
+      "curator": "Infera Lab",
+      "source_creator": "@Scofieldfree",
+      "source_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/mask-supercar-door-forged-carbon.md",
+      "source_profile_url": "https://github.com/Scofieldfree",
+      "preview_url": "https://raw.githubusercontent.com/Scofieldfree/awesome-nano-banana-3-prompts/main/assets/originals/mask-supercar-door-forged-carbon.webp",
+      "doc_url": "https://github.com/Scofieldfree/awesome-nano-banana-3-prompts/blob/main/prompts/mask-supercar-door-forged-carbon.md",
+      "requires_reference": true
+    }
+  ]
+}

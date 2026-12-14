@@ -202,4 +202,8 @@ Click an image for the full prompt and a case title for the original post. Selec
 
 ## Maintenance
 
-Edit [data/cases.json](data/cases.json), then run <code>python3 scripts/build.py</code>. Use <code>python3 scripts/build.py --check</code> to validate data, local links and generated output. No dependencies are needed. The local research directory <code>docs/</code> is ignored by Git.
+Edit [data/cases.json](data/cases.json), then run <code>python3 scripts/build.py</code>. Use <code>python3 scripts/build.py --check</code> to validate data, local links and generated output. No dependencies are needed. A machine-readable export is generated at [prompts.json](prompts.json). The local research directory <code>docs/</code> is ignored by Git.
+
+## License
+
+Original repository tooling and editorial contributions are released under the [MIT License](LICENSE). Third-party prompts and media retain their original authors' rights; see [NOTICE](NOTICE).
