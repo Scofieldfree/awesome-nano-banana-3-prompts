@@ -6,7 +6,7 @@
 
 收录可复制提示词、效果预览、作者来源、参考图要求和实际使用局限。
 
-**40 个案例 · 8 类任务 · 更新于 2026-12-14**
+**44 个案例 · 8 类任务 · 更新于 2026-12-14**
 
 使用说明提供中英双语；适配版提示词与来源作品预览会明确标注。
 
@@ -34,9 +34,9 @@
 | [电商产品图](#category-products) | 11 |
 | [海报排版](#category-posters) | 4 |
 | [人物摄影](#category-portraits) | 5 |
-| [透明素材](#category-transparent) | 2 |
+| [透明素材](#category-transparent) | 4 |
 | [图层拆分与局部编辑](#category-layers) | 2 |
-| [可编辑 SVG](#category-svg) | 3 |
+| [可编辑 SVG](#category-svg) | 5 |
 | [信息图与地图](#category-infographics) | 5 |
 | [游戏素材、角色与插画](#category-games) | 8 |
 
@@ -113,6 +113,11 @@
 <tr>
 <td width="33%" valign="top"><a href="prompts/banana-mascot-stickers.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/banana-mascot-stickers-preview-7d861e970379.png" alt="透明香蕉吉祥物贴纸" width="260" /></a><br /><a href="https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"><strong>透明香蕉吉祥物贴纸</strong></a><br /><sub><a href="https://github.com/hx23840">@hx23840</a> · <a href="prompts/banana-mascot-stickers.zh-CN.md">完整提示词</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/brass-steampunk-compass-native-rgba-icon.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brass-steampunk-compass-native-rgba-icon-preview-968b46481fed.webp" alt="蒸汽朋克黄铜指南针原生 RGBA 透明底游戏图标" width="260" /></a><br /><a href="https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l#11-the-1-most-requested-feature-native-transparency-rgba-png"><strong>蒸汽朋克黄铜指南针原生 RGBA 透明底游戏图标</strong></a><br /><sub><a href="https://dev.to/googleai">Google AI (Guillaume Vernade)</a> · <a href="prompts/brass-steampunk-compass-native-rgba-icon.zh-CN.md">完整提示词</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/transparent-ceramic-matcha-whisk-product.zh-CN.md"><img src="assets/originals/transparent-ceramic-matcha-whisk-product.webp" alt="青釉抹茶碗与极细竹茶筅原生透明底产品图" width="260" /></a><br /><a href="prompts/transparent-ceramic-matcha-whisk-product.zh-CN.md"><strong>青釉抹茶碗与极细竹茶筅原生透明底产品图</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/transparent-ceramic-matcha-whisk-product.zh-CN.md">完整提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/transparent-frosted-glass-shield-icon.zh-CN.md"><img src="assets/originals/transparent-frosted-glass-shield-icon.webp" alt="3D 磨砂玻璃闪电盾牌 SaaS 透明底图标" width="260" /></a><br /><a href="prompts/transparent-frosted-glass-shield-icon.zh-CN.md"><strong>3D 磨砂玻璃闪电盾牌 SaaS 透明底图标</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/transparent-frosted-glass-shield-icon.zh-CN.md">完整提示词</a></sub></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -138,6 +143,11 @@
 <td width="33%" valign="top"><a href="prompts/frequency-festival-svg.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/frequency-festival-svg-preview-2ea9afc77e0f.webp" alt="Frequency 2026 分层音乐节海报" width="260" /></a><br /><a href="https://fal.ai/models/google/nano-banana-3/svg-layering"><strong>Frequency 2026 分层音乐节海报</strong></a><br /><sub><a href="https://fal.ai">fal</a> · <a href="prompts/frequency-festival-svg.zh-CN.md">适配版提示词</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/paris-jazz-2026-editable-layered-svg-poster.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/paris-jazz-2026-editable-layered-svg-poster-preview-89289c667438.webp" alt="PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报" width="260" /></a><br /><a href="https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l"><strong>PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报</strong></a><br /><sub><a href="https://dev.to/googleai">Google AI (Guillaume Vernade)</a> · <a href="prompts/paris-jazz-2026-editable-layered-svg-poster.zh-CN.md">适配版提示词</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/devs-guide-vibe-layered-svg.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-vibe-layered-svg-preview-7b54647dbbe4.webp" alt="VIBE 杂志冬季封面分层可编辑活文字 SVG" width="260" /></a><br /><a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-layered-svg"><strong>VIBE 杂志冬季封面分层可编辑活文字 SVG</strong></a><br /><sub><a href="https://cloud.google.com">Google Cloud</a> · <a href="prompts/devs-guide-vibe-layered-svg.zh-CN.md">完整提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/svg-minimal-coffee-roastery-badge.zh-CN.md"><img src="assets/originals/svg-minimal-coffee-roastery-badge.webp" alt="可编辑分层矢量咖啡烘焙徽章 Logo（SOLAR ROASTERS）" width="260" /></a><br /><a href="prompts/svg-minimal-coffee-roastery-badge.zh-CN.md"><strong>可编辑分层矢量咖啡烘焙徽章 Logo（SOLAR ROASTERS）</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/svg-minimal-coffee-roastery-badge.zh-CN.md">完整提示词</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/svg-bauhaus-botanical-exhibition-poster.zh-CN.md"><img src="assets/originals/svg-bauhaus-botanical-exhibition-poster.webp" alt="瑞士包豪斯风可编辑分层 SVG 植物艺术展览海报" width="260" /></a><br /><a href="prompts/svg-bauhaus-botanical-exhibition-poster.zh-CN.md"><strong>瑞士包豪斯风可编辑分层 SVG 植物艺术展览海报</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/svg-bauhaus-botanical-exhibition-poster.zh-CN.md">完整提示词</a></sub></td>
+<td width="33%"></td>
 </tr>
 </table>
 

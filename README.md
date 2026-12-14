@@ -6,7 +6,7 @@
 
 Copy-ready prompts with output previews, source attribution, reference-image requirements and practical limitations.
 
-**40 cases · 8 task categories · Updated 2026-12-14**
+**44 cases · 8 task categories · Updated 2026-12-14**
 
 Prompts include English and Chinese usage notes. Adapted prompts and source previews are explicitly labeled.
 
@@ -34,9 +34,9 @@ Maintained by **[Infera Lab](https://nanobanana3.pictures/?utm_source=github&utm
 | [E-commerce & products](#category-products) | 11 |
 | [Posters & typography](#category-posters) | 4 |
 | [People & photography](#category-portraits) | 5 |
-| [Transparent assets](#category-transparent) | 2 |
+| [Transparent assets](#category-transparent) | 4 |
 | [Layers & local editing](#category-layers) | 2 |
-| [Editable SVG](#category-svg) | 3 |
+| [Editable SVG](#category-svg) | 5 |
 | [Infographics & maps](#category-infographics) | 5 |
 | [Games, characters & illustration](#category-games) | 8 |
 
@@ -113,6 +113,11 @@ Click an image for the full prompt and a case title for the original post. Selec
 <tr>
 <td width="33%" valign="top"><a href="prompts/banana-mascot-stickers.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/banana-mascot-stickers-preview-7d861e970379.png" alt="Native Transparent PNG Die-Cut Stickers &amp; Fine Hair Edge" width="260" /></a><br /><a href="https://github.com/hx23840/Awesome-Nano-Banana-3/blob/b9433fab682597a75430b4b9d3f32aaab12e656a/benchmarks/benchmark_prompts.json"><strong>Native Transparent PNG Die-Cut Stickers &amp; Fine Hair Edge</strong></a><br /><sub><a href="https://github.com/hx23840">@hx23840</a> · <a href="prompts/banana-mascot-stickers.md">Full prompt</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/brass-steampunk-compass-native-rgba-icon.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/brass-steampunk-compass-native-rgba-icon-preview-968b46481fed.webp" alt="Brass steampunk compass native RGBA transparent icon" width="260" /></a><br /><a href="https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l#11-the-1-most-requested-feature-native-transparency-rgba-png"><strong>Brass steampunk compass native RGBA transparent icon</strong></a><br /><sub><a href="https://dev.to/googleai">Google AI (Guillaume Vernade)</a> · <a href="prompts/brass-steampunk-compass-native-rgba-icon.md">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/transparent-ceramic-matcha-whisk-product.md"><img src="assets/originals/transparent-ceramic-matcha-whisk-product.webp" alt="Native Transparent RGBA Product Cutout (Matcha Bowl &amp; Bamboo Whisk)" width="260" /></a><br /><a href="prompts/transparent-ceramic-matcha-whisk-product.md"><strong>Native Transparent RGBA Product Cutout (Matcha Bowl &amp; Bamboo Whisk)</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/transparent-ceramic-matcha-whisk-product.md">Full prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/transparent-frosted-glass-shield-icon.md"><img src="assets/originals/transparent-frosted-glass-shield-icon.webp" alt="3D Frosted-Glass SaaS Shield Icon with Native RGBA Transparency" width="260" /></a><br /><a href="prompts/transparent-frosted-glass-shield-icon.md"><strong>3D Frosted-Glass SaaS Shield Icon with Native RGBA Transparency</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/transparent-frosted-glass-shield-icon.md">Full prompt</a></sub></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -138,6 +143,11 @@ Click an image for the full prompt and a case title for the original post. Selec
 <td width="33%" valign="top"><a href="prompts/frequency-festival-svg.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/frequency-festival-svg-preview-2ea9afc77e0f.webp" alt="Frequency 2026 layered festival poster" width="260" /></a><br /><a href="https://fal.ai/models/google/nano-banana-3/svg-layering"><strong>Frequency 2026 layered festival poster</strong></a><br /><sub><a href="https://fal.ai">fal</a> · <a href="prompts/frequency-festival-svg.md">Adapted prompt</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/paris-jazz-2026-editable-layered-svg-poster.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/paris-jazz-2026-editable-layered-svg-poster-preview-89289c667438.webp" alt="PARIS JAZZ 2026 editable layered SVG poster" width="260" /></a><br /><a href="https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l"><strong>PARIS JAZZ 2026 editable layered SVG poster</strong></a><br /><sub><a href="https://dev.to/googleai">Google AI (Guillaume Vernade)</a> · <a href="prompts/paris-jazz-2026-editable-layered-svg-poster.md">Adapted prompt</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/devs-guide-vibe-layered-svg.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-vibe-layered-svg-preview-7b54647dbbe4.webp" alt="Editable layered SVG winter cover for VIBE magazine" width="260" /></a><br /><a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-layered-svg"><strong>Editable layered SVG winter cover for VIBE magazine</strong></a><br /><sub><a href="https://cloud.google.com">Google Cloud</a> · <a href="prompts/devs-guide-vibe-layered-svg.md">Full prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/svg-minimal-coffee-roastery-badge.md"><img src="assets/originals/svg-minimal-coffee-roastery-badge.webp" alt="Editable Layered SVG Coffee Roastery Badge Logo (SOLAR ROASTERS)" width="260" /></a><br /><a href="prompts/svg-minimal-coffee-roastery-badge.md"><strong>Editable Layered SVG Coffee Roastery Badge Logo (SOLAR ROASTERS)</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/svg-minimal-coffee-roastery-badge.md">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/svg-bauhaus-botanical-exhibition-poster.md"><img src="assets/originals/svg-bauhaus-botanical-exhibition-poster.webp" alt="Editable Layered SVG Swiss Bauhaus Botanical Exhibition Poster" width="260" /></a><br /><a href="prompts/svg-bauhaus-botanical-exhibition-poster.md"><strong>Editable Layered SVG Swiss Bauhaus Botanical Exhibition Poster</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/svg-bauhaus-botanical-exhibition-poster.md">Full prompt</a></sub></td>
+<td width="33%"></td>
 </tr>
 </table>
 

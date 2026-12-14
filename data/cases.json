@@ -2141,6 +2141,262 @@
         "model": "nano-banana-3-text",
         "aspectRatio": "16:9"
       }
+    },
+    {
+      "id": "transparent-ceramic-matcha-whisk-product",
+      "category": "transparent",
+      "title": {
+        "en": "Native Transparent RGBA Product Cutout (Matcha Bowl & Bamboo Whisk)",
+        "zh": "青釉抹茶碗与极细竹茶筅原生透明底产品图"
+      },
+      "origin": "local",
+      "prompt": "Create an isolated commercial ecommerce product photograph of a handcrafted Japanese ceramic matcha bowl (chawan) with matte celadon-green glaze beside a fine natural bamboo matcha whisk (chasen) resting upright at a slight angle. Show both objects completely centered with comfortable empty margin on all four sides, sharp clean outer silhouettes, and crisp separation between every delicate bamboo tine and empty space. Illuminate with soft even studio diffused light and subtle rim highlights to define the stoneware texture and fine bamboo strands cleanly. Do not include any table surface, backdrop, props, cast floor shadow, text, or watermark. Return one clean isolated asset ready for compositing on any background.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/originals/transparent-ceramic-matcha-whisk-product.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image used.",
+          "zh": "文生图；未使用参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20)",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "background",
+          "value": "transparent",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "1:1 / 1K",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "thinking_level",
+          "value": "minimal",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "measured output",
+          "value": "1024 × 1024, PNG (preview saved as WEBP)",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        }
+      ],
+      "usage": {
+        "en": "Run with API background='transparent' (PNG, 1K–4K). Composite directly over dark or colored ecommerce banners and inspect the delicate gaps between the curved bamboo whisk tines for clean alpha separation without white halos.",
+        "zh": "需在 API 中设置 background='transparent'（PNG，1K–4K）。可直接叠放在深色或彩色电商海报上，重点检查细密竹茶筅丝缝隙间是否干净透明、无白边残留。"
+      },
+      "limitations": {
+        "en": "The prompt alone does not enable RGBA transparency; the endpoint must explicitly request a transparent background. Measured raw output is 1024 × 1024 RGBA PNG with 73.9% fully transparent pixels (alpha=0 at all four corners); gallery preview is compressed to lossless-alpha WebP.",
+        "zh": "仅靠提示词无法开启透明通道，必须在 API 层显式设置 transparent 背景。实测原图为 1024 × 1024 RGBA PNG（纯透明像素占 73.9%，四角 alpha 均为 0）；画廊预览已转为保留透明通道的高质量 WebP。"
+      }
+    },
+    {
+      "id": "transparent-frosted-glass-shield-icon",
+      "category": "transparent",
+      "title": {
+        "en": "3D Frosted-Glass SaaS Shield Icon with Native RGBA Transparency",
+        "zh": "3D 磨砂玻璃闪电盾牌 SaaS 透明底图标"
+      },
+      "origin": "local",
+      "prompt": "Create a standalone 3D frosted-glass UI feature icon for a modern SaaS security product: a sculptural beveled shield crafted from translucent pale ice-blue frosted glass housing a glowing warm amber-gold lightning bolt suspended inside its center. Center the single complete icon straight-on in a clean 1:1 composition with generous empty space around all edges. Render crisp polished glass chamfers, subtle internal refraction, soft studio specular highlights, and razor-sharp outer contour edges with zero background elements, zero floor surface, zero pedestal, zero drop shadow outside the silhouette, and zero text. Return one clean isolated icon asset.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/originals/transparent-frosted-glass-shield-icon.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image used.",
+          "zh": "文生图；未使用参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20)",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "background",
+          "value": "transparent",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "1:1 / 1K",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "thinking_level",
+          "value": "minimal",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "measured output",
+          "value": "1024 × 1024, PNG (preview saved as WEBP)",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        }
+      ],
+      "usage": {
+        "en": "Run with API background='transparent' to produce standalone UI/SaaS feature icons ready for dark-mode and light-mode landing pages. Replace the lightning bolt or glass tint to generate a matching multi-icon set.",
+        "zh": "配合 API 的 background='transparent' 生成可直接用于深色/浅色落地页的 3D 功能图标；替换内部符号或玻璃色相即可批量制作统一风格图标集。"
+      },
+      "limitations": {
+        "en": "Requires explicit transparent background API configuration (not supported at 8K JPEG). Measured raw output is 1024 × 1024 RGBA PNG with 60.7% transparent pixels; faint residual alpha (2–3/255, ~1% opacity) was observed at the bottom two corners—trim or threshold alpha <= 3 if strict zero-alpha borders are required.",
+        "zh": "需要显式配置透明背景 API 参数（不支持 8K JPEG）。实测原图为 1024 × 1024 RGBA PNG（纯透明占 60.7%）；底部两角存在极微弱残留 alpha（2–3/255，约 1% 不透明度，肉眼不可见），对像素级零背景有严格要求时可做轻量阈值清理。"
+      }
+    },
+    {
+      "id": "svg-minimal-coffee-roastery-badge",
+      "category": "svg",
+      "title": {
+        "en": "Editable Layered SVG Coffee Roastery Badge Logo (SOLAR ROASTERS)",
+        "zh": "可编辑分层矢量咖啡烘焙徽章 Logo（SOLAR ROASTERS）"
+      },
+      "origin": "local",
+      "prompt": "Design a clean minimalist mid-century modern circular vector badge logo for a specialty coffee roastery on a solid warm cream canvas. Use strictly flat solid vector color fills, crisp geometric shapes, clean stroke weights, and zero photographic textures, zero gradients, and zero drop shadows. Restrict the entire design to exactly three named flat brand colors: deep espresso brown (#2B1E1A), warm cream (#F6EFE6), and roasted terracotta orange (#C86432).\n\nCenter a bold geometric emblem of a stylized minimalist coffee cup and rising geometric steam arcs framed inside a clean circular ring. Place exactly two crisp sans-serif uppercase text lines in deep espresso brown with clean letter spacing and clear separation from the icon:\n1. Top header above the emblem: \"SOLAR ROASTERS\"\n2. Bottom footer below the emblem: \"EST. 2026 · TOKYO\"\n\nKeep all shapes cleanly grouped with flat fills and all letters sharp, legible, and accurately spelled. Do not add extra words, slogans, micro-text, or decorative clutter.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/originals/svg-minimal-coffee-roastery-badge.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image used.",
+          "zh": "文生图；未使用参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20)",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "task",
+          "value": "svg_layering",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "1:1 / 1K",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "thinking_level",
+          "value": "medium",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "measured output",
+          "value": "1024 × 1024, PNG + SVG (preview saved as WEBP)",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        }
+      ],
+      "usage": {
+        "en": "Run with API task='svg_layering' and response_modalities=['text','image']. Open the returned SVG in Figma, Illustrator, or a code editor to edit the two live curved <textPath> labels ('SOLAR ROASTERS', 'EST. 2026 · TOKYO') and recolor the 6 named <g> vector layers.",
+        "zh": "需在 API 中设置 task='svg_layering' 与 response_modalities=['text','image']。可在 Figma、Illustrator 或代码编辑器中直接修改 2 处沿弧排版的实时 <textPath> 文字（'SOLAR ROASTERS'、'EST. 2026 · TOKYO'）及 6 个语义命名 <g> 矢量图层。"
+      },
+      "limitations": {
+        "en": "Words like 'vector' in the prompt do not trigger SVG output without task='svg_layering'. The verified raw SVG is 1.9 KB with zero embedded raster <image> elements and 6 semantic <g> groups; curved <textPath> rendering can vary slightly across font environments when the specified sans-serif font is unavailable locally.",
+        "zh": "仅在提示词中写 vector 不会输出 SVG，必须配置 task='svg_layering'。实测原始 SVG 仅 1.9 KB、0 个位图嵌入并含 6 个语义 <g> 分组；若本机缺少对应无衬线字体，圆弧 <textPath> 的字距在不同编辑器中可能略有差异。"
+      }
+    },
+    {
+      "id": "svg-bauhaus-botanical-exhibition-poster",
+      "category": "svg",
+      "title": {
+        "en": "Editable Layered SVG Swiss Bauhaus Botanical Exhibition Poster",
+        "zh": "瑞士包豪斯风可编辑分层 SVG 植物艺术展览海报"
+      },
+      "origin": "local",
+      "prompt": "Design a vertical 3:4 Swiss modernist Bauhaus-inspired botanical art exhibition poster constructed entirely from crisp flat vector geometry and clean sans-serif typography. Use strictly solid flat color fills with zero gradients, zero raster textures, and zero shadows. Restrict the entire poster to exactly four flat colors: warm off-white (#F4EFE6) for the background, deep forest green (#16382C), terracotta red (#D45B3E), and muted mustard yellow (#E2B13C).\n\nIn the middle half of the poster, compose a bold abstract geometric botanical centerpiece made of overlapping clean circular arcs, split semicircle leaves, and crisp rectangular stems. Organize the typography cleanly in two well-spaced zones with generous margins:\n1. Top left large bold uppercase geometric sans-serif title in deep forest green: \"BOTANICA\"\n2. Directly below the title in smaller tracked uppercase sans-serif: \"MODERN FLORA EXHIBITION\"\n3. Bottom left crisp small uppercase sans-serif line: \"OCT 12 — NOV 30, 2026\"\n4. Directly beneath it on a second clean line: \"DESIGN MUSEUM · HALL B\"\n\nKeep every shape simple and cleanly layered, and keep every letter sharp and accurately spelled. Do not add extra text, logos, barcodes, or decorative noise.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/originals/svg-bauhaus-botanical-exhibition-poster.webp",
+        "kind": "output"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": false,
+        "availability": "not-required",
+        "assets": [],
+        "description": {
+          "en": "Text-to-image; no reference image used.",
+          "zh": "文生图；未使用参考图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20)",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "task",
+          "value": "svg_layering",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "3:4 / 1K",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "thinking_level",
+          "value": "medium",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "measured output",
+          "value": "900 × 1200, PNG + SVG (preview saved as WEBP)",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        }
+      ],
+      "usage": {
+        "en": "Run with API task='svg_layering' at 3:4 aspect ratio. Swap the 4 live <text> nodes ('BOTANICA', 'MODERN FLORA EXHIBITION', dates, venue) or recolor the 5 named <g> groups ('background', 'header-typography', 'botanical-centerpiece', 'footer-typography') directly in vector software.",
+        "zh": "在 3:4 画幅下配合 API 的 task='svg_layering' 生成。可直接在矢量软件中改写 4 个实时 <text> 文字节点（主副标题、展期、场馆）或调整 5 个语义命名 <g> 图层配色。"
+      },
+      "limitations": {
+        "en": "Requires task='svg_layering'; gallery displays a compressed WebP preview derived from the API's companion PNG render. The verified raw SVG is 2.5 KB with zero raster <image> nodes and 4 live <text> elements; complex organic illustration details should be avoided so the model stays in clean geometric paths.",
+        "zh": "需配置 task='svg_layering'；画廊展示由接口配套 PNG 预览压缩而来的 WebP。实测原始 SVG 仅 2.5 KB、0 个位图嵌入且含 4 个实时 <text> 节点；建议保持纯平几何构图以维持干净的矢量路径结构。"
+      }
     }
   ],
   "comparisons": [
