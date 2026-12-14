@@ -2397,6 +2397,316 @@
         "en": "Requires task='svg_layering'; gallery displays a compressed WebP preview derived from the API's companion PNG render. The verified raw SVG is 2.5 KB with zero raster <image> nodes and 4 live <text> elements; complex organic illustration details should be avoided so the model stays in clean geometric paths.",
         "zh": "需配置 task='svg_layering'；画廊展示由接口配套 PNG 预览压缩而来的 WebP。实测原始 SVG 仅 2.5 KB、0 个位图嵌入且含 4 个实时 <text> 节点；建议保持纯平几何构图以维持干净的矢量路径结构。"
       }
+    },
+    {
+      "id": "layers-cyber-tokyo-ramen-parallax",
+      "category": "layers",
+      "title": {
+        "en": "4-Layer 2.5D Parallax Decomposition: Rainy Cyber Tokyo Ramen Alley",
+        "zh": "雨夜赛博东京拉面街 4 层 2.5D 视差拆解"
+      },
+      "origin": "local",
+      "prompt": "Decompose this image into 4 separate full-canvas registered PNG layers in back-to-front order. Layer 0 is the fully inpainted background with foreground elements removed. Isolate the remaining foreground groups on transparent backgrounds. Preserve every element's original pixel position and scale; do not re-center, enlarge or crop.\n\nAssign the 4 layers as follows:\n- Layer 0 (opaque background): The rainy night Tokyo backstreet, wet asphalt reflections, left alleyway wall, distant pedestrians, and tall misty blue high-rise buildings, with the ramen stall, umbrella figure, and glowing top-left sign completely removed and naturally inpainted.\n- Layer 1 (transparent RGBA): The warm-lit right-side wooden ramen stall, red paper lanterns, seated customers, chef, stools, and rising steam.\n- Layer 2 (transparent RGBA): The young traveler in a dark charcoal coat carrying a camera and holding the clear vinyl umbrella in the left-center foreground.\n- Layer 3 (transparent RGBA): The glowing orange-red \"MIDNIGHT RAMEN\" hanging neon sign mounted at the upper left along with the subtle closest raindrops.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/originals/layers-cyber-tokyo-ramen-parallax.webp",
+        "kind": "annotated-figure"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "Requires one flat 16:9 composite scene image with distinct depth planes (far alley, ramen stall, foreground figure, neon sign). The showcase figure above combines the original scene (top) with all 4 returned PNG layers composited over dark checkerboards (bottom).",
+          "zh": "需要 1 张具有清晰前中后景层次的 16:9 成品场景图作为输入。上方展示图将原场景（上）与 API 返回的 4 个独立拆分层（下，叠加深色棋盘格示意透明通道）拼接展示。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20)",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "background",
+          "value": "auto",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "auto / 1K",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "thinking_level",
+          "value": "high",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "measured output",
+          "value": "4 layers, 1344 × 756, PNG (preview saved as WEBP)",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        }
+      ],
+      "usage": {
+        "en": "Run with API background='auto' and thinking_level='high' without overriding aspect_ratio so every returned layer stays pixel-registered to the input canvas (1344 × 756). Stack Layer 0 through Layer 3 directly in a 2.5D CSS/WebGL parallax hero and verify occluded background walls behind the ramen stall and clear umbrella transparency.",
+        "zh": "在 API 中设置 background='auto' 与 thinking_level='high'，不要覆盖画幅比例以保证 4 张输出层与原图（1344 × 756）原位像素对齐。可直接按 Layer 0 至 Layer 3 叠放制作 2.5D 网页视差动画，重点检查拉面摊背后自动补全的老墙面以及透明雨伞的半透明 Alpha 过渡。"
+      },
+      "limitations": {
+        "en": "Requires a flat source image input and explicit background='auto' + high thinking level; multi-layer responses are large (~15–20 MB base64 JSON) and need generous download timeouts. Measured output: 1 opaque RGB background + 3 RGBA PNG layers (70.6%, 94.3%, 81.2% transparent).",
+        "zh": "需要提供成品底图并配置 background='auto' 与高思考级别；4 张 1K PNG 的完整响应体较大，接口下载超时需放宽。实测输出为 1 张不透明 RGB 自动补全背景 + 3 张 RGBA 透明前景层（透明占比分别为 70.6%、94.3%、81.2%）。"
+      }
+    },
+    {
+      "id": "layers-ghibli-cliff-train-parallax",
+      "category": "layers",
+      "title": {
+        "en": "4-Layer Anime Landscape Decomposition: Coastal Viaduct Steam Train",
+        "zh": "海崖石拱桥蒸汽列车动画风景 4 层视差拆解"
+      },
+      "origin": "local",
+      "prompt": "Decompose this image into 4 separate full-canvas registered PNG layers in back-to-front order. Layer 0 is the fully inpainted background with foreground elements removed. Isolate the remaining foreground groups on transparent backgrounds. Preserve every element's original pixel position and scale; do not re-center, enlarge or crop.\n\nAssign the 4 layers as follows:\n- Layer 0 (opaque background): The radiant blue summer sky, towering white cumulus clouds, sunlit turquoise sea, and distant coastal headlands and mountains, with the stone viaduct, train, foreground meadow, cyclist, and overhanging branch completely removed and seamlessly inpainted.\n- Layer 1 (transparent RGBA): The curved stone viaduct bridge spanning the bay together with the crimson-red vintage steam train and its trailing ribbon of white steam.\n- Layer 2 (transparent RGBA): The windswept lower foreground wildflower meadow hillside and the straw-hat cyclist standing with the mint-green vintage bicycle.\n- Layer 3 (transparent RGBA): The overhanging sunlit green tree branch in the upper-right corner and the drifting pale pink blossom petals in the sky.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/originals/layers-ghibli-cliff-train-parallax.webp",
+        "kind": "annotated-figure"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "Requires one flat 16:9 animated landscape image containing sky/sea, midground bridge/train, foreground hillside/character, and overhanging foliage. The preview figure combines the source scene (top) and all 4 separated layers over dark checkerboards (bottom).",
+          "zh": "需要 1 张包含天空大海、中景桥与列车、前景草坡人物及近景树枝的 16:9 风景插画作为输入。上方展示图将原图（上）与 4 个拆分层（下，叠加棋盘格）合并呈现。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20)",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "background",
+          "value": "auto",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "auto / 1K",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "thinking_level",
+          "value": "high",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "measured output",
+          "value": "4 layers, 1344 × 756, PNG (preview saved as WEBP)",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        }
+      ],
+      "usage": {
+        "en": "Run with background='auto' and thinking_level='high' to extract game-ready or web-parallax layers. Check Layer 0 for seamless sea-and-coastline inpainting where the stone viaduct and meadow were removed, and verify crisp cutouts around the bicycle spokes, steam ribbon, and drifting petals.",
+        "zh": "配合 background='auto' 与 thinking_level='high' 提取可直接用于横版游戏或视差网页的 4 层素材。重点检查 Layer 0 抹除石拱桥与前景草坡后的碧海补全效果，以及单车轮辐、火车白烟和花瓣边缘的抠图洁净度。"
+      },
+      "limitations": {
+        "en": "Requires a flat input scene with cleanly separated depth planes; overlapping fine foliage across multiple depth zones can occasionally bleed between adjacent layers. Measured output: 1344 × 756, 1 RGB background + 3 RGBA layers (84.7%, 73.3%, 88.4% transparent).",
+        "zh": "依赖输入图本身具备清晰的前中后景层次；若前景枝叶与中景大面积交错，相邻层可能出现轻微像素串层。实测输出为 1344 × 756 的 1 张 RGB 背景 + 3 张 RGBA 透明层（透明占比 84.7%、73.3%、88.4%）。"
+      }
+    },
+    {
+      "id": "layers-sneaker-poster-psd-split",
+      "category": "layers",
+      "title": {
+        "en": "4-Layer Commercial Poster Decomposition (Background, Headline, Product, Ribbons)",
+        "zh": "潮牌球鞋商业海报伪 PSD 4 层拆解（底板/文字/鞋体/丝带）"
+      },
+      "origin": "local",
+      "prompt": "Decompose this image into 4 separate full-canvas registered PNG layers in back-to-front order. Layer 0 is the fully inpainted background with foreground elements removed. Isolate the remaining foreground groups on transparent backgrounds. Preserve every element's original pixel position and scale; do not re-center, enlarge or crop.\n\nAssign the 4 layers as follows:\n- Layer 0 (opaque background): The clean cobalt-blue, deep navy, and diagonal electric-lime geometric poster backdrop with its white outer frame and subtle Swiss grid lines, with all typography, the sneaker, and the chrome ribbons completely removed and cleanly inpainted.\n- Layer 1 (transparent RGBA): Only the crisp white uppercase typography \"AIR PULSE 26\" and \"LIMITED CARBON EDITION\" in their exact original position and scale.\n- Layer 2 (transparent RGBA): Only the floating white-knit, forged-carbon, neon-lime-sole running sneaker with its orange heel tab, isolated cleanly with zero ribbons or background behind it.\n- Layer 3 (transparent RGBA): Only the sweeping translucent liquid-chrome metallic ribbons across the lower half of the poster.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/originals/layers-sneaker-poster-psd-split.webp",
+        "kind": "annotated-figure"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "Requires one flat 3:4 commercial poster containing graphic backdrop, headline typography, centered product, and foreground accents. The figure combines the flat poster (left) with all 4 extracted layers over checkerboards (right).",
+          "zh": "需要 1 张包含几何背景、大字标题、居中商品和前景装饰元素的 3:4 成品海报。左侧为原平面海报，右侧 2×2 网格展示拆出的 4 个全画布对齐图层。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20)",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "background",
+          "value": "auto",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "auto / 1K",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "thinking_level",
+          "value": "high",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "measured output",
+          "value": "4 layers, 864 × 1152, PNG (preview saved as WEBP)",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        }
+      ],
+      "usage": {
+        "en": "Use with background='auto' and thinking_level='high' to turn flat AI-generated posters into editable PSD-like design stacks. Reposition the sneaker or swap the headline layer freely in Figma/Photoshop; inspect Layer 0 for restored grid lines and Layer 2 for clean sneaker surfaces behind the removed chrome ribbons.",
+        "zh": "使用 background='auto' 与 thinking_level='high' 将平面 AI 海报拆成类 PSD 可编辑图层组。导入 Figma/Photoshop 后可自由挪动球鞋或替换大字标题层，重点检查 Layer 0 补全的几何网格线及 Layer 2 剥离丝带后的鞋面完整性。"
+      },
+      "limitations": {
+        "en": "Returned text in Layer 1 is a transparent raster PNG layer rather than editable vector text (use task='svg_layering' if you need live vector <text> nodes). Measured output: 864 × 1152, 1 RGB background + 3 RGBA layers (90.0%, 80.8%, 89.4% transparent).",
+        "zh": "Layer 1 拆出的大字标题属于透明位图 PNG 而非可编辑矢量文字（若需实时可改字矢量文本请使用 task='svg_layering'）。实测输出为 864 × 1152 的 1 张 RGB 底板 + 3 张 RGBA 图层（透明占比 90.0%、80.8%、89.4%）。"
+      }
+    },
+    {
+      "id": "mask-french-window-winter-alps",
+      "category": "layers",
+      "title": {
+        "en": "Binary Mask Interior Window Swap: Summer Paris to Winter Alps",
+        "zh": "法式拱形落地窗二值蒙版精修：夏日巴黎秒切阿尔卑斯冬夜"
+      },
+      "origin": "local",
+      "prompt": "Inside the white masked arched window region only, replace the bright summer Paris buildings and green trees outside the glass with a dramatic blue-hour alpine winter twilight view: snow-dusted jagged mountain peaks rising under a deep indigo twilight sky, soft falling snowflakes catching pale moonlight, and distant warm amber village lights far below in the snowy valley. Keep the existing black steel French window mullions, arched outer frame, and wrought-iron balcony railing intact in their exact positions over the new snowy mountain view. Do not alter any interior plaster walls, moldings, ceiling, sculptures, sofa, coffee table, rug, or wooden floor outside the mask.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/originals/mask-french-window-winter-alps.webp",
+        "kind": "annotated-figure"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "Requires the base interior photograph (1152 × 864) and a pixel-aligned lossless binary PNG mask marking only the arched window opening in white (#FFFFFF) and the room in black (#000000). The triptych shows base image (left), binary mask (center), and edited output (right).",
+          "zh": "需要 1 张室内底图（1152 × 864）与 1 张同像素尺寸的无损黑白二值 PNG 蒙版（白色仅标出拱形窗区域，黑色锁定室内空间）。三联图从左到右依次为底图、二值蒙版与实测成图。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20)",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "auto / 1K",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "thinking_level",
+          "value": "minimal",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "measured output",
+          "value": "1152 × 864, PNG (preview saved as WEBP)",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        }
+      ],
+      "usage": {
+        "en": "Pass the base image with annotations reference_type='base_image' and the lossless PNG mask with reference_type='mask' via Interactions API (max 2K). Verify that the black steel window mullions and wrought-iron railing stay intact over the snowy peaks while walls, sofa, and floor shadows outside the mask remain locked.",
+        "zh": "通过 Interactions API 为底图与无损 PNG 蒙版分别标注 annotations reference_type='base_image' 与 'mask'（最高支持 2K）。重点检查拱形黑钢窗格与铁艺栏杆是否精准保留在雪山夜景前，以及蒙版外所有室内墙面、沙发与木地板光影是否零漂移。"
+      },
+      "limitations": {
+        "en": "Requires exact pixel-aligned lossless PNG masks (JPEG masks are rejected with HTTP 400; max 2K resolution). Measured pixel drift outside the mask was MAE 0.43/255 (99.83% preserved), whereas natural interior bounce lighting does not automatically shift cool blue because outside pixels are hard-locked.",
+        "zh": "必须提供与底图完全同尺寸的无损 PNG 蒙版（JPEG 蒙版会被 API 拒绝，且最高支持 2K）。实测蒙版外保护区平均像素误差仅 0.43/255（99.83% 锁定）；但也正因外部像素被硬锁定，室内暖光不会自动跟随窗外雪夜转为冷调。"
+      }
+    },
+    {
+      "id": "mask-supercar-door-forged-carbon",
+      "category": "layers",
+      "title": {
+        "en": "Binary Mask Automotive Material Swap: Forged Carbon & Gold Livery Door",
+        "zh": "暗调车库超跑车门二值蒙版精修：锻造碳纤维与香槟金拉花"
+      },
+      "origin": "local",
+      "prompt": "Inside the white masked side-door panel region only, transform the matte black door paint into a bespoke glossy dark forged carbon fiber weave panel featuring one crisp horizontal brushed champagne-gold racing stripe running along the lower body line and a clean minimalist white racing number \"09\" centered on the upper door surface. Keep the sculpted door crease, flush door handle, and realistic reflections of the overhead linear concrete garage lights matching the surrounding car lighting. Keep the matte black fenders, roofline, glass windows, wheels, red brake calipers, wet concrete floor reflections, and garage background outside the mask 100% unchanged.",
+      "promptLanguage": "en",
+      "preview": {
+        "url": "assets/originals/mask-supercar-door-forged-carbon.webp",
+        "kind": "annotated-figure"
+      },
+      "source": {
+        "creator": "@Scofieldfree",
+        "url": null,
+        "profileUrl": "https://github.com/Scofieldfree"
+      },
+      "references": {
+        "required": true,
+        "availability": "source-only",
+        "assets": [],
+        "description": {
+          "en": "Requires the side-profile sports car base photo (1344 × 756) and a pixel-aligned binary PNG mask isolating the side door panel in white (#FFFFFF). The triptych displays base image (left), binary mask (center), and edited output (right).",
+          "zh": "需要 1 张侧面跑车底图（1344 × 756）及 1 张仅将车门面板标为白色（#FFFFFF）的同尺寸二值 PNG 蒙版。三联图依次展示原底图、二值蒙版与精修结果。"
+        }
+      },
+      "parameters": [
+        {
+          "name": "model",
+          "value": "gemini-nano-banana-3 (Google Interactions API, revision 2026-05-20)",
+          "evidence": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+        },
+        {
+          "name": "requested aspect ratio / resolution",
+          "value": "auto / 1K",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "thinking_level",
+          "value": "minimal",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        },
+        {
+          "name": "measured output",
+          "value": "1344 × 756, PNG (preview saved as WEBP)",
+          "evidence": "https://ai.google.dev/gemini-api/docs/interactions"
+        }
+      ],
+      "usage": {
+        "en": "Submit base_image + lossless PNG mask via Interactions API annotations (1K or 2K) to test localized industrial material replacement (matte paint to glossy forged carbon + brushed gold stripe + '09' decal). Inspect overhead garage light reflections curving naturally across the new carbon door while wheels, red calipers, windows, and wet floor reflections stay untouched.",
+        "zh": "通过 Interactions API 传入 base_image 与无损 PNG mask 标注（1K 或 2K），用于验证工业产品局部材质与涂装替换（哑光黑漆 → 亮面锻造碳纤维 + 香槟金条纹 + '09' 编号）。重点检查车库顶部灯带高光在新碳纤维曲面的过渡，以及轮毂、卡钳、车窗和湿地面倒影是否完全保留。"
+      },
+      "limitations": {
+        "en": "Measured outside-mask pixel drift was MAE 0.39/255 (99.85% preserved). One subtle boundary bleed was observed: the lower champagne-gold stripe extended slightly past the front door seam onto the front fender edge—keep critical graphic stripes a few pixels inside the mask boundary when strict hard stops are required.",
+        "zh": "实测蒙版外保护区平均像素误差仅 0.39/255（99.85% 锁定）。观察到一处细微边界延伸：下沿香槟金条纹向左顺延了一小段至前翼子板边缘；若要求涂装严格止步于门缝，建议将蒙版边界向内微缩数像素。"
+      }
     }
   ],
   "comparisons": [

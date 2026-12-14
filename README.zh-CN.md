@@ -6,7 +6,7 @@
 
 收录可复制提示词、效果预览、作者来源、参考图要求和实际使用局限。
 
-**44 个案例 · 8 类任务 · 更新于 2026-12-14**
+**49 个案例 · 8 类任务 · 更新于 2026-12-14**
 
 使用说明提供中英双语；适配版提示词与来源作品预览会明确标注。
 
@@ -35,7 +35,7 @@
 | [海报排版](#category-posters) | 4 |
 | [人物摄影](#category-portraits) | 5 |
 | [透明素材](#category-transparent) | 4 |
-| [图层拆分与局部编辑](#category-layers) | 2 |
+| [图层拆分与局部编辑](#category-layers) | 7 |
 | [可编辑 SVG](#category-svg) | 5 |
 | [信息图与地图](#category-infographics) | 5 |
 | [游戏素材、角色与插画](#category-games) | 8 |
@@ -130,6 +130,16 @@
 <tr>
 <td width="33%" valign="top"><a href="prompts/devs-guide-living-room-layers.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-living-room-layers-preview-7d56bbc77252.webp" alt="室内客厅 6 层原生拆解与自动补全背景" width="260" /></a><br /><a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#layer-decomposition"><strong>室内客厅 6 层原生拆解与自动补全背景</strong></a><br /><sub><a href="https://cloud.google.com">Google Cloud</a> · <a href="prompts/devs-guide-living-room-layers.zh-CN.md">完整提示词</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/devs-guide-bag-binary-mask.zh-CN.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-bag-binary-mask-preview-26494cbf7db5.webp" alt="二值 PNG Mask 局部精准皮包条纹编辑" width="260" /></a><br /><a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-based-editing"><strong>二值 PNG Mask 局部精准皮包条纹编辑</strong></a><br /><sub><a href="https://cloud.google.com">Google Cloud</a> · <a href="prompts/devs-guide-bag-binary-mask.zh-CN.md">完整提示词</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/layers-cyber-tokyo-ramen-parallax.zh-CN.md"><img src="assets/originals/layers-cyber-tokyo-ramen-parallax.webp" alt="雨夜赛博东京拉面街 4 层 2.5D 视差拆解" width="260" /></a><br /><a href="prompts/layers-cyber-tokyo-ramen-parallax.zh-CN.md"><strong>雨夜赛博东京拉面街 4 层 2.5D 视差拆解</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/layers-cyber-tokyo-ramen-parallax.zh-CN.md">完整提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/layers-ghibli-cliff-train-parallax.zh-CN.md"><img src="assets/originals/layers-ghibli-cliff-train-parallax.webp" alt="海崖石拱桥蒸汽列车动画风景 4 层视差拆解" width="260" /></a><br /><a href="prompts/layers-ghibli-cliff-train-parallax.zh-CN.md"><strong>海崖石拱桥蒸汽列车动画风景 4 层视差拆解</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/layers-ghibli-cliff-train-parallax.zh-CN.md">完整提示词</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/layers-sneaker-poster-psd-split.zh-CN.md"><img src="assets/originals/layers-sneaker-poster-psd-split.webp" alt="潮牌球鞋商业海报伪 PSD 4 层拆解（底板/文字/鞋体/丝带）" width="260" /></a><br /><a href="prompts/layers-sneaker-poster-psd-split.zh-CN.md"><strong>潮牌球鞋商业海报伪 PSD 4 层拆解（底板/文字/鞋体/丝带）</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/layers-sneaker-poster-psd-split.zh-CN.md">完整提示词</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/mask-french-window-winter-alps.zh-CN.md"><img src="assets/originals/mask-french-window-winter-alps.webp" alt="法式拱形落地窗二值蒙版精修：夏日巴黎秒切阿尔卑斯冬夜" width="260" /></a><br /><a href="prompts/mask-french-window-winter-alps.zh-CN.md"><strong>法式拱形落地窗二值蒙版精修：夏日巴黎秒切阿尔卑斯冬夜</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/mask-french-window-winter-alps.zh-CN.md">完整提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/mask-supercar-door-forged-carbon.zh-CN.md"><img src="assets/originals/mask-supercar-door-forged-carbon.webp" alt="暗调车库超跑车门二值蒙版精修：锻造碳纤维与香槟金拉花" width="260" /></a><br /><a href="prompts/mask-supercar-door-forged-carbon.zh-CN.md"><strong>暗调车库超跑车门二值蒙版精修：锻造碳纤维与香槟金拉花</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/mask-supercar-door-forged-carbon.zh-CN.md">完整提示词</a></sub></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>

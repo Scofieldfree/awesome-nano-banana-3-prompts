@@ -6,7 +6,7 @@
 
 Copy-ready prompts with output previews, source attribution, reference-image requirements and practical limitations.
 
-**44 cases · 8 task categories · Updated 2026-12-14**
+**49 cases · 8 task categories · Updated 2026-12-14**
 
 Prompts include English and Chinese usage notes. Adapted prompts and source previews are explicitly labeled.
 
@@ -35,7 +35,7 @@ Maintained by **[Infera Lab](https://nanobanana3.pictures/?utm_source=github&utm
 | [Posters & typography](#category-posters) | 4 |
 | [People & photography](#category-portraits) | 5 |
 | [Transparent assets](#category-transparent) | 4 |
-| [Layers & local editing](#category-layers) | 2 |
+| [Layers & local editing](#category-layers) | 7 |
 | [Editable SVG](#category-svg) | 5 |
 | [Infographics & maps](#category-infographics) | 5 |
 | [Games, characters & illustration](#category-games) | 8 |
@@ -130,6 +130,16 @@ Click an image for the full prompt and a case title for the original post. Selec
 <tr>
 <td width="33%" valign="top"><a href="prompts/devs-guide-living-room-layers.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-living-room-layers-preview-7d56bbc77252.webp" alt="Six-layer apartment living room decomposition with RGBA cutouts" width="260" /></a><br /><a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#layer-decomposition"><strong>Six-layer apartment living room decomposition with RGBA cutouts</strong></a><br /><sub><a href="https://cloud.google.com">Google Cloud</a> · <a href="prompts/devs-guide-living-room-layers.md">Full prompt</a></sub></td>
 <td width="33%" valign="top"><a href="prompts/devs-guide-bag-binary-mask.md"><img src="https://prompt-assets.nanobanana3.pictures/nano-banana-3/previews/devs-guide-bag-binary-mask-preview-26494cbf7db5.webp" alt="Bounded leather tote stripe edit with a binary PNG mask" width="260" /></a><br /><a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-based-editing"><strong>Bounded leather tote stripe edit with a binary PNG mask</strong></a><br /><sub><a href="https://cloud.google.com">Google Cloud</a> · <a href="prompts/devs-guide-bag-binary-mask.md">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/layers-cyber-tokyo-ramen-parallax.md"><img src="assets/originals/layers-cyber-tokyo-ramen-parallax.webp" alt="4-Layer 2.5D Parallax Decomposition: Rainy Cyber Tokyo Ramen Alley" width="260" /></a><br /><a href="prompts/layers-cyber-tokyo-ramen-parallax.md"><strong>4-Layer 2.5D Parallax Decomposition: Rainy Cyber Tokyo Ramen Alley</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/layers-cyber-tokyo-ramen-parallax.md">Full prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/layers-ghibli-cliff-train-parallax.md"><img src="assets/originals/layers-ghibli-cliff-train-parallax.webp" alt="4-Layer Anime Landscape Decomposition: Coastal Viaduct Steam Train" width="260" /></a><br /><a href="prompts/layers-ghibli-cliff-train-parallax.md"><strong>4-Layer Anime Landscape Decomposition: Coastal Viaduct Steam Train</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/layers-ghibli-cliff-train-parallax.md">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/layers-sneaker-poster-psd-split.md"><img src="assets/originals/layers-sneaker-poster-psd-split.webp" alt="4-Layer Commercial Poster Decomposition (Background, Headline, Product, Ribbons)" width="260" /></a><br /><a href="prompts/layers-sneaker-poster-psd-split.md"><strong>4-Layer Commercial Poster Decomposition (Background, Headline, Product, Ribbons)</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/layers-sneaker-poster-psd-split.md">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="prompts/mask-french-window-winter-alps.md"><img src="assets/originals/mask-french-window-winter-alps.webp" alt="Binary Mask Interior Window Swap: Summer Paris to Winter Alps" width="260" /></a><br /><a href="prompts/mask-french-window-winter-alps.md"><strong>Binary Mask Interior Window Swap: Summer Paris to Winter Alps</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/mask-french-window-winter-alps.md">Full prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="prompts/mask-supercar-door-forged-carbon.md"><img src="assets/originals/mask-supercar-door-forged-carbon.webp" alt="Binary Mask Automotive Material Swap: Forged Carbon &amp; Gold Livery Door" width="260" /></a><br /><a href="prompts/mask-supercar-door-forged-carbon.md"><strong>Binary Mask Automotive Material Swap: Forged Carbon &amp; Gold Livery Door</strong></a><br /><sub><a href="https://github.com/Scofieldfree">@Scofieldfree</a> · <a href="prompts/mask-supercar-door-forged-carbon.md">Full prompt</a></sub></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
